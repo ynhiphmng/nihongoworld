@@ -7162,24 +7162,6 @@
     },
     {
       "STT": 26,
-      "TỪ VỰNG": "2,3にち",
-      "KANJI": "2,3日",
-      "ÂM HÁN": null,
-      "LUYỆN TỪ": "２,３にち",
-      "NGHĨA": "2,3 ngày/vài ngày",
-      "KIỂM TRA": ""
-    },
-    {
-      "STT": 27,
-      "TỪ VỰNG": "2,3",
-      "KANJI": null,
-      "ÂM HÁN": null,
-      "LUYỆN TỪ": null,
-      "NGHĨA": "2,3 ~/vài ~ (\"~\" là hậu tố đếm)",
-      "KIỂM TRA": ""
-    },
-    {
-      "STT": 28,
       "TỪ VỰNG": "までに",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7188,7 +7170,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 29,
+      "STT": 27,
       "TỪ VỰNG": "ですから",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7197,7 +7179,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 30,
+      "STT": 28,
       "TỪ VỰNG": "どうしましたか",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7206,7 +7188,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 31,
+      "STT": 29,
       "TỪ VỰNG": "のど",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7215,7 +7197,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 32,
+      "STT": 30,
       "TỪ VỰNG": "いたいです",
       "KANJI": "痛いです。",
       "ÂM HÁN": "THỐNG",
@@ -7224,7 +7206,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 33,
+      "STT": 31,
       "TỪ VỰNG": "かぜ",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7233,7 +7215,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 34,
+      "STT": 32,
       "TỪ VỰNG": "それから",
       "KANJI": null,
       "ÂM HÁN": null,
@@ -7242,7 +7224,7 @@
       "KIỂM TRA": ""
     },
     {
-      "STT": 35,
+      "STT": 33,
       "TỪ VỰNG": "おだいじに",
       "KANJI": "お大事に。",
       "ÂM HÁN": "ĐẠI SỰ",
