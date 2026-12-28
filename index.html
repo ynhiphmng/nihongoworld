@@ -8004,7 +8004,7 @@
       // Tải dữ liệu từ vựng từ file JSON bên ngoài (data.json)
       async function loadVocabFromJson() {
         try {
-          const res = await fetch('./data.json');
+          const res = await fetch('data.json');
           if (!res.ok) throw new Error('HTTP ' + res.status);
 
           // Đọc dạng text để tự động xử lý giá trị "NaN" (nếu có từ file xuất Python/Pandas)
