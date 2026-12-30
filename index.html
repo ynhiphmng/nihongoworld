@@ -8001,50 +8001,97 @@
 
       let VOCAB_BANK = [];
 
+      // Hàm chuyển đổi dữ liệu JSON thô sang mảng VOCAB_BANK
+      function parseVocabJsonData(data) {
+        const list = [];
+        for (const [key, items] of Object.entries(data)) {
+          if (!Array.isArray(items)) continue;
+          // Lấy số bài từ tên key (ví dụ: "BAI 1" -> 1, "BÀI 2" -> 2)
+          const match = key.match(/\d+/);
+          const lesson = match ? parseInt(match[0], 10) : 1;
+
+          items.forEach((item) => {
+            const jp = item['TỪ VỰNG'] || item['LUYỆN TỪ'] || item.jp || '';
+            const meaning = item['NGHĨA'] || item.meaning || '';
+            if (!jp && !meaning) return;
+            list.push({
+              jp: String(jp).trim(),
+              meaning: String(meaning).trim(),
+              kanji: item['KANJI']
+                ? String(item['KANJI']).trim()
+                : item.kanji
+                ? String(item.kanji).trim()
+                : '',
+              hv: item['ÂM HÁN']
+                ? String(item['ÂM HÁN']).trim()
+                : item.hv
+                ? String(item.hv).trim()
+                : '',
+              lesson: Number(item.lesson) || lesson,
+            });
+          });
+        }
+        return list;
+      }
+
+      // Xử lý an toàn khi file JSON có NaN (xuất từ Python/Pandas)
+      function safeParseJson(rawText) {
+        const safeJson = rawText
+          .replace(/:\s*NaN\b/g, ': null')
+          .replace(/:\s*undefined\b/g, ': null');
+        return JSON.parse(safeJson);
+      }
+
       // Tải dữ liệu từ vựng từ file JSON bên ngoài (data.json)
       async function loadVocabFromJson() {
         try {
-          const res = await fetch('data.json');
+          const res = await fetch('data.json', { cache: 'no-store' });
           if (!res.ok) throw new Error('HTTP ' + res.status);
 
-          // Đọc dạng text để tự động xử lý giá trị "NaN" (nếu có từ file xuất Python/Pandas)
           const rawText = await res.text();
-          const safeJson = rawText.replace(/:\s*NaN/g, ': null');
-          const data = JSON.parse(safeJson);
+          const data = safeParseJson(rawText);
 
-          const list = [];
-          for (const [key, items] of Object.entries(data)) {
-            if (!Array.isArray(items)) continue;
-            // Lấy số bài từ tên key (ví dụ: "BAI 1" -> 1, "BÀI 2" -> 2)
-            const match = key.match(/\d+/);
-            const lesson = match ? parseInt(match[0], 10) : 1;
-
-            items.forEach((item) => {
-              const jp = item['TỪ VỰNG'] || item['LUYỆN TỪ'] || '';
-              const meaning = item['NGHĨA'] || '';
-              if (!jp && !meaning) return;
-              list.push({
-                jp: String(jp).trim(),
-                meaning: String(meaning).trim(),
-                kanji: item['KANJI'] ? String(item['KANJI']).trim() : '',
-                hv: item['ÂM HÁN'] ? String(item['ÂM HÁN']).trim() : '',
-                lesson: lesson,
-              });
-            });
+          // Hỗ trợ cả dạng Object { "BAI 1": [...] } lẫn dạng Mảng [...]
+          if (Array.isArray(data)) {
+            VOCAB_BANK = data
+              .map((item) => ({
+                jp: String(
+                  item['TỪ VỰNG'] || item['LUYỆN TỪ'] || item.jp || ''
+                ).trim(),
+                meaning: String(item['NGHĨA'] || item.meaning || '').trim(),
+                kanji: item['KANJI']
+                  ? String(item['KANJI']).trim()
+                  : item.kanji || '',
+                hv: item['ÂM HÁN']
+                  ? String(item['ÂM HÁN']).trim()
+                  : item.hv || '',
+                lesson: Number(item.lesson) || 1,
+              }))
+              .filter((x) => x.jp || x.meaning);
+          } else {
+            VOCAB_BANK = parseVocabJsonData(data);
           }
 
-          VOCAB_BANK = list;
           console.log('Đã tải', VOCAB_BANK.length, 'từ vựng từ data.json');
+          // Tự động làm mới giao diện nếu đang ở mục danh sách từ vựng
+          if (
+            typeof currentSection !== 'undefined' &&
+            currentSection === 'vocab' &&
+            typeof currentMode !== 'undefined' &&
+            currentMode === 'vocab_list_view'
+          ) {
+            renderStaticMode();
+          }
         } catch (err) {
           console.error('Lỗi khi tải data.json:', err);
           alert(
-            'Không thể tải file data.json! Vui lòng đặt file data.json cùng thư mục với index.html và chạy qua Live Server.'
+            'Không thể tải file data.json! Vui lòng đặt file data.json cùng thư mục với index_2.html và chạy qua Live Server (http://).'
           );
         }
       }
 
       loadVocabFromJson();
-
+                                            
       const GRAMMAR_DETECTIVE_BANK = [
         {
           bad: 'わたしは ランさんです。',
