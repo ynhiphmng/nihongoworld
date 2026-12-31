@@ -3036,7 +3036,7 @@ function chibiSVG(u) {
   const hc = { black: '#2b2430', blonde: '#e8bd55', pink: '#ef86ad', blue: '#5b8fd9', silver: '#b9bfd0', red: '#b8483b', purple: '#8a5fc4' }[u.activeColor] || '#6b4a5e';
   const o = u.activeOutfit || '';
   // [màu áo, màu quần/váy, màu tay áo, da chân]
-  const [c, d, sl] = { yukata: ['#64b5f6', '#1976d2'], kimono: ['#f48fb1', '#c2185b'], ninja: ['#2d2638', '#1b1524'], seifuku: ['#fff', '#34457a'], sakura: ['#ffc1d6', '#ff9dbf'], matcha: ['#a5c97a', '#5d6b52'], aodai: ['#e94f64', '#fff'], suit: ['#3d4355', '#2b2f3d'], sport: ['#e8533f', '#2f3b55'], overall: ['#ffe08a', '#5279b8'], princess: ['#c9a6ff', '#a97cf0'], santa: ['#d93a3a', '#a82a2a'], samurai: ['#8c2f2f', '#33303c'], coat: ['#b98a5e', '#4b4453'], pajama: ['#bfe3f5', '#9fd0ea'] }[o] || ['#9d79d6', '#544365'];
+  const [c, d, sl] = { yukata: ['#64b5f6', '#1976d2'], kimono: ['#f48fb1', '#c2185b'], ninja: ['#2d2638', '#1b1524'], seifuku: ['#fff', '#34457a'], sakura: ['#ffc1d6', '#ff9dbf'], matcha: ['#a5c97a', '#5d6b52'], aodai: ['#e94f64', '#fff'], suit: ['#3d4355', '#2b2f3d'], sport: ['#e8533f', '#2f3b55'], overall: ['#ffe08a', '#5279b8'], princess: ['#c9a6ff', '#a97cf0'], santa: ['#d93a3a', '#a82a2a'], samurai: ['#8c2f2f', '#33303c'], coat: ['#b98a5e', '#4b4453'], pajama: ['#bfe3f5', '#9fd0ea'], chef: ['#fff', '#444'], doctor: ['#fff', '#4a6fa5'], wizard: ['#4b2e83', '#35205f'] }[o] || ['#9d79d6', '#544365'];
   const skin = '#ffe0c8';
   const long = ['yukata', 'kimono'].includes(o);
   const skirt = { seifuku: 'M19 62H41L45 74H15Z', sakura: 'M20 60H40L48 78H12Z', princess: 'M21 58H39Q54 76 53 88H7Q6 76 21 58Z', santa: 'M19 62H41L43 72H17Z' }[o];
@@ -3072,6 +3072,9 @@ function chibiSVG(u) {
   if (o === 'samurai') body += P('M17 43h9v10h-9zM34 43h9v10h-9z', '#c9a13b') + L('M22 52h16M22 57h16M22 62h16', '#c9a13b');
   if (o === 'coat') body += P('M20 43H40L43 76H17Z', c) + L('M30 46V75', '#7a5436') + L('M22 43q8 8 16 0', '#d93a3a', 4);
   if (o === 'pajama') body += T(25, 56, 6, '⭐') + T(35, 66, 6, '🌙');
+  if (o === 'chef') body += L('M26 44L30 50L34 44', '#d93a3a', 3) + [52, 58, 64].map((y) => C(26, y, 1.2, '#444') + C(34, y, 1.2, '#444')).join('');
+  if (o === 'doctor') body += P('M19 44H26L30 55L34 44H41L43 80H17Z', '#fff', 'stroke="#c9d6ea"') + L('M24 46q-2 16 7 14', '#555') + L('M35 67h6M38 64v6', '#d93a3a', 2);
+  if (o === 'wizard') body += P('M20 44H40L47 87H13Z', c) + L('M30 46V86', '#ffd66b', 2) + T(22, 68, 7, '⭐') + T(38, 78, 7, '🌙');
   const b = u.activeBack;
   const back = b === 'angel' ? P('M22 50Q-4 30 4 58Q10 68 22 60ZM38 50Q64 30 56 58Q50 68 38 60Z', '#fff', 'stroke="#c9d6ea"') : b === 'butterfly' ? P('M25 52Q0 30 6 55Q0 75 25 60ZM35 52Q60 30 54 55Q60 75 35 60Z', '#b48cff', 'opacity=".85"') : b === 'cape' ? P('M20 45H40L50 82H10Z', '#c4314b') : b === 'bag' ? '<rect x="11" y="46" width="38" height="20" rx="7" fill="#e8533f"/>' : b === 'katana' ? L('M8 72L50 36', '#555', 4) + L('M46 39L54 32', '#c9a13b', 5) : '';
   const h = u.activeHair || '';
@@ -3117,6 +3120,10 @@ function chibiSVG(u) {
   ['acc', 'Phụ kiện', [['🌻', '🌻 Hoa hướng dương', 25], ['🍓', '🍓 Kẹp dâu', 25], ['⛑️', '⛑️ Mũ cứu hộ', 40], ['👒', '👒 Mũ cói', 45], ['🪷', '🪷 Hoa sen', 55], ['💎', '💎 Kim cương', 160]]],
   ['hand', 'Đồ cầm tay', [['🍦', '🍦 Kem', 20], ['🧋', '🧋 Trà sữa', 30], ['🎈', '🎈 Bóng bay', 25], ['💐', '💐 Bó hoa', 45], ['🎸', '🎸 Đàn guitar', 90], ['🪄', '🪄 Đũa phép', 120]]],
   ['pet', 'Thú cưng', [['🐥', '🐥 Gà con', 50], ['🐹', '🐹 Hamster', 60], ['🦊', '🦊 Cáo nhỏ', 120], ['🐼', '🐼 Gấu trúc', 150], ['🐉', '🐉 Rồng con', 250]]],
+  ['outfit', 'Trang phục', [["chef", "👨‍🍳 Đồ đầu bếp", 55], ["doctor", "🩺 Áo bác sĩ", 75], ["wizard", "🧙 Áo phù thủy", 130]]],
+  ['acc', 'Phụ kiện', [["🍀", "🍀 Cỏ may mắn", 20], ["🦋", "🦋 Kẹp bướm", 35], ["🌙", "🌙 Trăng khuyết", 45], ["🍁", "🍁 Lá phong", 30], ["🎃", "🎃 Mũ bí ngô", 60], ["⭐", "⭐ Ngôi sao", 50], ["🌈", "🌈 Cầu vồng", 100], ["🔥", "🔥 Hào quang lửa", 170]]],
+  ['hand', 'Đồ cầm tay', [["🍙", "🍙 Cơm nắm", 15], ["🍣", "🍣 Sushi", 25], ["🍜", "🍜 Ramen", 35], ["🍵", "🍵 Trà xanh", 20], ["☂️", "☂️ Ô che mưa", 40], ["🎮", "🎮 Máy game", 70], ["📷", "📷 Máy ảnh", 65], ["🧸", "🧸 Gấu bông", 55], ["🔮", "🔮 Cầu pha lê", 140]]],
+  ['pet', 'Thú cưng', [["🐢", "🐢 Rùa", 45], ["🐸", "🐸 Ếch xanh", 40], ["🦆", "🦆 Vịt", 55], ["🦔", "🦔 Nhím", 75], ["🐨", "🐨 Koala", 130], ["🦌", "🦌 Nai Nara", 160], ["🦄", "🦄 Kỳ lân", 300], ["🦚", "🦚 Công", 200]]],
 ].forEach(([type, cat, rows]) => rows.forEach(([val, name, price]) =>
   SHOP_ITEMS.push({ id: `${type}_${val}`, cat, name, desc: 'Trang bị cho nhân vật trên bản đồ.', price, type, val })));
 // Cấp yêu cầu tăng theo giá; vật phẩm dùng theo ngày giữ nguyên
@@ -3323,7 +3330,60 @@ let shopCat = 'Trang phục';
       /* =========================
        HUY HIỆU ĐẦY ĐỦ
        ========================= */
+const KANJI_PARTS = {"押":"扌甲","隣":"阝粦","粦":"米舛","舛":"夕㐄","夕":"𠂊丶","度":"广廿又","魚":"𠂊田灬","雨":"一𠕒","𠕒":"冂丨丷八","散":"龷⺼攵","龷":"卄一","卄":"十丨","⺼":"⺆冫","狭":"犭夹","夹":"夫丷","夫":"二人","二":"一一","作":"亻乍","耒":"一未","地":"土也","土":"十一","易":"日勿","勿":"勹丿丿","酒":"氵酉","除":"阝余","余":"亼朩","亼":"人一","買":"罒貝","貝":"目八","脱":"月兑","兑":"丷兄","兄":"口儿","儿":"丿乚","下":"一卜","撮":"扌最","最":"日取","取":"耳又","案":"安木","安":"宀女","貸":"代貝","代":"亻弋","弋":"𫠠丶","𫠠":"一乚","鼓":"壴支","壴":"十豆","支":"十又","海":"氵每","每":"𠂉母","晩":"日免","免":"𠂊","番":"釆田","釆":"丿米","力":"丿𠃌","背":"北月","北":"匕","匕":"乚丿","季":"禾子","禾":"丿木","韋":"𫝀口㐄","院":"阝完","完":"宀元","元":"一兀","兀":"一儿","売":"士冗","士":"十一","冗":"冖儿","念":"今心","今":"亽㇇","亽":"人丶","殳":"𠘧又","当":"⺌彐","行":"彳亍","亍":"一丁","丁":"一亅","終":"糹冬","糹":"幺","幺":"丶","冬":"夂⺀","⺀":"丶丶","气":"𠂉一乁","万":"一丿𠃌","長":"一𠄌乀丿","青":"龶月","品":"口吅","吅":"口口","辛":"立十","立":"亠丷一","亠":"丶一","社":"礻土","法":"氵去","去":"土厶","先":"𠂒儿","天":"一大","大":"一人","始":"女台","台":"厶口","龍":"𦚏","𦚏":"立月","違":"辶韋","鳥":"灬","失":"丿夫","絵":"糹会","会":"人云","云":"二厶","閉":"門才","門":"𠁣𠃛","鏡":"金竟","金":"人王丷","王":"一土","竟":"音儿","音":"立日","弁":"厶廾","廾":"一丿丨","卵":"𠂑卪","𠂑":"𠂎丶","卪":"卩丶","難":"廿口夫隹","用":"冂二丨","黍":"禾人氺","氺":"亅丷八","忘":"亡心","亡":"亠𠃊","引":"弓丨","保":"亻呆","呆":"口木","京":"亠口小","開":"門开","开":"一廾","図":"囗⺀乂","乂":"丿乀","見":"目儿","越":"走戉","走":"土龰","気":"气㐅","週":"辶周","周":"⺆𠮷","𠮷":"土口","動":"重力","机":"木几","販":"貝反","反":"𠂆又","鬥":"𩰋𩰊","麻":"广林","林":"木木","猫":"犭苗","苗":"艹田","艹":"十丨","右":"𠂇口","竹":"亇亇","亇":"𠂊亅","濯":"氵翟","翟":"羽隹","羽":"习习","习":"𠃌冫","乾":"𠦝乞","𠦝":"十早","早":"日十","乞":"𠂉乙","曇":"日雲","雲":"雨云","首":"䒑自","䒑":"丷一","好":"女子","梅":"木每","黑":"灬","切":"七刀","七":"㇀乚","刀":"𠃌丿","単":"𭕄甲一","筆":"竹聿","聿":"肀二","肀":"コ一丨","布":"𠂇巾","球":"王求","求":"一氺丶","験":"馬㑒","馬":"灬","㑒":"亼口人","鼠":"臼","付":"亻寸","半":"丷二丨","妹":"女未","真":"十具","具":"且一八","起":"走巳","集":"隹木","辵":"彡龰","普":"並日","並":"䒑业","业":"一","春":"𡗗日","𡗗":"三人","三":"一二","帳":"巾長","舎":"人𠮷","弱":"弓冫弓冫","若":"艹右","習":"羽白","有":"𠂇月","準":"淮十","淮":"氵隹","読":"言売","中":"口丨","確":"石隺","石":"丆口","丆":"一丿","隺":"冖隹","暇":"日叚","叚":"コ又","上":"⺊一","校":"木交","交":"亠父","父":"八乂","庫":"广車","薬":"艹楽","楽":"丷八白木","鉄":"金失","頑":"元頁","明":"日月","毛":"丿二乚","変":"亦夂","亦":"亠","留":"刀田","降":"阝夅","夅":"夂㐄","号":"口丂","丂":"一㇉","勤":"堇力","堇":"廿口龶","特":"牛寺","寺":"土寸","眼":"目艮","無":"𠂉卌一灬","務":"矛务","矛":"龴𠄐丿","𠄐":"乛亅","务":"夂力","借":"亻昔","昔":"龷日","低":"亻氐","氐":"氏丶","名":"夕口","後":"彳幺夂","歯":"止凵米","覚":"𭕄冖見","枚":"木攵","友":"𠂇又","急":"刍心","刍":"𠂊彐","広":"广厶","玄":"亠幺","鹿":"广コ丨丨比","左":"𠂇工","网":"冂㐅㐅","文":"亠乂","僕":"亻菐","菐":"业䒑夫","受":"爫冖又","爫":"丿𭕄","辞":"舌辛","舌":"千口","千":"丿十","疲":"疒皮","橋":"木喬","喬":"呑冋","呑":"夭口","夭":"丿大","冋":"冂口","員":"口貝","待":"彳寺","傘":"人十𠈌","𠈌":"从从","从":"人人","寂":"宀叔","叔":"尗又","尗":"上小","暑":"日者","者":"耂日","隆":"阝㚅","㚅":"夂𤯔","𤯔":"一生","火":"八人","鼎":"目","駅":"馬尺","方":"亠丿𠃌","泊":"氵白","泳":"氵永","徳":"彳十罒心","桜":"木𭕄女","秋":"禾火","禸":"冂厶","園":"囗袁","袁":"𠮷𧘇","温":"氵昷","昷":"日皿","釣":"金勺","勺":"勹丶","段":"殳","辰":"厂二𠄌乀丿","語":"言吾","吾":"五口","五":"一𫝀","麥":"來夂","來":"木从","公":"八厶","祈":"礻斤","斤":"𠂆丅","丅":"一丨","速":"辶束","前":"䒑刖","刖":"月刂","予":"龴𠄐","欲":"谷欠","符":"竹付","外":"夕卜","船":"舟𠘧口","高":"亠口冋","矢":"𠂉大","鬼":"甶儿厶","甶":"丿田","少":"小丿","夢":"𦭝冖夕","𦭝":"艹罒","放":"方攵","婚":"女昏","昏":"氏日","涼":"氵京","髟":"镸彡","镸":"𠫔","𠫔":"一厶","康":"广隶","細":"糹田","原":"厂白小","水":"㇇亅乀丿","飲":"飠欠","飠":"人丶","堂":"𫩠土","𫩠":"龸口","龸":"⺌冖","出":"屮凵","屮":"凵丨","歳":"止戌小","戌":"戊一","題":"是頁","是":"日𤴓","𤴓":"一龰","間":"門日","宿":"宀佰","佰":"亻百","百":"一白","不":"一","吸":"口及","頭":"豆頁","屋":"尸至","至":"𠫔土","使":"亻吏","吏":"一史","漢":"氵廿口夫","然":"𠂊冫犬灬","学":"𭕄冖子","菓":"艹果","果":"日木","玉":"王丶","認":"言忍","忍":"刃心","刃":"刀丿","喫":"口契","契":"㓞大","㓞":"丰刀","丰":"三丨","服":"月𠬝","𠬝":"卩又","歩":"止少","紅":"糹工","理":"王里","里":"甲一一","迎":"辶卬","卬":"卩","払":"扌厶","画":"一凵田","妻":"十コ一女","伝":"亻云","負":"𠂊貝","教":"孝攵","孝":"耂子","湯":"氵昜","昜":"旦勿","旦":"日一","古":"十口","願":"原頁","夜":"亠亻夂丶","洗":"氵先","姫":"女臣","残":"歹戋","歹":"一夕","戋":"戈一","戈":"弋丿","建":"廴聿","忙":"忄亡","信":"亻言","結":"糹吉","吉":"士口","住":"亻主","主":"亠土","聖":"𦔻王","𦔻":"耳口","軽":"車圣","圣":"又土","物":"牛勿","強":"弓𧈧","𧈧":"厶虫","室":"宀至","姉":"女巿","巿":"一巾","説":"言兑","赤":"土","造":"辶告","告":"𠂒口","砂":"石少","術":"彳术亍","术":"木丶","紹":"糹召","召":"刀口","休":"亻木","食":"人良","良":"丶艮","界":"田介","介":"人丿丨","舞":"𠂉卌一舛","奥":"丿冂米大","済":"氵斉","斉":"文丿二丨","考":"耂丂","茶":"艹人朩","知":"矢口","線":"糹泉","泉":"白水","祭":"𠂊冫示","冷":"冫令","令":"亽龴","午":"𠂉十","蔵":"艹𮍏","𮍏":"戊臣","産":"产生","产":"亠丷厂","答":"竹合","合":"亼口","連":"辶車","親":"亲見","亲":"立朩","豕":"一𧰨","試":"言式","式":"弋工","消":"氵肖","肖":"⺌月","族":"方𠂉矢","修":"亻丨夂彡","簡":"竹間","話":"言舌","誌":"言志","志":"士心","何":"亻可","可":"丁口","書":"𦘒一日","𦘒":"肀一","夏":"𦣻夂","𦣻":"一自","問":"門口","険":"阝㑒","要":"覀女","覀":"一口丨丨","体":"亻本","部":"咅阝","咅":"立口","料":"米斗","幹":"𠦝𫢉","𫢉":"人干","痛":"疒甬","甬":"龴用","分":"八刀","私":"禾厶","初":"衤刀","掃":"扌帚","帚":"彐冖巾","浴":"氵谷","爻":"㐅乂","医":"匚矢","道":"辶首","暗":"日音","電":"雨日乚","研":"石开","仕":"亻士","市":"亠巾","注":"氵主","働":"亻動","遠":"辶袁","筒":"竹同","同":"𠔼口","𠔼":"冂一","課":"言果","団":"囗寸","阜":"𠂤十","𠂤":"丿㠯","町":"田丁","活":"氵舌","齒":"止𠚕","𠚕":"凵从一从","新":"亲斤","池":"氵也","障":"阝章","章":"立早","邑":"口巴","色":"𠂊巴","箱":"竹相","相":"木目","字":"宀子","攴":"⺊又","骨":"月","資":"次貝","次":"冫欠","牧":"牛攵","持":"扌寺","呼":"口乎","老":"耂匕","座":"广坐","坐":"土从","菜":"艹采","采":"爫木","鼻":"自畀","畀":"田丌","丌":"一丿丨","危":"厃㔾","厃":"𠂊厂","嫌":"女兼","兼":"䒑コ一","渡":"氵度","衣":"亠𧘇","探":"扌罙","罙":"㓁木","㓁":"冖儿","利":"禾刂","健":"亻建","糖":"米唐","唐":"广肀口","賀":"加貝","加":"力口","階":"阝皆","皆":"比白","現":"王見","黒":"里灬","血":"丿皿","転":"車云","計":"言十","駐":"馬主","空":"穴工","穴":"宀八","足":"口龰","価":"亻覀","男":"田力","彼":"彳皮","家":"宀豕","静":"青争","争":"𠂊コ一亅","味":"口未","封":"圭寸","圭":"土土","達":"辶𦍒","𦍒":"土羊","羊":"䒑二丨","別":"𠮠刂","𠮠":"口丿𠃌","故":"古攵","靴":"革化","化":"亻𠤎","𠤎":"乚丿","韭":"非一","思":"田心","黹":"业㡀","㡀":"丷巾八","棚":"木朋","朋":"月月","暖":"日爰","爰":"爫一友","点":"占灬","占":"⺊口","館":"飠官","官":"宀㠯","曜":"日翟","杯":"木不","送":"辶关","关":"丷天","触":"角虫","撲":"扌菐","煙":"火垔","垔":"覀土","遅":"辶𡱝","𡱝":"尸羊","所":"戶斤","戶":"丿尸","朝":"𠦝月","英":"艹央","備":"亻𤰇","𤰇":"艹丆用","時":"日寺","都":"者阝","返":"辶反","映":"日央","勉":"免力","業":"业𦍎","𦍎":"䒑未","近":"辶斤","寝":"宀丬𠬶","𠬶":"コ一冖又","状":"丬犬","巛":"𡿨𡿨𡿨","香":"禾日","熱":"埶灬","埶":"坴丸","坴":"圥土","圥":"土儿","丸":"九丶","雑":"杂隹","杂":"九朩","艸":"屮屮","着":"羊目","鹵":"⺊囗𠂭","𠂭":"㐅丶丶丶丶","靑":"龶円","趣":"走取","張":"弓長","美":"𦍌大","𦍌":"䒑土","癶":"","賃":"任貝","任":"亻壬","壬":"丿士","帰":"帚","焼":"火尭","尭":"卉兀","卉":"十廾","伎":"亻支","銀":"金艮","定":"宀𤴓","弾":"弓単","短":"矢豆","歌":"哥欠","哥":"可可","経":"糹圣","眠":"目民","写":"冖与","与":"一","城":"土成","成":"戊𠃌","庭":"广廷","廷":"廴壬","君":"尹口","尹":"コ一丿","和":"禾口","鉛":"金𠘧口","昼":"尺旦","億":"亻意","意":"音心","議":"言義","義":"𦍌我","窓":"穴厶心","製":"制衣","制":"牛冂刂","多":"夕夕","塩":"土𬐚","𬐚":"𠂉口皿","両":"一冂山","機":"木幾","幾":"戈𢆶人","𢆶":"幺幺","禁":"林示","聞":"門耳","豚":"月豕","荷":"艹何","直":"十且一","場":"土昜","鬲":"一口𦉪丅","𦉪":"冂儿","国":"囗玉","通":"辶甬","郵":"垂阝","垂":"丿一","乳":"孚乚","孚":"爫子","便":"亻更","更":"一日乂","刺":"朿刂","毎":"𠂉毋","航":"舟亢","亢":"亠几","練":"糹柬","雪":"雨彐","師":"𠂤帀","帀":"一巾","花":"艹化","郷":"乡阝","記":"言己","登":"癶豆","捨":"扌舍","舍":"人舌","勝":"月劵","劵":"龹力","龹":"丷夫","風":"几䖝","䖝":"丿虫","太":"大丶","換":"扌奐","奐":"𠂊冂八大","齊":"亠刀丫丿二丨","丫":"丷丨","置":"罒直","礼":"礻乚","役":"彳殳","内":"冂人","表":"龶𧘇","全":"人王","髪":"髟友","独":"犭虫","局":"尸𠃌口","約":"糹勺","旅":"方𠂉","節":"竹即","即":"卩","病":"疒丙","丙":"一内","而":"一𦓐","𦓐":"丿𦉫","𦉫":"冂丨丨","緑":"糹录","录":"彐氺","龠":"亼𠱠𠕁","𠱠":"口口口","𠕁":"冂卄","遊":"辶斿","斿":"方𠂉子","店":"广占","回":"囗口","港":"氵巷","巷":"共巳","共":"龷八","神":"礻申","葉":"艹枼","枼":"世木","寮":"宀尞","尞":"昚小","昚":"𡗜日","𡗜":"大丷","帽":"巾冒","冒":"冃目","冃":"冂二","刻":"亥刂","亥":"亠𠂈人","𠂈":"𠃋丿","悪":"亜心","面":"丆囬","囬":"囗","鬯":"𠚍匕","𠚍":"凵𠂭","差":"羊工","額":"客頁","客":"宀各","各":"夂口","配":"酉己","顔":"彦頁","彦":"产彡","県":"𠃊目小","運":"辶軍","軍":"冖車","誕":"言延","延":"廴丿","紙":"糹氏","弟":"丷𢎨","𢎨":"弔丿","弔":"弓丨","正":"一止","无":"一尢","虍":"⺊七","証":"言正","糸":"幺小","寒":"𡨄⺀","𡨄":"宀𠀎八","𠀎":"井一","象":"𠂊𫩏𧰨","𫩏":"囗丨","野":"里予","調":"言周","黃":"廿一由八","究":"穴九"};
+/* Chi tiết bộ thủ: hán tự, Hán Việt, nghĩa, cách nhớ */
+const RAD_VARIANTS = { '人': '亻', '水': '氵氺', '心': '忄', '手': '扌', '艸': '艹', '辵': '辶', '火': '灬', '犬': '犭', '刀': '刂', '言': '訁', '食': '飠', '衣': '衤', '示': '礻', '阜': '阝', '邑': '阝', '金': '釒', '糸': '糹', '网': '罒', '玉': '王', '老': '耂', '竹': '⺮', '足': '𧾷' };
+const radOf = (c) => RADICALS_214.find((r) => r[1] === c || (RAD_VARIANTS[r[1]] || '').includes(c));
+const hasPart = (c, set, d = 0) => set.includes(c) || (d < 5 && [...(KANJI_PARTS[c] || '')].some((x) => hasPart(x, set, d + 1)));
+function mnemonic(c, d = 0) {
+  return [...(KANJI_PARTS[c] || '')].map((x) => {
+    const r = radOf(x), k = KANJI_QUIZ_BANK.find((w) => w.jp === x);
+    if (r) return `${x} (${r[2]}: ${r[3]})`;
+    if (k) return `${x} (${k.hv || k.reading}: ${k.meaning})`;
+    return d < 2 && KANJI_PARTS[x] ? mnemonic(x, d + 1) : x;
+  }).join(' + ');
+}
+function showRadical(num) {
+  const r = RADICALS_214.find((x) => x[0] === num);
+  const set = r[1] + (RAD_VARIANTS[r[1]] || '');
+  speakJP(r[1]);
+  const list = KANJI_QUIZ_BANK.filter((w) => [...w.jp].some((c) => hasPart(c, set)));
+  const rows = list.map((w) => {
+    const how = [...w.jp].filter((c) => KANJI_PARTS[c]).map((c) => `${c} = ${mnemonic(c)}`).join(' ; ');
+    return `<div class="intro-card" style="text-align:left;margin-bottom:8px"><b style="font-size:30px">${w.jp}</b> ${w.reading}<br><b>Hán Việt:</b> ${w.hv || '—'} · <b>Nghĩa:</b> ${w.meaning}${how ? `<br><b>Cách nhớ:</b> ${how} → “${w.meaning}”` : ''}</div>`;
+  }).join('');
+  document.getElementById('studyContent').innerHTML = `<button class="btn btn-soft" onclick="renderRadicals214()">← 214 bộ</button>
+    <div class="intro-card" style="margin:10px 0"><div class="jp-big" style="font-size:60px">${set.split('').join(' ')}</div><h3>Bộ ${r[2]} — ${r[3]}</h3>
+    <p><b>Cách nhớ:</b> ${mnemonic(r[1]) ? `${r[1]} = ${mnemonic(r[1])} → “${r[3]}”` : `nhìn ${r[1]} và hình dung “${r[3]}”`}</p><p class="muted">${list.length} từ trong bài học có chứa bộ này</p></div>${rows}`;
+}
+/* Nghĩa kèm theo khi chép phạt */
+function meaningOf(q, ans) {
+  const keys = [ans, q];
+  for (const k of keys) {
+    const v = VOCAB_BANK.find((x) => [x.jp, x.kanji, x.romaji, x.meaning].includes(k));
+    if (v) return `${v.jp}${v.kanji ? ` (${v.kanji})` : ''} — ${v.meaning}`;
+    const a = KANA_FLAT.find((x) => [x.hira, x.kata, x.romaji].includes(k));
+    if (a) return `${a.hira} / ${a.kata} — đọc là “${a.romaji}”`;
+    const w = KANJI_QUIZ_BANK.find((x) => [x.jp, x.reading, x.meaning].includes(k));
+    if (w) return `${w.jp} (${w.reading}) — ${w.meaning}`;
+  }
+  return `${q} → ${ans}`;
+}
       const RANK_BADGES = [
+        { name: '🔥 Lửa 3 ngày', desc: 'Học liên tục 3 ngày.', check: (u) => (u.streak || 0) >= 3 },
+        { name: '🌋 Lửa 7 ngày', desc: 'Học liên tục 7 ngày.', check: (u) => (u.streak || 0) >= 7 },
+        { name: '☄️ Lửa 30 ngày', desc: 'Học liên tục 30 ngày.', check: (u) => (u.streak || 0) >= 30 },
+        { name: '🎋 Học trò Terakoya', desc: 'Hoàn thành 1 mục ở lớp Terakoya.', check: (u) => (u.bookDone || 0) >= 1 },
+        { name: '📜 Môn sinh chăm chỉ', desc: 'Hoàn thành 20 mục ở lớp Terakoya.', check: (u) => (u.bookDone || 0) >= 20 },
+        { name: '🏯 Trạng nguyên Terakoya', desc: 'Hoàn thành 100 mục ở lớp Terakoya.', check: (u) => (u.bookDone || 0) >= 100 },
+        { name: '💰 Heo đất', desc: 'Có 500 Xu.', check: (u) => (u.coins || 0) >= 500 },
+        { name: '👑 Phú ông', desc: 'Có 2000 Xu.', check: (u) => (u.coins || 0) >= 2000 },
+        { name: '🛍️ Khách quen', desc: 'Sở hữu 5 vật phẩm.', check: (u) => (u.owned || []).length >= 5 },
+        { name: '👗 Tín đồ thời trang', desc: 'Sở hữu 25 vật phẩm.', check: (u) => (u.owned || []).length >= 25 },
+        { name: '🏰 Nhà sưu tầm', desc: 'Sở hữu 60 vật phẩm.', check: (u) => (u.owned || []).length >= 60 },
+        { name: '🐾 Bạn của thú cưng', desc: 'Đang nuôi một thú cưng.', check: (u) => !!u.activePet },
+        { name: '🌟 Ngôi sao 1000', desc: 'Đạt 1000 ĐKN.', check: (u) => (u.xp || 0) >= 1000 },
+        { name: '🌌 Huyền thoại 5000', desc: 'Đạt 5000 ĐKN.', check: (u) => (u.xp || 0) >= 5000 },
         {
           name: 'Bậc 1: Tân Binh',
           desc: 'Đạt 10 ĐKN.',
@@ -4534,7 +4594,8 @@ let shopCat = 'Trang phục';
           modes = [
             { id: 'chart', label: '📖 Bảng Hira & Kata' },
             { id: 'kana_match', label: '🃏 Ghép đôi' },
-            { id: 'kana_quiz', label: '📝 Nhận diện' },
+            { id: 'kana_quiz', label: '📝 Nhận diện Hira' },
+            { id: 'kata_quiz', label: '📝 Nhận diện Kata' },
             { id: 'kana_write', label: '✍️ Viết chữ' },
             { id: 'kana_falling', label: '🌧️ Chữ rơi' },
             { id: 'kana_bingo', label: '🎯 Ô chữ' },
@@ -4632,6 +4693,7 @@ let shopCat = 'Trang phục';
           'word_scramble',
           'battle',
           'kana_quiz',
+          'kata_quiz',
           'kana_bingo',
         ];
         if (sessionModes.includes(mode)) initSession(mode);
@@ -4689,7 +4751,7 @@ let shopCat = 'Trang phục';
         } else if (mode === 'battle') {
           sessionPool = shuffle(getFilteredPool(BATTLE_BANK));
           sessionTotal = sessionPool.length;
-        } else if (mode === 'kana_quiz') {
+        } else if (mode === 'kana_quiz' || mode === 'kata_quiz') {
           sessionPool = shuffle(KANA_FLAT);
           sessionTotal = 6;
         } else if (mode === 'kana_bingo') {
@@ -4966,25 +5028,24 @@ let shopCat = 'Trang phục';
             sessionIdx++;
             renderSessionQuestion();
           });
-        } else if (currentMode === 'kana_quiz') {
+        } else if (currentMode === 'kana_quiz' || currentMode === 'kata_quiz') {
+          const ch = currentMode === 'kata_quiz' ? q.kata : q.hira;
           const opts = shuffle([
             q.romaji,
             ...shuffle(
               KANA_FLAT.map((x) => x.romaji).filter((r) => r !== q.romaji)
             ).slice(0, 3),
           ]);
-          el.innerHTML = `${hud}<div class="center"><div class="jp-big" style="font-size:78px;margin:10px 0;">${
-            q.hira
-          } / ${q.kata}</div><div class="options-grid">${opts
+          el.innerHTML = `${hud}<div class="center"><div class="jp-big" style="font-size:78px;margin:10px 0;">${ch}</div><div class="options-grid">${opts
             .map(
               (o) =>
-                `<button class="option-btn" onclick="answerSessionQuiz(this,'${o}','${q.romaji}','${q.hira}','kana')">${o}</button>`
+                `<button class="option-btn" onclick="answerSessionQuiz(this,'${o}','${q.romaji}','${ch}','kana')">${o}</button>`
             )
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
           startQuestionTimer(25, () => {
-            addWrongItem(q.hira, q.hira, q.romaji, 'kana');
+            addWrongItem(ch, ch, q.romaji, 'kana');
             sessionIdx++;
             renderSessionQuestion();
           });
@@ -5204,7 +5265,7 @@ let shopCat = 'Trang phục';
           'studyContent'
         ).innerHTML = `<div class="center" style="max-width:560px;margin:0 auto;"><h3 style="color:var(--primary-dark);margin-bottom:6px;">✍️ Chép phạt Hira/Kata (20 lần)</h3><p class="muted" style="margin-bottom:14px;">Câu hỏi: <b>${
           targetItem.q
-        }</b> — Gõ lại chính xác đáp án đủ 20 lần (không copy-paste).</p><div class="jp-big" style="font-size:40px;margin-bottom:10px;">${copyTargetText}</div><div class="pill" style="display:inline-block;margin-bottom:14px;font-size:16px;">Tiến độ: <b id="copyCountText">${copyCurrentCount}</b> / ${copyTargetCount}</div><div class="field"><input id="copyInput" type="text" placeholder="Gõ chính xác: ${copyTargetText}" onpaste="return false;" /></div><button class="btn btn-primary" onclick="submitCopy20('${targetItem.q.replace(
+        }</b> — Gõ lại chính xác đáp án đủ 20 lần (không copy-paste).</p><p style="font-weight:700;color:var(--primary-dark)">Nghĩa: ${meaningOf(targetItem.q, targetItem.ans)}</p><div class="jp-big" style="font-size:40px;margin-bottom:10px;">${copyTargetText}</div><div class="pill" style="display:inline-block;margin-bottom:14px;font-size:16px;">Tiến độ: <b id="copyCountText">${copyCurrentCount}</b> / ${copyTargetCount}</div><div class="field"><input id="copyInput" type="text" placeholder="Gõ chính xác: ${copyTargetText}" onpaste="return false;" /></div><button class="btn btn-primary" onclick="submitCopy20('${targetItem.q.replace(
           /'/g,
           "\\'"
         )}','${targetItem.ans.replace(
@@ -5349,7 +5410,7 @@ let shopCat = 'Trang phục';
         }/214)</h3><div style="display:flex;gap:8px;flex-wrap:wrap;"><input type="text" placeholder="Tìm theo bộ thủ, Hán Việt, nghĩa..." style="padding:9px 14px;border-radius:12px;border:1px solid var(--border);min-width:240px;" oninput="renderRadicals214(this.value)" value="${filter}" /><button class="btn btn-primary" onclick="setMode('radical_quiz')">📝 Kiểm tra bộ thủ</button></div></div><div class="radical-grid">${list
           .map(
             (r) =>
-              `<div class="radical-card" onclick="speakJP('${r[1]}')"><div class="radical-num">#${r[0]}</div><div class="radical-char">${r[1]}</div><div class="radical-hv">${r[2]}</div><div class="radical-mean">${r[3]}</div></div>`
+              `<div class="radical-card" onclick="showRadical(${r[0]})"><div class="radical-num">#${r[0]}</div><div class="radical-char">${r[1]}</div><div class="radical-hv">${r[2]}</div><div class="radical-mean">${r[3]}</div></div>`
           )
           .join('')}</div></div>`;
       }
