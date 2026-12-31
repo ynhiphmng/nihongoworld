@@ -50,7 +50,11 @@
   }
   function pairs(all, from) {
     const set = all.slice(from, from + 6);
-    if (!set.length) return menu();
+    if (!set.length) {
+      $().innerHTML = `<div class="intro-card"><h3>🎉 Ghép xong ${all.length} cặp</h3>${reward(all.length)}<button class="btn btn-soft" id="bkBack">← Danh sách</button></div>`;
+      document.getElementById('bkBack').onclick = menu;
+      return;
+    }
     const tiles = mix(set.flatMap((it, k) => [{ k, t: it.q }, { k, t: it.a }]));
     $().innerHTML = `<div class="intro-card"><h3>🃏 Ghép cặp (${from + 1}–${from + set.length}/${all.length})</h3><div class="options-grid">${tiles.map((x) => `<button class="option-btn" data-k="${x.k}">${esc(x.t)}</button>`).join('')}</div><button class="btn btn-soft" id="bkBack">← Danh sách</button></div>`;
     let first = null, left = set.length;
@@ -115,10 +119,19 @@
     document.getElementById('bkNext').onclick = () => next(it, ok);
   }
   function next(it, ok) { if (!ok) wrong.push(it); pos++; show(); }
+  function reward(correct) {
+    if (!correct) return '';
+    const g = rewardSessionComplete(10 + correct, 5 + Math.round(correct / 2));
+    const users = loadUsers(), u = users[currentUser];
+    if (u) { u.bookDone = (u.bookDone || 0) + 1; saveUsers(users); refreshHeaderAndStats(); }
+    burstConfetti();
+    return `<p><b>Thưởng: +${g.xp} ĐKN, +${g.coins} Xu</b></p>`;
+  }
   function finish() {
     const full = queue.length === ex.items.length;
     if (full) { done[ex.group + ex.id] = queue.length - wrong.length; save(); }
-    $().innerHTML = `<div class="intro-card"><h3>🎉 Đúng ${queue.length - wrong.length}/${queue.length}</h3>${wrong.length ? '<button class="btn btn-primary" id="bkAgain">Làm lại câu sai</button> ' : ''}<button class="btn btn-soft" id="bkBack">← Danh sách</button></div>`;
+    const gift = full ? reward(queue.length - wrong.length) : '';
+    $().innerHTML = `<div class="intro-card"><h3>🎉 Đúng ${queue.length - wrong.length}/${queue.length}</h3>${gift}${wrong.length ? '<button class="btn btn-primary" id="bkAgain">Làm lại câu sai</button> ' : ''}<button class="btn btn-soft" id="bkBack">← Danh sách</button></div>`;
     document.getElementById('bkBack').onclick = menu;
     if (wrong.length) { const w = wrong.slice(); document.getElementById('bkAgain').onclick = () => start(ex, w); }
   }
