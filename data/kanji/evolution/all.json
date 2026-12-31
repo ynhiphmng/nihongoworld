@@ -1,0 +1,92 @@
+[
+  {
+    "kanji": "日",
+    "meaning": "mặt trời, ngày",
+    "stages": [
+      "Hình mặt trời tròn có chấm giữa",
+      "Hình vuông có gạch ngang giữa",
+      "日"
+    ]
+  },
+  {
+    "kanji": "月",
+    "meaning": "mặt trăng, tháng",
+    "stages": [
+      "Hình trăng lưỡi liềm",
+      "Nét cong thành hai nét dọc",
+      "月"
+    ]
+  },
+  {
+    "kanji": "木",
+    "meaning": "cây, gỗ",
+    "stages": [
+      "Hình thân cây có cành và rễ",
+      "Các nét thẳng giao nhau",
+      "木"
+    ]
+  },
+  {
+    "kanji": "山",
+    "meaning": "núi",
+    "stages": [
+      "Hình ba ngọn núi nhô lên",
+      "Ba nét dọc trên nét ngang",
+      "山"
+    ]
+  },
+  {
+    "kanji": "川",
+    "meaning": "sông",
+    "stages": [
+      "Hình dòng nước chảy uốn lượn",
+      "Ba nét dọc song song",
+      "川"
+    ]
+  },
+  {
+    "kanji": "水",
+    "meaning": "nước",
+    "stages": [
+      "Hình dòng chảy chính và tia nước",
+      "Nét móc giữa và nét xiên hai bên",
+      "水"
+    ]
+  },
+  {
+    "kanji": "火",
+    "meaning": "lửa",
+    "stages": [
+      "Hình ngọn lửa bốc lên",
+      "Hai chấm hai bên chữ Nhân",
+      "火"
+    ]
+  },
+  {
+    "kanji": "人",
+    "meaning": "người",
+    "stages": [
+      "Hình người đứng nghiêng",
+      "Hai nét phẩy và mác",
+      "人"
+    ]
+  },
+  {
+    "kanji": "口",
+    "meaning": "miệng",
+    "stages": [
+      "Hình khuôn miệng mở",
+      "Hình hộp vuông",
+      "口"
+    ]
+  },
+  {
+    "kanji": "目",
+    "meaning": "mắt",
+    "stages": [
+      "Hình con mắt nằm ngang",
+      "Dựng dọc thành hình chữ nhật có hai gạch",
+      "目"
+    ]
+  }
+]
