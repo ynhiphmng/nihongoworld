@@ -1,4 +1,4 @@
-/* Bài tập sách: đủ mọi câu từ 3 file Word, mỗi dạng một trò chơi */
+/* Lớp học Terakoya: đủ mọi câu từ 3 file Word, mỗi dạng một trò chơi */
 (() => {
   const B = window.BOOK;
   if (!B) return;
@@ -19,7 +19,7 @@
     currentSection = 'book';
     document.getElementById('homeView').classList.add('hidden');
     document.getElementById('studyView').classList.remove('hidden');
-    document.getElementById('sectionTitle').textContent = '📚 Bài tập sách';
+    document.getElementById('sectionTitle').textContent = '🎋 Lớp học Terakoya';
     document.getElementById('modeChips').innerHTML = '';
     const box = document.getElementById('lessonFilterContainer');
     if (box) box.innerHTML = '';
@@ -123,10 +123,11 @@
     if (wrong.length) { const w = wrong.slice(); document.getElementById('bkAgain').onclick = () => start(ex, w); }
   }
 
-  const btn = document.createElement('button');
-  btn.className = 'btn btn-primary';
-  btn.textContent = '📚 Bài tập sách';
-  btn.style.cssText = 'position:fixed;left:14px;bottom:14px;z-index:900';
-  btn.onclick = open;
-  document.body.appendChild(btn);
+  const openOther = window.openSection;
+  window.openSection = (id, ...rest) => (id === 'book' ? open() : openOther(id, ...rest));
+  const css = document.createElement('style');
+  css.textContent = `#studyContent button, #studyContent select, #studyContent textarea { font-family: inherit; color: inherit; }
+    #studyContent .btn-primary { color: #fff; }
+    #studyContent select, #studyContent textarea { font-size: 16px; border: 2px solid #d9c8ee; border-radius: 12px; padding: 8px 12px; background: #fff; color: #4a3b5c; }`;
+  document.head.appendChild(css);
 })();
