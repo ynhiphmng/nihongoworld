@@ -1,0 +1,145 @@
+[
+ {
+  "lesson": 10,
+  "question": "ちかに（　）が ありますか。",
+  "options": [
+   "だれ",
+   "なに",
+   "どこ"
+  ],
+  "answer": "なに",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "うけつけに（　）が いますか。",
+  "options": [
+   "だれ",
+   "なに",
+   "いつ"
+  ],
+  "answer": "だれ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "ゆうびんきょくは（　）に ありますか。",
+  "options": [
+   "なに",
+   "だれ",
+   "どこ"
+  ],
+  "answer": "どこ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "ほんやは はなや（　）スーパーの あいだに あります。",
+  "options": [
+   "や",
+   "と",
+   "も"
+  ],
+  "answer": "と",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "ディズニーランドは どこですか。……ちばけん（　）。",
+  "options": [
+   "です",
+   "にです",
+   "います"
+  ],
+  "answer": "です",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "それは なん（　）ざっしですか。",
+  "options": [
+   "の",
+   "を",
+   "が"
+  ],
+  "answer": "の",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "まいにち 7時（　）おきます。",
+  "options": [
+   "で",
+   "に",
+   "へ"
+  ],
+  "answer": "に",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "でんしゃ（　）かいしゃへ いきます。",
+  "options": [
+   "を",
+   "に",
+   "で"
+  ],
+  "answer": "で",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "わたしは サッカー（　）すきです。",
+  "options": [
+   "が",
+   "を",
+   "に"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "としょかん（　）べんきょうします。",
+  "options": [
+   "に",
+   "で",
+   "へ"
+  ],
+  "answer": "で",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "いすの したに ねこが（　）。",
+  "options": [
+   "あります",
+   "います",
+   "です"
+  ],
+  "answer": "います",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "この まちは（　）です。",
+  "options": [
+   "にぎやかな",
+   "にぎやか",
+   "にぎやかい"
+  ],
+  "answer": "にぎやか",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 10,
+  "question": "わたしは ちち（　）とけいを もらいました。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": "に",
+  "explain": "Chọn đáp án đúng"
+ }
+]

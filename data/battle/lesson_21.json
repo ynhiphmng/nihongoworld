@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": 21,
+  "question": "ミラーさんは もう（　）と おもいます。",
+  "options": [
+   "かえります",
+   "かえった",
+   "かえって"
+  ],
+  "answer": "かえった",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "ミラーさんは この ニュースを（　）と おもいます。",
+  "options": [
+   "しりません",
+   "しらない",
+   "しっている"
+  ],
+  "answer": "しらない",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "あたらしい くうこうに ついて どう（　）か。",
+  "options": [
+   "いいます",
+   "おもいます",
+   "かんがえます"
+  ],
+  "answer": "おもいます",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "あした パーティーに いく（　）？",
+  "options": [
+   "でしょう",
+   "です",
+   "ましょう"
+  ],
+  "answer": "でしょう",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "ミラーさんは「らいしゅう しゅっちょうします」と（　）。",
+  "options": [
+   "いいました",
+   "おもいました",
+   "はなしました"
+  ],
+  "answer": "いいました",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "かいぎで なにか いけんを（　）か。",
+  "options": [
+   "おもいました",
+   "いいました",
+   "みました"
+  ],
+  "answer": "いいました",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "とうきょうで サッカーの しあい（　）あります。",
+  "options": [
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 21,
+  "question": "もう おそいですから、かえらない（　）……。",
+  "options": [
+   "と",
+   "が",
+   "を"
+  ],
+  "answer": "と",
+  "explain": "Chọn đáp án đúng"
+ }
+]

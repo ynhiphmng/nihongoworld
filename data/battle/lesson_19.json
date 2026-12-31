@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": 19,
+  "question": "うまに（　）ことが ありますか。",
+  "options": [
+   "のる",
+   "のった",
+   "のって"
+  ],
+  "answer": "のった",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "にちようびは テニスを（　）、えいがを みたり します。",
+  "options": [
+   "して",
+   "した",
+   "したり"
+  ],
+  "answer": "したり",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "さむく（　）。",
+  "options": [
+   "なりました",
+   "なります",
+   "なって) (đã trở nên lạnh"
+  ],
+  "answer": "なりました",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "げんき（　）なりました。",
+  "options": [
+   "く",
+   "に",
+   "で"
+  ],
+  "answer": "に",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "いちども ふじさんに のぼった ことが（　）。",
+  "options": [
+   "あります",
+   "ありません",
+   "います"
+  ],
+  "answer": "ありません",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "3がつに なって、だんだん（　）なりました。",
+  "options": [
+   "あたたかい",
+   "あたたかく",
+   "あたたかに"
+  ],
+  "answer": "あたたかく",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "おかげさまで、げんきに（　）。",
+  "options": [
+   "なりました",
+   "しました",
+   "います"
+  ],
+  "answer": "なりました",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 19,
+  "question": "もうすぐ 25さいに（　）。",
+  "options": [
+   "なります",
+   "します",
+   "あります"
+  ],
+  "answer": "なります",
+  "explain": "Chọn đáp án đúng"
+ }
+]

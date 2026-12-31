@@ -1,0 +1,222 @@
+[
+ {
+  "lesson": 14,
+  "question": "ここに なまえを（　）ください。",
+  "options": [
+   "かく",
+   "かいて",
+   "かきて"
+  ],
+  "answer": "かいて",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "いま ミラーさんは でんわを（　）。",
+  "options": [
+   "かけて います",
+   "かけます",
+   "かけて ください"
+  ],
+  "answer": "かけて います",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "あついですね。まどを（　）。",
+  "options": [
+   "あけましょうか",
+   "あけて います",
+   "あけました"
+  ],
+  "answer": "あけましょうか",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "にもつを もちましょうか。……（　）。",
+  "options": [
+   "いいえ、けっこうです",
+   "いいえ、いけません",
+   "はい、いいです"
+  ],
+  "answer": "いいえ、けっこうです",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "しおを（　）ください。",
+  "options": [
+   "とって",
+   "とりて",
+   "とて"
+  ],
+  "answer": "とって",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "いま あめが（　）います。",
+  "options": [
+   "ふって",
+   "ふる",
+   "ふり"
+  ],
+  "answer": "ふって",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "しんごうを みぎ（　）まがって ください。",
+  "options": [
+   "を",
+   "へ",
+   "で"
+  ],
+  "answer": "へ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "あめ（　）ふって います。",
+  "options": [
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "サントスさんは どこですか。……いま かいぎしつで はなして（　）。",
+  "options": [
+   "います",
+   "ください",
+   "ましょう"
+  ],
+  "answer": "います",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "すみません（　）、しおを とって ください。",
+  "options": [
+   "が",
+   "を",
+   "は"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "いきます",
+  "options": [
+   "いきて",
+   "いいて",
+   "いって"
+  ],
+  "answer": "いって",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "のみます",
+  "options": [
+   "のんで",
+   "のみで",
+   "のって"
+  ],
+  "answer": "のんで",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "いそぎます",
+  "options": [
+   "いそって",
+   "いそいで",
+   "いそんで"
+  ],
+  "answer": "いそいで",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "よびます",
+  "options": [
+   "よびて",
+   "よって",
+   "よんで"
+  ],
+  "answer": "よんで",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "かえります",
+  "options": [
+   "かえって",
+   "かえりて",
+   "かえんで"
+  ],
+  "answer": "かえって",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "かします",
+  "options": [
+   "かして",
+   "かいて",
+   "かって"
+  ],
+  "answer": "かして",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "たちます",
+  "options": [
+   "たって",
+   "たちて",
+   "たんで"
+  ],
+  "answer": "たって",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "しにます",
+  "options": [
+   "しにて",
+   "しんで",
+   "しって"
+  ],
+  "answer": "しんで",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "もちます",
+  "options": [
+   "もって",
+   "もちて",
+   "もんで"
+  ],
+  "answer": "もって",
+  "explain": "Chọn thể て đúng"
+ },
+ {
+  "lesson": 14,
+  "question": "おしえます",
+  "options": [
+   "おしえって",
+   "おしえて",
+   "おしいて"
+  ],
+  "answer": "おしえて",
+  "explain": "Chọn thể て đúng"
+ }
+]

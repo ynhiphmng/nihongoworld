@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": 18,
+  "question": "わたしは ピアノを ひく（　）が できます。",
+  "options": [
+   "こと",
+   "もの",
+   "の"
+  ],
+  "answer": "こと",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "ミラーさんは にほんご（　）できます。",
+  "options": [
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "ねる（　）、にっきを かきます。",
+  "options": [
+   "まえに",
+   "あとで",
+   "から"
+  ],
+  "answer": "まえに",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "しょくじ（　）まえに、てを あらいます。",
+  "options": [
+   "を",
+   "が",
+   "の"
+  ],
+  "answer": "の",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "にほんでは（　）うまを みる ことが できません。",
+  "options": [
+   "なかなか",
+   "ぜひ",
+   "とくに"
+  ],
+  "answer": "なかなか",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "なつやすみに（　）ほっかいどうへ いきたいです。",
+  "options": [
+   "なかなか",
+   "ぜひ",
+   "あまり"
+  ],
+  "answer": "ぜひ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "わたしの しゅみは えいがを（　）ことです。",
+  "options": [
+   "みます",
+   "みる",
+   "みて"
+  ],
+  "answer": "みる",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 18,
+  "question": "10メートル（　）およぐ ことが できます。",
+  "options": [
+   "が",
+   "を",
+   "に"
+  ],
+  "answer": "を",
+  "explain": "Chọn đáp án đúng"
+ }
+]

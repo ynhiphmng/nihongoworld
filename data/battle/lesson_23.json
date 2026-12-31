@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": 23,
+  "question": "としょかんで ほんを かりる（　）、カードが いります。",
+  "options": [
+   "と",
+   "とき",
+   "から"
+  ],
+  "answer": "とき",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "この ボタンを おす（　）、おつりが でます。",
+  "options": [
+   "と",
+   "とき",
+   "が"
+  ],
+  "answer": "と",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "ひま（　）とき、うちへ きませんか。",
+  "options": [
+   "だ",
+   "な",
+   "の"
+  ],
+  "answer": "な",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "つまが びょうき（　）とき、かいしゃを やすみます。",
+  "options": [
+   "だ",
+   "な",
+   "の"
+  ],
+  "answer": "の",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "こうえん（　）さんぽします。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": "を",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "はし（　）わたります。",
+  "options": [
+   "を",
+   "に",
+   "で"
+  ],
+  "answer": "を",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "こうさてんを みぎ（　）まがって ください。",
+  "options": [
+   "を",
+   "へ",
+   "で"
+  ],
+  "answer": "へ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 23,
+  "question": "おと（　）ちいさいです。",
+  "options": [
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ }
+]

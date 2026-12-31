@@ -1,0 +1,101 @@
+[
+ {
+  "lesson": 16,
+  "question": "あさ ジョギングを（　）、シャワーを あびます。",
+  "options": [
+   "します",
+   "して",
+   "した"
+  ],
+  "answer": "して",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "ミラーさんは（　）、げんきです。",
+  "options": [
+   "わかいで",
+   "わかくて",
+   "わかいて"
+  ],
+  "answer": "わかくて",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "この まちは しずか（　）、きれいです。",
+  "options": [
+   "で",
+   "くて",
+   "に"
+  ],
+  "answer": "で",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "おかねを いれて（　）、ボタンを おして ください。",
+  "options": [
+   "から",
+   "まで",
+   "に"
+  ],
+  "answer": "から",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "でんしゃ（　）おります。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": "を",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "バス（　）のります。",
+  "options": [
+   "を",
+   "に",
+   "で"
+  ],
+  "answer": "に",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "ちゅうがっこう（　）でました。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": "を",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "ミラーさんは せ（　）たかいです。",
+  "options": [
+   "は",
+   "が",
+   "を"
+  ],
+  "answer": "が",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 16,
+  "question": "あの かみが（　）ひとです。",
+  "options": [
+   "ながいで",
+   "ながくて",
+   "ながい"
+  ],
+  "answer": "ながい",
+  "explain": "Chọn đáp án đúng"
+ }
+]

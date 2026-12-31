@@ -1,0 +1,152 @@
+[
+ {
+  "lesson": 2,
+  "question": "(Vật trong tay mình) （　）は わたしの かぎです。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "これ",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "(Vật trong tay người nghe) （　）は なんですか。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "それ",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "(Vật ở xa cả hai) （　）は だれの くるまですか。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "あれ",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "(Gần mình) （　）ほんは わたしのです。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "この",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "(Gần người nghe) （　）かさは あなたのですか。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "その",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "(Xa cả hai) （　）ひとは どなたですか。",
+  "options": [
+   "これ",
+   "それ",
+   "あれ",
+   "この",
+   "その",
+   "あの"
+  ],
+  "answer": "あの",
+  "explain": "Điền từ chỉ định"
+ },
+ {
+  "lesson": 2,
+  "question": "それは じしょですか。……はい、（　）。",
+  "options": [
+   "そうです",
+   "ちがいます",
+   "そうですか"
+  ],
+  "answer": "そうです",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 2,
+  "question": "これは（　）ざっしですか。……カメラの ざっしです。",
+  "options": [
+   "だれの",
+   "なんの",
+   "どれ"
+  ],
+  "answer": "なんの",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 2,
+  "question": "これは「1」ですか、「7」ですか。……（　）。",
+  "options": [
+   "はい、そうです",
+   "いいえ",
+   "「7」です"
+  ],
+  "answer": "「7」です",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 2,
+  "question": "あの かばんは だれのですか。……さとうさん（　）です。",
+  "options": [
+   "の",
+   "は",
+   "も"
+  ],
+  "answer": "の",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 2,
+  "question": "（　）は てちょうです。",
+  "options": [
+   "この",
+   "これ",
+   "その"
+  ],
+  "answer": "これ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 2,
+  "question": "この かさは あなたのですか。……いいえ、（　）。",
+  "options": [
+   "そうです",
+   "ちがいます",
+   "そうですか"
+  ],
+  "answer": "ちがいます",
+  "explain": "Chọn đáp án đúng"
+ }
+]

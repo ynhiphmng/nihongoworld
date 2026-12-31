@@ -1,0 +1,57 @@
+[
+ {
+  "lesson": 5,
+  "question": "（　）にほんへ きましたか。……3月です。",
+  "options": [
+   "なん",
+   "いつ",
+   "どこ"
+  ],
+  "answer": "いつ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 5,
+  "question": "（　）と いきますか。……かぞくと いきます。",
+  "options": [
+   "だれ",
+   "なに",
+   "どこ"
+  ],
+  "answer": "だれ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 5,
+  "question": "きのう どこへも（　）。",
+  "options": [
+   "いきました",
+   "いきます",
+   "いきませんでした"
+  ],
+  "answer": "いきませんでした",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 5,
+  "question": "この でんしゃは こうしえんへ いきますか。……いいえ、つぎの ふつうです（　）。",
+  "options": [
+   "か",
+   "よ",
+   "へ"
+  ],
+  "answer": "よ",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 5,
+  "question": "（　）で いきますか。……しんかんせんで いきます。",
+  "options": [
+   "なに",
+   "だれ",
+   "いつ"
+  ],
+  "answer": "なに",
+  "explain": "Chọn đáp án đúng"
+ }
+]

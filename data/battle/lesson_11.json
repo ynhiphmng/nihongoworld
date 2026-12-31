@@ -1,0 +1,261 @@
+[
+ {
+  "lesson": 11,
+  "question": "1人",
+  "options": [
+   "ひとり",
+   "いちにん",
+   "ひとにん"
+  ],
+  "answer": "ひとり",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "2人",
+  "options": [
+   "ふたにん",
+   "ふたり",
+   "にり"
+  ],
+  "answer": "ふたり",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "4人",
+  "options": [
+   "よにん",
+   "よんにん",
+   "しにん"
+  ],
+  "answer": "よにん",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "4つ",
+  "options": [
+   "よつ",
+   "よっつ",
+   "しつ"
+  ],
+  "answer": "よっつ",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "5つ",
+  "options": [
+   "ごつ",
+   "いつつ",
+   "いつ"
+  ],
+  "answer": "いつつ",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "6つ",
+  "options": [
+   "むっつ",
+   "ろくつ",
+   "むつ"
+  ],
+  "answer": "むっつ",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "8つ",
+  "options": [
+   "はちつ",
+   "やつ",
+   "やっつ"
+  ],
+  "answer": "やっつ",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "9つ",
+  "options": [
+   "ここのつ",
+   "きゅうつ",
+   "くつ"
+  ],
+  "answer": "ここのつ",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "10",
+  "options": [
+   "じゅうつ",
+   "とお",
+   "とう"
+  ],
+  "answer": "とお",
+  "explain": "Cách đọc số đếm"
+ },
+ {
+  "lesson": 11,
+  "question": "りんごを（　）かいましたか。……4つ かいました。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "いくつ",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "かぞくは（　）ですか。……4人です。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "なんにん",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "きってを（　）かいましたか。……5まい かいました。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "なんまい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "1しゅうかんに（　）テニスを しますか。……2回 します。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "なんかい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "にほんごを（　）べんきょうしましたか。……3年 べんきょうしました。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "どのくらい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "おおさかから とうきょうまで しんかんせんで（　）かかりますか。……2じかんはん かかります。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "どのくらい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "くるまは（　）ありますか。……2台 あります。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "なんだい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "きょうしつに がくせいが 20人（　）います。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "ぐらい",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "やすみは にちようび（　）です。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "だけ",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ },
+ {
+  "lesson": 11,
+  "question": "この かいしゃに がいこくじんの しゃいんが 1人（　）います。",
+  "options": [
+   "いくつ",
+   "なんにん",
+   "なんまい",
+   "なんかい",
+   "なんだい",
+   "どのくらい",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": "だけ",
+  "explain": "Điền từ nghi vấn hoặc từ thích hợp"
+ }
+]

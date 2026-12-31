@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": 20,
+  "question": "Nói với bạn thân: 「いっしょに ごはんを（　）？」",
+  "options": [
+   "たべません",
+   "たべない",
+   "たべなかった"
+  ],
+  "answer": "たべない",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "Bạn thân hỏi 「きのう テレビを みた？」, trả lời không xem: 「（　）、みなかった」",
+  "options": [
+   "はい",
+   "うん",
+   "ううん"
+  ],
+  "answer": "ううん",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "Nói với cấp trên, cách nói đúng là:",
+  "options": [
+   "あした しゅっちょうします",
+   "あした しゅっちょうする",
+   "あした しゅっちょうした"
+  ],
+  "answer": "あした しゅっちょうします",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "「この カレー、からい（　）、おいしい」",
+  "options": [
+   "けど",
+   "から",
+   "ので"
+  ],
+  "answer": "けど",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "「（　）が いい？ コーヒー？ こうちゃ？」",
+  "options": [
+   "どっち",
+   "どれ",
+   "どの"
+  ],
+  "answer": "どっち",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "Dạng thân mật của 「ひまじゃ ありません」 là:",
+  "options": [
+   "ひまじゃ ない",
+   "ひまじゃ なかった",
+   "ひまだ"
+  ],
+  "answer": "ひまじゃ ない",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "Dạng thân mật của 「いきませんでした」 là:",
+  "options": [
+   "いかない",
+   "いかなかった",
+   "いった"
+  ],
+  "answer": "いかなかった",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 20,
+  "question": "Dạng thân mật của 「おいしくなかったです」 là:",
+  "options": [
+   "おいしくない",
+   "おいしくなかった",
+   "おいしかった"
+  ],
+  "answer": "おいしくなかった",
+  "explain": "Chọn đáp án đúng"
+ }
+]

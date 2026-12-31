@@ -1,0 +1,57 @@
+[
+ {
+  "lesson": 7,
+  "question": "はし（　）ごはんを たべます。",
+  "options": [
+   "を",
+   "で",
+   "に"
+  ],
+  "answer": "で",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 7,
+  "question": "ぎんこう（　）おかねを かりました。",
+  "options": [
+   "から",
+   "を",
+   "で"
+  ],
+  "answer": "から",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 7,
+  "question": "もう ひるごはんを たべましたか。……いいえ、（　）。",
+  "options": [
+   "たべませんでした",
+   "まだです",
+   "もうです"
+  ],
+  "answer": "まだです",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 7,
+  "question": "「ありがとう」は えいご（　）なんですか。",
+  "options": [
+   "を",
+   "に",
+   "で"
+  ],
+  "answer": "で",
+  "explain": "Chọn đáp án đúng"
+ },
+ {
+  "lesson": 7,
+  "question": "せんせい（　）ねんがじょうを かきます。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": "に",
+  "explain": "Chọn đáp án đúng"
+ }
+]
