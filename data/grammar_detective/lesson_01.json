@@ -1,0 +1,37 @@
+[
+ {
+  "lesson": 1,
+  "sentence": "わたしは ランさんです。",
+  "wrong": "わたしは ランさんです。",
+  "answer": "わたしは ランです。",
+  "explain": "1.7 câu 1"
+ },
+ {
+  "lesson": 1,
+  "sentence": "ミラーさんは かいしゃいんです。グプタさんは も かいしゃいんです。",
+  "wrong": "ミラーさんは かいしゃいんです。グプタさんは も かいしゃいんです。",
+  "answer": "グプタさんも かいしゃいんです。",
+  "explain": "1.7 câu 2"
+ },
+ {
+  "lesson": 1,
+  "sentence": "わたしは ベトナムです。(tôi là người Việt Nam)",
+  "wrong": "わたしは ベトナムです。(tôi là người Việt Nam)",
+  "answer": "わたしは ベトナムじんです。",
+  "explain": "1.7 câu 3"
+ },
+ {
+  "lesson": 1,
+  "sentence": "わたしは がくせいくないです。",
+  "wrong": "わたしは がくせいくないです。",
+  "answer": "わたしは がくせいじゃ ありません。",
+  "explain": "1.7 câu 4"
+ },
+ {
+  "lesson": 1,
+  "sentence": "ミラーさんは IMC しゃいんです。",
+  "wrong": "ミラーさんは IMC しゃいんです。",
+  "answer": "ミラーさんは IMCの しゃいんです。",
+  "explain": "1.7 câu 5"
+ }
+]
