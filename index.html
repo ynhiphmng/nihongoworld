@@ -1959,37 +1959,17 @@
         }
       }
     
-      /* Nhân vật mới: mắt to, má hồng, tóc mái, biểu cảm */
-      .player-chibi .p-hair { left: 6px; width: 46px; height: 46px; top: -2px; background: #6b4a5e; border-radius: 50% 50% 38% 38%; }
-      .player-chibi .p-face { top: 8px; left: 10px; width: 38px; height: 34px; box-sizing: border-box; border-radius: 46% 46% 50% 50%; }
-      .player-chibi .p-face:before, .player-chibi .p-face:after { display: none; }
-      .player-chibi .p-bangs { position: absolute; z-index: 4; top: 4px; left: 11px; width: 36px; height: 14px; background: #6b4a5e; border-radius: 50% 50% 60% 20% / 80% 80% 60% 40%; }
-      .player-chibi .p-face i { position: absolute; display: block; }
-      .player-chibi .p-eye { top: 13px; left: 7px; width: 6px; height: 8px; border-radius: 50%; background: radial-gradient(circle at 65% 28%, #fff 0 1.6px, #4a3048 2px); }
-      .player-chibi .p-eye.r { left: 23px; }
-      .player-chibi .p-blush { top: 21px; left: 2px; width: 7px; height: 4px; border-radius: 50%; background: #ff9fb0; opacity: .75; }
-      .player-chibi .p-blush.r { left: 27px; }
-      .player-chibi .p-mouth { top: 23px; left: 14px; width: 8px; height: 4px; border-bottom: 2px solid #a4506a; border-radius: 0 0 8px 8px; }
-      .player-chibi .p-body { top: 40px; left: 13px; width: 32px; height: 30px; border-radius: 12px 12px 14px 14px; }
-      .player-chibi .p-body:after { content: ''; position: absolute; top: -1px; left: 8px; border: 6px solid transparent; border-top-color: #fff; }
-      .player-chibi .p-arm { width: 9px; height: 20px; left: 6px; }
-      .player-chibi .p-arm.r { left: 43px; }
-      .player-chibi .p-leg { top: 69px; left: 17px; width: 9px; border-radius: 4px 4px 7px 7px; }
-      .player-chibi .p-leg.r { left: 32px; }
-      .player-chibi.state-happy .p-eye, .player-chibi.face-smile .p-eye { background: none; border-top: 2.5px solid #4a3048; height: 5px; top: 15px; }
-      .player-chibi.face-wink .p-eye.r { background: none; border-top: 2.5px solid #4a3048; height: 4px; top: 16px; }
-      .player-chibi.face-love .p-eye, .player-chibi.face-star .p-eye { background: none; width: 9px; height: 10px; top: 11px; font: normal 11px/10px sans-serif; color: #e0436b; }
-      .player-chibi.face-love .p-eye:after { content: '♥'; }
-      .player-chibi.face-star .p-eye { color: #d99a00; }
-      .player-chibi.face-star .p-eye:after { content: '★'; }
-      .player-chibi.face-wow .p-mouth { width: 6px; height: 6px; left: 15px; top: 22px; border: 2px solid #a4506a; border-radius: 50%; }
-      .player-chibi.outfit-seifuku .p-body { background: #34457a; border-color: #222d55; }
-      .player-chibi.outfit-sakura .p-body { background: #ffc1d6; border-color: #e0779c; }
-      .player-chibi.outfit-matcha .p-body { background: #a5c97a; border-color: #6f9448; }
-      .player-chibi .p-hand, .player-chibi .p-pet { position: absolute; z-index: 6; font-size: 20px; }
-      .player-chibi .p-hand { top: 48px; left: 44px; }
-      .player-chibi .p-pet { top: 62px; left: -20px; }
-</style>
+
+      .player-chibi { width: 76px; height: 112px; }
+      .sv-arm, .sv-leg { transform-box: fill-box; transform-origin: top center; }
+      .state-walk .sv-leg, .state-walk .sv-arm.r { animation: pWalkLeg .36s linear infinite alternate; }
+      .state-walk .sv-leg.r, .state-walk .sv-arm { animation: pWalkLeg .36s linear infinite alternate-reverse; }
+      .state-run .sv-leg, .state-run .sv-arm.r { animation: pWalkLeg .2s linear infinite alternate; }
+      .state-run .sv-leg.r, .state-run .sv-arm { animation: pWalkLeg .2s linear infinite alternate-reverse; }
+      .state-happy .sv-arm { transform: rotate(140deg); }
+      .state-happy .sv-arm.r { transform: rotate(-140deg); }
+      .shop-preview { width: 90px; height: 112px; margin: 6px auto; }
+    </style>
   </head>
   <body>
     <canvas id="confetti-canvas"></canvas>
@@ -2076,12 +2056,6 @@
         >
           Xu: 0
         </div>
-        <button
-          class="btn btn-primary"
-          onclick="window.NihongoGame && window.NihongoGame.open ? window.NihongoGame.open() : alert('Đang tải Nihongo World... Hãy kiểm tra src/nihongo-app.js')"
-        >
-          🌸 Vào Nihongo World
-        </button>
         <button class="btn btn-soft" onclick="openSection('sim')">
           🏪 Mô phỏng
         </button>
@@ -3052,6 +3026,106 @@
           val: 1,
         },
       ];
+/* ===== Nhân vật SVG, phân loại chợ vật phẩm ===== */
+const SLOT = { theme: 'activeTheme', frame: 'activeFrame', outfit: 'activeOutfit', acc: 'activeAcc', hand: 'activeHand', pet: 'activePet', face: 'activeFace', hair: 'activeHair', color: 'activeColor', shoes: 'activeShoes', glasses: 'activeGlasses', back: 'activeBack' };
+const P = (d, f, x = '') => `<path d="${d}" fill="${f}" ${x}/>`;
+const C = (x, y, r, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const L = (d, c = '#4a3048', w = 1.6) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const T = (x, y, s, t) => `<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle">${t}</text>`;
+function chibiSVG(u) {
+  const hc = { black: '#2b2430', blonde: '#e8bd55', pink: '#ef86ad', blue: '#5b8fd9', silver: '#b9bfd0', red: '#b8483b', purple: '#8a5fc4' }[u.activeColor] || '#6b4a5e';
+  const o = u.activeOutfit || '';
+  // [màu áo, màu quần/váy, màu tay áo, da chân]
+  const [c, d, sl] = { yukata: ['#64b5f6', '#1976d2'], kimono: ['#f48fb1', '#c2185b'], ninja: ['#2d2638', '#1b1524'], seifuku: ['#fff', '#34457a'], sakura: ['#ffc1d6', '#ff9dbf'], matcha: ['#a5c97a', '#5d6b52'], aodai: ['#e94f64', '#fff'], suit: ['#3d4355', '#2b2f3d'], sport: ['#e8533f', '#2f3b55'], overall: ['#ffe08a', '#5279b8'], princess: ['#c9a6ff', '#a97cf0'], santa: ['#d93a3a', '#a82a2a'], samurai: ['#8c2f2f', '#33303c'], coat: ['#b98a5e', '#4b4453'], pajama: ['#bfe3f5', '#9fd0ea'] }[o] || ['#9d79d6', '#544365'];
+  const skin = '#ffe0c8';
+  const long = ['yukata', 'kimono'].includes(o);
+  const skirt = { seifuku: 'M19 62H41L45 74H15Z', sakura: 'M20 60H40L48 78H12Z', princess: 'M21 58H39Q54 76 53 88H7Q6 76 21 58Z', santa: 'M19 62H41L43 72H17Z' }[o];
+  const legs = [23, 31].map((x, i) => {
+    const s = u.activeShoes || '';
+    const col = { sneaker: '#fff', boots: '#7a4a2c', geta: '#c89058', maryjane: '#c4314b', rain: '#f4c430', skate: '#6ec6e6', heels: '#e0559a', slipper: '#ffb3c7' }[s] || '#3d3050';
+    let shoe = `<rect x="${x - 1}" y="88" width="9" height="6" rx="3" fill="${col}"/>`;
+    if (s === 'boots' || s === 'rain') shoe += `<rect x="${x}" y="80" width="7" height="11" fill="${col}"/>`;
+    if (s === 'sneaker') shoe += L(`M${x} 92h7`, '#e8533f');
+    if (s === 'geta') shoe += P(`M${x} 94h2v3h-2zM${x + 5} 94h2v3h-2z`, '#8a5a30');
+    if (s === 'maryjane') shoe += L(`M${x} 87h7`, col);
+    if (s === 'skate') shoe += C(x + 1, 95, 2, '#444') + C(x + 6, 95, 2, '#444');
+    if (s === 'heels') shoe += P(`M${x - 1} 92h2v5h-2z`, col);
+    if (s === 'slipper') shoe += C(x + 3.5, 89, 2.2, '#fff');
+    const leg = skirt && o !== 'santa' ? skin : ['sakura', 'princess'].includes(o) ? skin : d;
+    return `<g class="sv-leg ${i ? 'r' : ''}"><rect x="${x}" y="68" width="7" height="22" rx="3" fill="${leg}"/>${shoe}</g>`;
+  }).join('');
+  const arms = [15, 39].map((x, i) => `<g class="sv-arm ${i ? 'r' : ''}"><rect x="${x}" y="45" width="6" height="22" rx="3" fill="${skin}"/><rect x="${x - (long ? 3 : 0)}" y="44" width="${long ? 12 : 6}" height="${long ? 17 : o === 'sport' || !o ? 9 : 18}" rx="3" fill="${sl || c}"/></g>`).join('');
+  let body = P('M21 44Q30 41 39 44L40 70H20Z', c);
+  if (!skirt) body += P('M20 63H40V71H20Z', d);
+  if (skirt) body += P(skirt, d);
+  if (long) body += P('M20 44Q30 41 40 44L43 86H17Z', c) + L('M24 44L32 56L36 44', '#fff', 2.5) + P('M19 57H41V64H19Z', d) + C(23, 76, 2, '#fff') + C(36, 80, 2, '#fff');
+  if (o === 'seifuku') body += P('M20 44L30 55L40 44L36 42L30 48L24 42Z', d) + P('M30 53L26 61H34Z', '#d93a3a') + L('M24 62L22 74M36 62L38 74', '#fff', 0.8);
+  if (o === 'sakura') body += T(30, 57, 9, '🌸');
+  if (o === 'matcha') body += L('M21 45Q30 55 39 45', '#6f9448', 4) + L('M28 50v9M32 50v9', '#fff', 1) + L('M23 63h14', '#6f9448');
+  if (o === 'aodai') body += P('M21 44H39L43 86L32 84L30 62L28 84L17 86Z', c) + L('M27 43h6', '#ffd66b', 2.5);
+  if (o === 'suit') body += P('M26 43L30 56L34 43Z', '#fff') + P('M29 46h2l2 10-3 3-3-3Z', '#d93a3a');
+  if (o === 'sport') body += L('M23 45V69M37 45V69', '#fff', 2);
+  if (o === 'overall') body += P('M24 52H36V64H24Z', d) + L('M24 52L22 44M36 52L38 44', d, 3) + C(26, 55, 1.2, '#ffd66b') + C(34, 55, 1.2, '#ffd66b');
+  if (o === 'princess') body += L('M22 58h16', '#ffd66b', 2.5) + C(17, 80, 2, '#fff') + C(30, 76, 2, '#fff') + C(43, 82, 2, '#fff');
+  if (o === 'santa') body += L('M20 45h20M17 72h26M30 46v18', '#fff', 3) + L('M20 62h20', '#222', 3);
+  if (o === 'ninja') body += L('M20 61h20', '#d93a3a', 3) + L('M23 45L37 60', '#8a8398', 2);
+  if (o === 'samurai') body += P('M17 43h9v10h-9zM34 43h9v10h-9z', '#c9a13b') + L('M22 52h16M22 57h16M22 62h16', '#c9a13b');
+  if (o === 'coat') body += P('M20 43H40L43 76H17Z', c) + L('M30 46V75', '#7a5436') + L('M22 43q8 8 16 0', '#d93a3a', 4);
+  if (o === 'pajama') body += T(25, 56, 6, '⭐') + T(35, 66, 6, '🌙');
+  const b = u.activeBack;
+  const back = b === 'angel' ? P('M22 50Q-4 30 4 58Q10 68 22 60ZM38 50Q64 30 56 58Q50 68 38 60Z', '#fff', 'stroke="#c9d6ea"') : b === 'butterfly' ? P('M25 52Q0 30 6 55Q0 75 25 60ZM35 52Q60 30 54 55Q60 75 35 60Z', '#b48cff', 'opacity=".85"') : b === 'cape' ? P('M20 45H40L50 82H10Z', '#c4314b') : b === 'bag' ? '<rect x="11" y="46" width="38" height="20" rx="7" fill="#e8533f"/>' : b === 'katana' ? L('M8 72L50 36', '#555', 4) + L('M46 39L54 32', '#c9a13b', 5) : '';
+  const h = u.activeHair || '';
+  let hairB = P('M12 26Q10 3 30 3T48 26Q50 40 42 40H18Q10 40 12 26Z', hc);
+  if (h === 'long') hairB += P('M12 24Q6 55 14 62H46Q54 55 48 24Z', hc);
+  if (h === 'twin') hairB += P('M13 20Q-2 30 6 56Q16 46 16 28ZM47 20Q62 30 54 56Q44 46 44 28Z', hc) + C(13, 20, 3, '#ff7aa2') + C(47, 20, 3, '#ff7aa2');
+  if (h === 'bun') hairB += C(16, 7, 8, hc) + C(44, 7, 8, hc);
+  if (h === 'pony') hairB += P('M40 10Q62 8 56 48Q46 40 46 24Z', hc) + C(45, 13, 3, '#ffd66b');
+  if (h === 'braid') hairB += [34, 41, 48, 55].map((y) => C(13, y, 4.5, hc) + C(47, y, 4.5, hc)).join('');
+  if (h === 'afro') hairB += [[12, 16], [20, 6], [30, 3], [40, 6], [48, 16], [50, 28], [10, 28]].map(([x, y]) => C(x, y, 8, hc)).join('');
+  if (h === 'spiky') hairB += P('M10 26L4 14L15 15L14 1L25 8L33 -3L38 8L50 2L47 15L57 16L49 28Z', hc);
+  if (h === 'short') hairB = P('M14 22Q12 4 30 4T46 22L44 30H16Z', hc);
+  if (h === 'bob') hairB += P('M11 22Q8 46 20 44L18 26ZM49 22Q52 46 40 44L42 26Z', hc);
+  const eye = (x) => {
+    const f = u.activeFace;
+    if (f === 'smile' || (f === 'wink' && x > 30)) return L(`M${x - 3} 27q3-4 6 0`);
+    if (f === 'love') return T(x, 30, 10, '❤️');
+    if (f === 'star') return T(x, 30, 10, '⭐');
+    if (f === 'sleep') return L(`M${x - 3} 26q3 3 6 0`);
+    if (f === 'angry') return C(x, 27, 2.6, '#4a3048') + L(x < 30 ? `M${x - 4} 20l7 3` : `M${x + 4} 20l-7 3`);
+    return `<ellipse cx="${x}" cy="26" rx="3" ry="4" fill="#4a3048"/>` + C(x + 1, 24.5, 1.2, '#fff') + (f === 'cry' ? P(`M${x} 31q-3 6 0 7q3-1 0-7z`, '#64b5f6') : '');
+  };
+  const mouth = u.activeFace === 'wow' || u.activeFace === 'sleep' ? C(30, 34, 2.4, '#a4506a') : u.activeFace === 'angry' || u.activeFace === 'cry' ? L('M27 35q3-3 6 0', '#a4506a') : u.activeFace === 'yum' ? L('M26 33q4 4 8 0', '#a4506a') + C(33, 36, 2, '#ff7a8a') : L('M27 33q3 3 6 0', '#a4506a');
+  const g = u.activeGlasses;
+  const lens = (x) => g === 'round' ? `<circle cx="${x}" cy="26" r="5.5" fill="none" stroke="#333" stroke-width="1.3"/>` : g === 'square' ? `<rect x="${x - 6}" y="21" width="12" height="10" fill="none" stroke="#b8483b" stroke-width="1.5"/>` : g === 'sun' ? `<rect x="${x - 6}" y="22" width="12" height="8" rx="3" fill="#222"/>` : g === 'heart' ? T(x, 31, 13, '🩷') : '';
+  const glasses = g ? lens(23) + lens(37) + L('M29 25h2', '#333') : '';
+  return `<svg viewBox="-16 -14 92 114" width="100%" height="100%" overflow="visible">${back}${hairB}${legs}${arms}${body}
+    <ellipse cx="30" cy="24" rx="16" ry="17" fill="${skin}" stroke="#d99b8c"/>
+    ${P(h === 'short' ? 'M14 20Q16 6 30 6T46 20Q36 12 14 20Z' : 'M14 23Q12 5 30 6Q48 5 46 23Q40 20 38 13Q30 23 14 23Z', hc)}
+    ${eye(23)}${eye(37)}${C(19, 32, 2.8, '#ffafbd')}${C(41, 32, 2.8, '#ffafbd')}${mouth}${glasses}
+    ${o === 'ninja' ? P('M15 31H45Q40 42 30 42T15 31Z', d) : ''}${o === 'santa' && !u.activeAcc ? P('M15 12Q30-12 52 8L45 13Z', '#d93a3a') + L('M16 12h28', '#fff', 4) + C(52, 8, 3.5, '#fff') : ''}
+    ${T(30, 6, 18, u.activeAcc || '')}${T(52, 68, 15, u.activeHand || '')}${T(-5, 94, 17, u.activePet || '')}</svg>`;
+}
+/* Vật phẩm mới: [loại, nhóm, [mã, tên, giá]] */
+[
+  ['outfit', 'Trang phục', [['aodai', '👗 Áo dài Việt Nam', 70], ['suit', '👔 Vest công sở', 65], ['sport', '🏃 Đồ thể thao', 35], ['overall', '👖 Quần yếm', 40], ['princess', '👸 Váy công chúa', 150], ['santa', '🎅 Đồ Noel', 90], ['samurai', '⚔️ Giáp Samurai', 180], ['coat', '🧥 Áo khoác mùa đông', 60], ['pajama', '🛌 Đồ ngủ', 30]]],
+  ['hair', 'Kiểu tóc', [['short', '✂️ Tóc tém', 20], ['bob', '💇 Tóc bob', 25], ['long', '💁 Tóc dài', 30], ['pony', '🎗️ Đuôi ngựa', 35], ['twin', '🎀 Hai bím cao', 45], ['bun', '🍡 Hai búi tròn', 45], ['braid', '🪢 Tóc tết', 55], ['spiky', '⚡ Tóc dựng', 60], ['afro', '☁️ Tóc xù', 70]]],
+  ['color', 'Màu tóc', [['black', '🖤 Đen', 15], ['blonde', '💛 Vàng', 30], ['red', '❤️ Đỏ nâu', 30], ['pink', '🩷 Hồng', 45], ['blue', '💙 Xanh', 45], ['purple', '💜 Tím', 50], ['silver', '🤍 Bạch kim', 80]]],
+  ['shoes', 'Giày dép', [['sneaker', '👟 Giày thể thao', 25], ['slipper', '🥿 Dép bông', 20], ['maryjane', '👞 Giày búp bê', 35], ['geta', '🪵 Guốc gỗ Geta', 40], ['rain', '☔ Ủng đi mưa', 30], ['boots', '🥾 Bốt da', 55], ['heels', '👠 Giày cao gót', 65], ['skate', '🛼 Giày trượt', 100]]],
+  ['glasses', 'Kính', [['round', '👓 Kính tròn', 20], ['square', '🤓 Kính vuông đỏ', 30], ['sun', '🕶️ Kính râm', 45], ['heart', '🩷 Kính trái tim', 60]]],
+  ['back', 'Đeo lưng', [['bag', '🎒 Ba lô đỏ', 35], ['cape', '🦸 Áo choàng', 75], ['katana', '🗡️ Kiếm Katana', 110], ['butterfly', '🦋 Cánh bướm', 140], ['angel', '👼 Cánh thiên thần', 200]]],
+  ['face', 'Biểu cảm', [['yum', '😋 Thè lưỡi', 20], ['sleep', '😴 Buồn ngủ', 25], ['angry', '😠 Giận dỗi', 25], ['cry', '😢 Mếu máo', 30]]],
+  ['acc', 'Phụ kiện', [['🌻', '🌻 Hoa hướng dương', 25], ['🍓', '🍓 Kẹp dâu', 25], ['⛑️', '⛑️ Mũ cứu hộ', 40], ['👒', '👒 Mũ cói', 45], ['🪷', '🪷 Hoa sen', 55], ['💎', '💎 Kim cương', 160]]],
+  ['hand', 'Đồ cầm tay', [['🍦', '🍦 Kem', 20], ['🧋', '🧋 Trà sữa', 30], ['🎈', '🎈 Bóng bay', 25], ['💐', '💐 Bó hoa', 45], ['🎸', '🎸 Đàn guitar', 90], ['🪄', '🪄 Đũa phép', 120]]],
+  ['pet', 'Thú cưng', [['🐥', '🐥 Gà con', 50], ['🐹', '🐹 Hamster', 60], ['🦊', '🦊 Cáo nhỏ', 120], ['🐼', '🐼 Gấu trúc', 150], ['🐉', '🐉 Rồng con', 250]]],
+].forEach(([type, cat, rows]) => rows.forEach(([val, name, price]) =>
+  SHOP_ITEMS.push({ id: `${type}_${val}`, cat, name, desc: 'Trang bị cho nhân vật trên bản đồ.', price, type, val })));
+// Cấp yêu cầu tăng theo giá; vật phẩm dùng theo ngày giữ nguyên
+SHOP_ITEMS.forEach((i) => {
+  i.cat = i.cat.replace(' Chibi', '');
+  if (!i.dailyLimit) i.minLevel = [[20, 1], [30, 2], [40, 3], [50, 4], [65, 5], [80, 7], [110, 9], [160, 12]].find(([p]) => i.price <= p)?.[1] || 15;
+});
+let shopCat = 'Trang phục';
+
 
       function getShopDailyCount(u, itemId) {
         const today = getTodayStr();
@@ -4167,29 +4241,7 @@
         if (u.activeFrame === 'jade') av.classList.add('frame-jade');
 
         const chibi = document.getElementById('playerChibi');
-        if (chibi) {
-          chibi.classList.remove(
-            'outfit-yukata',
-            'outfit-kimono',
-            'outfit-ninja'
-          );
-          if (u.activeOutfit) chibi.classList.add('outfit-' + u.activeOutfit);
-          let accEl = chibi.querySelector('.p-acc');
-          if (!accEl) {
-            accEl = document.createElement('div');
-            accEl.className = 'p-acc';
-            chibi.appendChild(accEl);
-          }
-          accEl.textContent = u.activeAcc || '';
-          chibi.classList.remove('outfit-seifuku', 'outfit-sakura', 'outfit-matcha', 'face-smile', 'face-wink', 'face-wow', 'face-love', 'face-star');
-          if (u.activeOutfit) chibi.classList.add('outfit-' + u.activeOutfit);
-          if (u.activeFace) chibi.classList.add('face-' + u.activeFace);
-          [['p-hand', u.activeHand], ['p-pet', u.activePet]].forEach(([cls, val]) => {
-            let el = chibi.querySelector('.' + cls);
-            if (!el) { el = document.createElement('div'); el.className = cls; chibi.appendChild(el); }
-            el.textContent = val || '';
-          });
-        }
+        if (chibi) chibi.innerHTML = chibiSVG(u);
       }
 
       function rewardSessionComplete(xpBase, coinBase) {
@@ -4522,7 +4574,7 @@
             { id: 'vocab_quiz', label: '📝 Trắc nghiệm từ vựng' },
             { id: 'vocab_list_view', label: '📖 Danh sách từ vựng' },
             { id: 'flashcard_vocab', label: '🃏 Thẻ' },
-            { id: 'vocab_typing', label: '✍️ Tự luận (35s)' },
+            { id: 'vocab_typing', label: '✍️ Tự luận (60s)' },
             { id: 'word_scramble', label: '🔤 Sắp chữ' },
             { id: 'sentence_puzzle', label: '🧩 Sắp xếp câu' },
             { id: 'grammar_detective', label: '🕵️ Sửa lỗi ngữ pháp' },
@@ -4717,7 +4769,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(15, () => {
+          startQuestionTimer(30, () => {
             addWrongItem(q.char, corLabel, 'Hết giờ bộ thủ', 'kanji');
             sessionIdx++;
             renderSessionQuestion();
@@ -4764,7 +4816,7 @@
             .join(
               ''
             )}</div><div id="evoFeedback" style="margin-top:14px;font-weight:700;"></div></div>`;
-          startQuestionTimer(40, () => {
+          startQuestionTimer(60, () => {
             addWrongItem(q.target, q.meaning, q.parts.join('+'), 'kanji');
             sessionIdx++;
             renderSessionQuestion();
@@ -4790,7 +4842,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(15, () => {
+          startQuestionTimer(30, () => {
             addWrongItem(q.jp, q.meaning, 'Hết giờ', 'kanji');
             sessionIdx++;
             renderSessionQuestion();
@@ -4808,7 +4860,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(15, () => {
+          startQuestionTimer(45, () => {
             addWrongItem(q.bad, q.fixed, q.explain, 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4832,7 +4884,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(25, () => {
+          startQuestionTimer(60, () => {
             addWrongItem(q.q, q.ans, 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4847,7 +4899,7 @@
           }','${
             q.meaning
           }')">Kiểm tra</button><div id="typingFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(35, () => {
+          startQuestionTimer(60, () => {
             addWrongItem(q.meaning, q.jp, 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4868,7 +4920,7 @@
             .join(
               ''
             )}</div><div id="scrambleMsg" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(35, () => {
+          startQuestionTimer(60, () => {
             addWrongItem(q.meaning, q.jp, 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4893,7 +4945,7 @@
             .join(
               ''
             )}</div><div id="puzzleFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(45, () => {
+          startQuestionTimer(90, () => {
             addWrongItem(q.vi, q.tokens.join(''), 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4909,7 +4961,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(15, () => {
+          startQuestionTimer(30, () => {
             addWrongItem(q.q, q.ans, 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4931,7 +4983,7 @@
             .join(
               ''
             )}</div><div id="quizFeedback" style="margin-top:12px;font-weight:700;"></div></div>`;
-          startQuestionTimer(15, () => {
+          startQuestionTimer(25, () => {
             addWrongItem(q.hira, q.hira, q.romaji, 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -4952,7 +5004,7 @@
                 `<div class="bingo-cell" onclick="markBingo(this,'${k.romaji}','${q.romaji}','${q.hira}')">${k.hira}</div>`
             )
             .join('')}</div></div>`;
-          startQuestionTimer(20, () => {
+          startQuestionTimer(35, () => {
             addWrongItem(q.romaji, q.hira, 'Hết giờ', 'kana');
             sessionIdx++;
             renderSessionQuestion();
@@ -5318,18 +5370,12 @@
             </div>
           </div>
           <p class="muted" style="margin-bottom:12px;">Mua trang phục, phụ kiện thay đổi cho nhân vật trên bản đồ, giao diện và vật phẩm hỗ trợ.</p>
-          <div class="shop-grid">
-            ${SHOP_ITEMS.map((item) => {
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px">${["Trang phục","Kiểu tóc","Màu tóc","Giày dép","Phụ kiện","Kính","Đeo lưng","Đồ cầm tay","Thú cưng","Biểu cảm","Giao diện","Khung Avatar","Tiện ích","Dùng ngay","May mắn"].map((c) => `<button class="btn ${c === shopCat ? 'btn-primary' : 'btn-soft'}" onclick="shopCat='${c}';renderShop()">${c}</button>`).join('')}</div>
+            <div class="shop-grid">
+              ${SHOP_ITEMS.filter((i) => i.cat === shopCat).sort((a, b) => a.price - b.price).map((item) => {
               const isPermanent = !item.dailyLimit;
               const isOwned = owned.includes(item.id);
-              const isEquipped =
-                (item.type === 'theme' && u.activeTheme === item.val) ||
-                (item.type === 'frame' && u.activeFrame === item.val) ||
-                (item.type === 'outfit' && u.activeOutfit === item.val) ||
-                (item.type === 'acc' && u.activeAcc === item.val) ||
-              (item.type === 'hand' && u.activeHand === item.val) ||
-              (item.type === 'pet' && u.activePet === item.val) ||
-              (item.type === 'face' && u.activeFace === item.val);
+              const isEquipped = u[SLOT[item.type]] === item.val;
               const boughtToday = item.dailyLimit
                 ? getShopDailyCount(u, item.id)
                 : 0;
@@ -5354,6 +5400,7 @@
                 <div>
                   <span class="shop-cat">${item.cat}</span>
                   <h4>${item.name}</h4>
+                    ${SLOT[item.type] && !['theme', 'frame'].includes(item.type) ? `<div class="shop-preview">${chibiSVG({ ...u, [SLOT[item.type]]: item.val })}</div>` : ''}
                   <p class="muted" style="margin:6px 0;">${item.desc}</p>
                   <div class="shop-meta">
                     <span class="shop-price">${
@@ -5393,17 +5440,8 @@
         const isPermanent = !item.dailyLimit;
 
         if (isPermanent && u.owned.includes(item.id)) {
-          if (item.type === 'theme')
-            u.activeTheme = u.activeTheme === item.val ? '' : item.val;
-          if (item.type === 'frame')
-            u.activeFrame = u.activeFrame === item.val ? '' : item.val;
-          if (item.type === 'outfit')
-            u.activeOutfit = u.activeOutfit === item.val ? '' : item.val;
-          if (item.type === 'hand') u.activeHand = u.activeHand === item.val ? '' : item.val;
-          if (item.type === 'pet') u.activePet = u.activePet === item.val ? '' : item.val;
-          if (item.type === 'face') u.activeFace = u.activeFace === item.val ? '' : item.val;
-          if (item.type === 'acc')
-            u.activeAcc = u.activeAcc === item.val ? '' : item.val;
+          const k = SLOT[item.type];
+          u[k] = u[k] === item.val ? '' : item.val;
           saveUsers(users);
           refreshHeaderAndStats();
           renderShop();
@@ -5449,13 +5487,7 @@
           );
         } else {
           u.owned.push(item.id);
-          if (item.type === 'theme') u.activeTheme = item.val;
-          if (item.type === 'frame') u.activeFrame = item.val;
-          if (item.type === 'outfit') u.activeOutfit = item.val;
-          if (item.type === 'acc') u.activeAcc = item.val;
-          if (item.type === 'hand') u.activeHand = item.val;
-          if (item.type === 'pet') u.activePet = item.val;
-          if (item.type === 'face') u.activeFace = item.val;
+          if (SLOT[item.type]) u[SLOT[item.type]] = item.val;
         }
         saveUsers(users);
         triggerHappy();
@@ -5908,191 +5940,7 @@
       };
     </script>
 
-    <style>
-      #nwGameOverlay {
-        position: fixed;
-        inset: 0;
-        z-index: 300;
-        background: #120e20;
-        display: none;
-        flex-direction: column;
-        color: #fff;
-      }
-      #nwGameOverlay.open {
-        display: flex;
-      }
-      #nwGameBar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        padding: 10px 16px;
-        background: #241936;
-        border-bottom: 1px solid #59416e;
-        flex-wrap: wrap;
-      }
-      #nwGameStage {
-        position: relative;
-        flex: 1;
-        min-height: 0;
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 300px;
-      }
-      #nwPhaser {
-        min-width: 0;
-        min-height: 360px;
-        background: #182b35;
-      }
-      #nwSide {
-        padding: 16px;
-        background: #20182f;
-        overflow: auto;
-      }
-      #nwSide h2 {
-        font-size: 20px;
-        margin-bottom: 8px;
-        color: #ffd8ec;
-      }
-      #nwSide p {
-        color: #d7cce6;
-        line-height: 1.5;
-        margin: 8px 0;
-      }
-      #nwQuestCard {
-        padding: 12px;
-        border: 1px solid #634b78;
-        border-radius: 14px;
-        background: #302440;
-        margin: 12px 0;
-      }
-      #nwQuiz {
-        position: absolute;
-        inset: 0;
-        background: #100b1dcc;
-        display: none;
-        align-items: center;
-        justify-content: center;
-        padding: 18px;
-        z-index: 5;
-      }
-      #nwQuiz.open {
-        display: flex;
-      }
-      #nwQuizBox {
-        width: min(520px, 100%);
-        padding: 22px;
-        border-radius: 20px;
-        background: #fff8ff;
-        color: #33213e;
-        box-shadow: 0 20px 70px #0008;
-      }
-      #nwQuizOptions {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-        margin-top: 16px;
-      }
-      .nw-opt {
-        padding: 13px;
-        border-radius: 12px;
-        border: 1px solid #d7c2e8;
-        background: #f2e8fa;
-        font-weight: 800;
-        cursor: pointer;
-        color: #402a55;
-      }
-      .nw-opt:hover {
-        background: #e6d4f5;
-      }
-      #nwToast {
-        position: absolute;
-        left: 50%;
-        bottom: 20px;
-        transform: translateX(-50%);
-        background: #fff;
-        color: #342047;
-        padding: 10px 16px;
-        border-radius: 99px;
-        font-weight: 800;
-        display: none;
-        z-index: 8;
-      }
-      @media (max-width: 800px) {
-        #nwGameStage {
-          grid-template-columns: 1fr;
-          grid-template-rows: minmax(300px, 1fr) auto;
-        }
-        #nwSide {
-          max-height: 230px;
-        }
-        #nwPhaser {
-          min-height: 300px;
-        }
-      }
-    </style>
-<section id="nwGameOverlay" aria-label="Nihongo World">
-  <div id="nwGameBar">
-    <div>
-      <b>🌸 Nihongo World – 日本語の世界</b>
-      <span id="nwCloudStatus" style="font-size:12px;color:#b8a5c9">Đang kiểm tra đồng bộ…</span>
-    </div>
-    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-      <span id="nwHud">⭐ Cấp 1 · 0 ĐKN · 🪙 0 Xu</span>
-      <button class="btn btn-soft" onclick="window.NihongoGame && window.NihongoGame.close()">← Về website</button>
-    </div>
-  </div>
-
-  <div id="nwGameStage">
-    <div id="nwPhaser"></div>
-    <aside id="nwSide">
-      <h2>🌸 Làng Sakura</h2>
-      <p>Di chuyển bằng phím <b>WASD</b> hoặc <b>mũi tên</b>, nhấn <b>E</b> để tương tác với NPC/công trình.</p>
-      <div id="nwQuestCard">
-        <b>Nhiệm vụ hiện tại</b>
-        <p id="nwQuestText">Khám phá Làng Sakura và nói chuyện với NPC để nhận nhiệm vụ.</p>
-      </div>
-      <button class="btn btn-primary" style="width:100%" onclick="window.NihongoGame && window.NihongoGame.close()">Quay lại học tập</button>
-    </aside>
-
-    <div id="nwQuiz">
-      <div id="nwQuizBox">
-        <h3 id="nwQuizTitle" style="color:var(--primary-dark);margin-bottom:8px;">Câu hỏi</h3>
-        <p id="nwQuizQuestion" style="font-size:18px;font-weight:700;"></p>
-        <div id="nwQuizOptions"></div>
-      </div>
-    </div>
-
-    <div id="nwToast"></div>
-  </div>
-</section>
-
-<!-- Fallback nhẹ để nút "Vào Nihongo World" vẫn mở/đóng được overlay nếu chưa nạp src/nihongo-app.js -->
-<script>
-  if (!window.NihongoGame) {
-    window.NihongoGame = {
-      open() {
-        const el = document.getElementById("nwGameOverlay");
-        if (el) el.classList.add("open");
-        const hud = document.getElementById("nwHud");
-        if (hud) {
-          const lv = document.getElementById("worldLevel")?.textContent || "⭐ Cấp 1";
-          const xp = document.getElementById("worldXp")?.textContent || "✨ 0 ĐKN";
-          const co = document.getElementById("worldCoins")?.textContent || "🪙 0 Xu";
-          hud.textContent = `${lv} · ${xp} · ${co}`;
-        }
-        const status = document.getElementById("nwCloudStatus");
-        if (status) status.textContent = "Chế độ cơ bản (chưa có src/nihongo-app.js)";
-      },
-      close() {
-        const el = document.getElementById("nwGameOverlay");
-        if (el) el.classList.remove("open");
-      }
-    };
-  }
-</script>
-<!-- Nếu bạn có file game rời, bỏ comment dòng dưới: -->
-<!-- <script src="src/nihongo-app.js"></script> -->
-<script src="data/exercises.js"></script>
+    <script src="data/exercises.js"></script>
 <script src="book.js"></script>
 </body>
 </html>
