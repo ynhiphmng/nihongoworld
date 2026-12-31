@@ -1,0 +1,356 @@
+[
+  {
+    "lesson": 5,
+    "jp": "いきます",
+    "romaji": "ikimasu",
+    "vn": "đi"
+  },
+  {
+    "lesson": 5,
+    "jp": "きます",
+    "romaji": "kimasu",
+    "vn": "đến"
+  },
+  {
+    "lesson": 5,
+    "jp": "かえります",
+    "romaji": "kaerimasu",
+    "vn": "về"
+  },
+  {
+    "lesson": 5,
+    "jp": "がっこう",
+    "romaji": "gakkou",
+    "vn": "trường học"
+  },
+  {
+    "lesson": 5,
+    "jp": "スーパー",
+    "romaji": "suupaa",
+    "vn": "siêu thị"
+  },
+  {
+    "lesson": 5,
+    "jp": "えき",
+    "romaji": "eki",
+    "vn": "ga, nhà ga"
+  },
+  {
+    "lesson": 5,
+    "jp": "ひこうき",
+    "romaji": "hikouki",
+    "vn": "máy bay"
+  },
+  {
+    "lesson": 5,
+    "jp": "ふね",
+    "romaji": "fune",
+    "vn": "thuyền, tàu thủy"
+  },
+  {
+    "lesson": 5,
+    "jp": "でんしゃ",
+    "romaji": "densha",
+    "vn": "tàu điện"
+  },
+  {
+    "lesson": 5,
+    "jp": "ちかてつ",
+    "romaji": "chikatetsu",
+    "vn": "tàu điện ngầm"
+  },
+  {
+    "lesson": 5,
+    "jp": "しんかんせん",
+    "romaji": "shinkansen",
+    "vn": "tàu Shinkansen (tàu điện cao tốc)"
+  },
+  {
+    "lesson": 5,
+    "jp": "バス",
+    "romaji": "basu",
+    "vn": "xe buýt"
+  },
+  {
+    "lesson": 5,
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "vn": "tắc-xi"
+  },
+  {
+    "lesson": 5,
+    "jp": "じてんしゃ",
+    "romaji": "jitensha",
+    "vn": "xe đạp"
+  },
+  {
+    "lesson": 5,
+    "jp": "あるいて",
+    "romaji": "aruite",
+    "vn": "đi bộ"
+  },
+  {
+    "lesson": 5,
+    "jp": "ひと",
+    "romaji": "hito",
+    "vn": "người"
+  },
+  {
+    "lesson": 5,
+    "jp": "ともだち",
+    "romaji": "tomodachi",
+    "vn": "bạn, bạn bè"
+  },
+  {
+    "lesson": 5,
+    "jp": "かれ",
+    "romaji": "kare",
+    "vn": "anh ấy, bạn trai"
+  },
+  {
+    "lesson": 5,
+    "jp": "かのじょ",
+    "romaji": "kanojo",
+    "vn": "chị ấy, bạn gái"
+  },
+  {
+    "lesson": 5,
+    "jp": "かぞく",
+    "romaji": "kazoku",
+    "vn": "gia đình"
+  },
+  {
+    "lesson": 5,
+    "jp": "ひとりで",
+    "romaji": "hitoride",
+    "vn": "một mình"
+  },
+  {
+    "lesson": 5,
+    "jp": "せんしゅう",
+    "romaji": "senshuu",
+    "vn": "tuần trước"
+  },
+  {
+    "lesson": 5,
+    "jp": "こんしゅう",
+    "romaji": "konshuu",
+    "vn": "tuần này"
+  },
+  {
+    "lesson": 5,
+    "jp": "らいしゅう",
+    "romaji": "raishuu",
+    "vn": "tuần sau"
+  },
+  {
+    "lesson": 5,
+    "jp": "せんげつ",
+    "romaji": "sengetsu",
+    "vn": "tháng trước"
+  },
+  {
+    "lesson": 5,
+    "jp": "こんげつ",
+    "romaji": "kongetsu",
+    "vn": "tháng này"
+  },
+  {
+    "lesson": 5,
+    "jp": "らいげつ",
+    "romaji": "raigetsu",
+    "vn": "tháng sau"
+  },
+  {
+    "lesson": 5,
+    "jp": "きょねん",
+    "romaji": "kyonen",
+    "vn": "năm ngoái"
+  },
+  {
+    "lesson": 5,
+    "jp": "ことし",
+    "romaji": "kotoshi",
+    "vn": "năm nay"
+  },
+  {
+    "lesson": 5,
+    "jp": "らいねん",
+    "romaji": "rainen",
+    "vn": "sang năm"
+  },
+  {
+    "lesson": 5,
+    "jp": "ねん",
+    "romaji": "nen",
+    "vn": "năm ～"
+  },
+  {
+    "lesson": 5,
+    "jp": "なんねん",
+    "romaji": "nannen",
+    "vn": "mấy năm"
+  },
+  {
+    "lesson": 5,
+    "jp": "がつ",
+    "romaji": "gatsu",
+    "vn": "tháng ～"
+  },
+  {
+    "lesson": 5,
+    "jp": "なんがつ",
+    "romaji": "nangatsu",
+    "vn": "tháng mấy"
+  },
+  {
+    "lesson": 5,
+    "jp": "ついたち",
+    "romaji": "tsuitachi",
+    "vn": "ngày mồng 1"
+  },
+  {
+    "lesson": 5,
+    "jp": "ふつか",
+    "romaji": "futsuka",
+    "vn": "ngày mồng 2, 2 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "みっか",
+    "romaji": "mikka",
+    "vn": "ngày mồng 3, 3 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "よっか",
+    "romaji": "yokka",
+    "vn": "ngày mồng 4, 4 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "いつか",
+    "romaji": "itsuka",
+    "vn": "ngày mồng 5, 5 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "むいか",
+    "romaji": "muika",
+    "vn": "ngày mồng 6, 6 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "なのか",
+    "romaji": "nanoka",
+    "vn": "ngày mồng 7, 7 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "ようか",
+    "romaji": "youka",
+    "vn": "ngày mồng 8, 8 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "ここのか",
+    "romaji": "kokonoka",
+    "vn": "ngày mồng 9, 9 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "とおか",
+    "romaji": "tooka",
+    "vn": "ngày mồng 10, 10 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "じゅうよっか",
+    "romaji": "juuyokka",
+    "vn": "ngày 14, 14 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "はつか",
+    "romaji": "hatsuka",
+    "vn": "ngày 20, 20 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "にじゅうよっか",
+    "romaji": "nijuuyokka",
+    "vn": "ngày 24, 24 ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "にち",
+    "romaji": "nichi",
+    "vn": "ngày ～, ～ ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "なんにち",
+    "romaji": "nannichi",
+    "vn": "ngày mấy, ngày bao nhiêu, mấy ngày"
+  },
+  {
+    "lesson": 5,
+    "jp": "いつ",
+    "romaji": "itsu",
+    "vn": "bao giờ, khi nào"
+  },
+  {
+    "lesson": 5,
+    "jp": "たんじょうび",
+    "romaji": "tanjoubi",
+    "vn": "sinh nhật"
+  },
+  {
+    "lesson": 5,
+    "jp": "そうですね",
+    "romaji": "soudesune",
+    "vn": "Ừ, nhỉ"
+  },
+  {
+    "lesson": 5,
+    "jp": "どうもありがとうございました",
+    "romaji": "doumoarigatougozaimashita",
+    "vn": "Xin cám ơn anh/chị rất nhiều"
+  },
+  {
+    "lesson": 5,
+    "jp": "どういたしまして",
+    "romaji": "douitashimashite",
+    "vn": "Không có gì đâu (đừng bận tâm)"
+  },
+  {
+    "lesson": 5,
+    "jp": "ばんせん",
+    "romaji": "bansen",
+    "vn": "sân ga số ～"
+  },
+  {
+    "lesson": 5,
+    "jp": "つぎの",
+    "romaji": "tsugino",
+    "vn": "tiếp theo"
+  },
+  {
+    "lesson": 5,
+    "jp": "ふつう",
+    "romaji": "futsuu",
+    "vn": "tàu thường (dừng cả ở các ga lẻ)"
+  },
+  {
+    "lesson": 5,
+    "jp": "きゅうこう",
+    "romaji": "kyuukou",
+    "vn": "tàu tốc hành"
+  },
+  {
+    "lesson": 5,
+    "jp": "とっきゅう",
+    "romaji": "tokkyuu",
+    "vn": "tàu tốc hành đặc biệt"
+  }
+]

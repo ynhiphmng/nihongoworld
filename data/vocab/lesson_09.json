@@ -1,0 +1,326 @@
+[
+  {
+    "lesson": 9,
+    "jp": "わかります",
+    "romaji": "wakarimasu",
+    "vn": "hiểu, nắm được"
+  },
+  {
+    "lesson": 9,
+    "jp": "あります",
+    "romaji": "arimasu",
+    "vn": "có (sở hữu)"
+  },
+  {
+    "lesson": 9,
+    "jp": "すき",
+    "romaji": "suki",
+    "vn": "(tính từ -na) thích"
+  },
+  {
+    "lesson": 9,
+    "jp": "きらい",
+    "romaji": "kirai",
+    "vn": "(tính từ -na) ghét, không thích"
+  },
+  {
+    "lesson": 9,
+    "jp": "じょうず",
+    "romaji": "jouzu",
+    "vn": "(tính từ -na) giỏi, khéo"
+  },
+  {
+    "lesson": 9,
+    "jp": "へた",
+    "romaji": "heta",
+    "vn": "(tính từ -na) kém"
+  },
+  {
+    "lesson": 9,
+    "jp": "のみもの",
+    "romaji": "nomimono",
+    "vn": "đồ uống"
+  },
+  {
+    "lesson": 9,
+    "jp": "りょうり",
+    "romaji": "ryouri",
+    "vn": "món ăn, việc nấu ăn (～をします: nấu ăn)"
+  },
+  {
+    "lesson": 9,
+    "jp": "スポーツ",
+    "romaji": "supootsu",
+    "vn": "thể thao (～をします: chơi thể thao)"
+  },
+  {
+    "lesson": 9,
+    "jp": "やきゅう",
+    "romaji": "yakyuu",
+    "vn": "bóng chày (～をします: chơi bóng chày)"
+  },
+  {
+    "lesson": 9,
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "vn": "nhảy, khiêu vũ (～をします: nhảy, khiêu vũ)"
+  },
+  {
+    "lesson": 9,
+    "jp": "りょこう",
+    "romaji": "ryokou",
+    "vn": "du lịch, chuyến du lịch (～[を]します: đi du lịch)"
+  },
+  {
+    "lesson": 9,
+    "jp": "おんがく",
+    "romaji": "ongaku",
+    "vn": "âm nhạc"
+  },
+  {
+    "lesson": 9,
+    "jp": "うた",
+    "romaji": "uta",
+    "vn": "bài hát"
+  },
+  {
+    "lesson": 9,
+    "jp": "クラシック",
+    "romaji": "kurashikku",
+    "vn": "nhạc cổ điển"
+  },
+  {
+    "lesson": 9,
+    "jp": "ジャズ",
+    "romaji": "jazu",
+    "vn": "nhạc jazz"
+  },
+  {
+    "lesson": 9,
+    "jp": "コンサート",
+    "romaji": "konsaato",
+    "vn": "buổi hòa nhạc"
+  },
+  {
+    "lesson": 9,
+    "jp": "カラオケ",
+    "romaji": "karaoke",
+    "vn": "karaoke"
+  },
+  {
+    "lesson": 9,
+    "jp": "かぶき",
+    "romaji": "kabuki",
+    "vn": "Kabuki (một thể loại ca kịch truyền thống của Nhật Bản)"
+  },
+  {
+    "lesson": 9,
+    "jp": "え",
+    "romaji": "e",
+    "vn": "tranh, hội họa"
+  },
+  {
+    "lesson": 9,
+    "jp": "じ",
+    "romaji": "ji",
+    "vn": "chữ"
+  },
+  {
+    "lesson": 9,
+    "jp": "かんじ",
+    "romaji": "kanji",
+    "vn": "chữ Hán"
+  },
+  {
+    "lesson": 9,
+    "jp": "ひらがな",
+    "romaji": "hiragana",
+    "vn": "chữ Hiragana"
+  },
+  {
+    "lesson": 9,
+    "jp": "かたかな",
+    "romaji": "katakana",
+    "vn": "chữ Katakana"
+  },
+  {
+    "lesson": 9,
+    "jp": "ローマじ",
+    "romaji": "roomaji",
+    "vn": "chữ La Mã"
+  },
+  {
+    "lesson": 9,
+    "jp": "こまかいおかね",
+    "romaji": "komakaiokane",
+    "vn": "tiền lẻ"
+  },
+  {
+    "lesson": 9,
+    "jp": "チケット",
+    "romaji": "chiketto",
+    "vn": "vé"
+  },
+  {
+    "lesson": 9,
+    "jp": "じかん",
+    "romaji": "jikan",
+    "vn": "thời gian"
+  },
+  {
+    "lesson": 9,
+    "jp": "ようじ",
+    "romaji": "youji",
+    "vn": "việc bận, công chuyện"
+  },
+  {
+    "lesson": 9,
+    "jp": "やくそく",
+    "romaji": "yakusoku",
+    "vn": "cuộc hẹn, lời hứa (～[を]します: hứa, hẹn)"
+  },
+  {
+    "lesson": 9,
+    "jp": "アルバイト",
+    "romaji": "arubaito",
+    "vn": "việc làm thêm (～をします: làm thêm)"
+  },
+  {
+    "lesson": 9,
+    "jp": "ごしゅじん",
+    "romaji": "goshujin",
+    "vn": "chồng (dùng khi nói về chồng người khác)"
+  },
+  {
+    "lesson": 9,
+    "jp": "おっと",
+    "romaji": "otto",
+    "vn": "chồng (dùng khi nói về chồng mình)"
+  },
+  {
+    "lesson": 9,
+    "jp": "しゅじん",
+    "romaji": "shujin",
+    "vn": "chồng (dùng khi nói về chồng mình)"
+  },
+  {
+    "lesson": 9,
+    "jp": "おくさん",
+    "romaji": "okusan",
+    "vn": "vợ (dùng khi nói về vợ người khác)"
+  },
+  {
+    "lesson": 9,
+    "jp": "つま",
+    "romaji": "tsuma",
+    "vn": "vợ (dùng khi nói về vợ mình)"
+  },
+  {
+    "lesson": 9,
+    "jp": "かない",
+    "romaji": "kanai",
+    "vn": "vợ (dùng khi nói về vợ mình)"
+  },
+  {
+    "lesson": 9,
+    "jp": "こども",
+    "romaji": "kodomo",
+    "vn": "con cái"
+  },
+  {
+    "lesson": 9,
+    "jp": "よく",
+    "romaji": "yoku",
+    "vn": "tốt, rõ (chỉ mức độ)"
+  },
+  {
+    "lesson": 9,
+    "jp": "だいたい",
+    "romaji": "daitai",
+    "vn": "đại khái, đại thể"
+  },
+  {
+    "lesson": 9,
+    "jp": "たくさん",
+    "romaji": "takusan",
+    "vn": "nhiều"
+  },
+  {
+    "lesson": 9,
+    "jp": "すこし",
+    "romaji": "sukoshi",
+    "vn": "ít, một ít"
+  },
+  {
+    "lesson": 9,
+    "jp": "ぜんぜん",
+    "romaji": "zenzen",
+    "vn": "hoàn toàn ~ không (dùng với thể phủ định)"
+  },
+  {
+    "lesson": 9,
+    "jp": "はやく",
+    "romaji": "hayaku",
+    "vn": "sớm, nhanh"
+  },
+  {
+    "lesson": 9,
+    "jp": "～から",
+    "romaji": "～kara",
+    "vn": "vì ~"
+  },
+  {
+    "lesson": 9,
+    "jp": "どうして",
+    "romaji": "doushite",
+    "vn": "tại sao"
+  },
+  {
+    "lesson": 9,
+    "jp": "かしてください",
+    "romaji": "kashitekudasai",
+    "vn": "Hãy cho tôi mượn (nó)."
+  },
+  {
+    "lesson": 9,
+    "jp": "いいですよ",
+    "romaji": "iidesuyo",
+    "vn": "Được chứ./Được ạ."
+  },
+  {
+    "lesson": 9,
+    "jp": "ざんねんですが",
+    "romaji": "zannendesuga",
+    "vn": "Tôi xin lỗi, [nhưng...]/Đáng tiếc là..."
+  },
+  {
+    "lesson": 9,
+    "jp": "ああ",
+    "romaji": "aa",
+    "vn": "Ah/Ôi"
+  },
+  {
+    "lesson": 9,
+    "jp": "いっしょにいかがですか。",
+    "romaji": "isshoniikagadesuka。",
+    "vn": "Anh/Chị cùng ~ với tôi (chúng tôi) không?"
+  },
+  {
+    "lesson": 9,
+    "jp": "ちょっと",
+    "romaji": "chotto",
+    "vn": "[~ thì] có lẽ không được rồi. (cách từ chối khéo)"
+  },
+  {
+    "lesson": 9,
+    "jp": "だめですか",
+    "romaji": "damedesuka",
+    "vn": "Không được à?"
+  },
+  {
+    "lesson": 9,
+    "jp": "またこんどおねがいします",
+    "romaji": "matakondoonegaishimasu",
+    "vn": "Hẹn anh/chị lần sau vậy. (cách từ chối khéo một lời mời)"
+  }
+]

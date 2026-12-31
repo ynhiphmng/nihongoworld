@@ -1,0 +1,278 @@
+[
+  {
+    "lesson": 7,
+    "jp": "きります",
+    "romaji": "kirimasu",
+    "vn": "cắt"
+  },
+  {
+    "lesson": 7,
+    "jp": "おくります",
+    "romaji": "okurimasu",
+    "vn": "gửi"
+  },
+  {
+    "lesson": 7,
+    "jp": "あげます",
+    "romaji": "agemasu",
+    "vn": "cho, tặng"
+  },
+  {
+    "lesson": 7,
+    "jp": "もらいます",
+    "romaji": "moraimasu",
+    "vn": "nhận"
+  },
+  {
+    "lesson": 7,
+    "jp": "かします",
+    "romaji": "kashimasu",
+    "vn": "cho mượn, cho vay"
+  },
+  {
+    "lesson": 7,
+    "jp": "かります",
+    "romaji": "karimasu",
+    "vn": "mượn, vay"
+  },
+  {
+    "lesson": 7,
+    "jp": "おしえます",
+    "romaji": "oshiemasu",
+    "vn": "dạy"
+  },
+  {
+    "lesson": 7,
+    "jp": "ならいます",
+    "romaji": "naraimasu",
+    "vn": "học, tập"
+  },
+  {
+    "lesson": 7,
+    "jp": "かけます",
+    "romaji": "kakemasu",
+    "vn": "gọi [điện thoại] (でんわを～ / 電話を～)"
+  },
+  {
+    "lesson": 7,
+    "jp": "て",
+    "romaji": "te",
+    "vn": "tay"
+  },
+  {
+    "lesson": 7,
+    "jp": "はし",
+    "romaji": "hashi",
+    "vn": "đũa"
+  },
+  {
+    "lesson": 7,
+    "jp": "スプーン",
+    "romaji": "supuun",
+    "vn": "thìa"
+  },
+  {
+    "lesson": 7,
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "vn": "dao"
+  },
+  {
+    "lesson": 7,
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "vn": "dĩa, nĩa"
+  },
+  {
+    "lesson": 7,
+    "jp": "はさみ",
+    "romaji": "hasami",
+    "vn": "kéo"
+  },
+  {
+    "lesson": 7,
+    "jp": "パソコン",
+    "romaji": "pasokon",
+    "vn": "máy vi tính cá nhân"
+  },
+  {
+    "lesson": 7,
+    "jp": "ケータイ",
+    "romaji": "keetai",
+    "vn": "điện thoại di động"
+  },
+  {
+    "lesson": 7,
+    "jp": "メール",
+    "romaji": "meeru",
+    "vn": "thư điện tử, email"
+  },
+  {
+    "lesson": 7,
+    "jp": "ねんがじょう",
+    "romaji": "nengajou",
+    "vn": "thiệp mừng năm mới"
+  },
+  {
+    "lesson": 7,
+    "jp": "パンチ",
+    "romaji": "panchi",
+    "vn": "cái đục lỗ"
+  },
+  {
+    "lesson": 7,
+    "jp": "ホッチキス",
+    "romaji": "hocchikisu",
+    "vn": "cái dập ghim"
+  },
+  {
+    "lesson": 7,
+    "jp": "セロテープ",
+    "romaji": "seroteepu",
+    "vn": "băng dính"
+  },
+  {
+    "lesson": 7,
+    "jp": "けしゴム",
+    "romaji": "keshigomu",
+    "vn": "cái tẩy, cục tẩy"
+  },
+  {
+    "lesson": 7,
+    "jp": "かみ",
+    "romaji": "kami",
+    "vn": "giấy"
+  },
+  {
+    "lesson": 7,
+    "jp": "はな",
+    "romaji": "hana",
+    "vn": "hoa"
+  },
+  {
+    "lesson": 7,
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "vn": "áo sơ mi"
+  },
+  {
+    "lesson": 7,
+    "jp": "プレゼント",
+    "romaji": "purezento",
+    "vn": "quà tặng, tặng phẩm"
+  },
+  {
+    "lesson": 7,
+    "jp": "にもつ",
+    "romaji": "nimotsu",
+    "vn": "đồ đạc, hành lý"
+  },
+  {
+    "lesson": 7,
+    "jp": "おかね",
+    "romaji": "okane",
+    "vn": "tiền"
+  },
+  {
+    "lesson": 7,
+    "jp": "きっぷ",
+    "romaji": "kippu",
+    "vn": "vé"
+  },
+  {
+    "lesson": 7,
+    "jp": "クリスマス",
+    "romaji": "kurisumasu",
+    "vn": "Giáng sinh"
+  },
+  {
+    "lesson": 7,
+    "jp": "ちち",
+    "romaji": "chichi",
+    "vn": "bố (dùng khi nói về bố mình)"
+  },
+  {
+    "lesson": 7,
+    "jp": "はは",
+    "romaji": "haha",
+    "vn": "mẹ (dùng khi nói về mẹ mình)"
+  },
+  {
+    "lesson": 7,
+    "jp": "おとうさん",
+    "romaji": "otousan",
+    "vn": "bố (người khác, hoặc xưng hô với bố mình)"
+  },
+  {
+    "lesson": 7,
+    "jp": "おかあさん",
+    "romaji": "okaasan",
+    "vn": "mẹ (người khác, hoặc xưng hô với mẹ mình)"
+  },
+  {
+    "lesson": 7,
+    "jp": "もう",
+    "romaji": "mou",
+    "vn": "đã, rồi"
+  },
+  {
+    "lesson": 7,
+    "jp": "まだ",
+    "romaji": "mada",
+    "vn": "chưa"
+  },
+  {
+    "lesson": 7,
+    "jp": "これから",
+    "romaji": "korekara",
+    "vn": "từ bây giờ, sau đây"
+  },
+  {
+    "lesson": 7,
+    "jp": "すてきですね",
+    "romaji": "sutekidesune",
+    "vn": "[~] hay nhỉ./đẹp nhỉ."
+  },
+  {
+    "lesson": 7,
+    "jp": "いらっしゃ",
+    "romaji": "irassha",
+    "vn": "Rất hoan nghênh anh/chị đã đến chơi./Chào mừng anh/chị đã đến chơi."
+  },
+  {
+    "lesson": 7,
+    "jp": "どうぞおあがりください",
+    "romaji": "douzooagarikudasai",
+    "vn": "Mời anh/chị vào."
+  },
+  {
+    "lesson": 7,
+    "jp": "しつれいします",
+    "romaji": "shitsureishimasu",
+    "vn": "Xin phép tôi vào./Xin phép ~ (khi bước vào nhà người khác)"
+  },
+  {
+    "lesson": 7,
+    "jp": "いかがですか",
+    "romaji": "ikagadesuka",
+    "vn": "Anh/Chị dùng ~ nhé? (khi mời ai đó cái gì)"
+  },
+  {
+    "lesson": 7,
+    "jp": "いただきます",
+    "romaji": "itadakimasu",
+    "vn": "Mời anh/chị dùng ~. (nói trước khi ăn hoặc uống)"
+  },
+  {
+    "lesson": 7,
+    "jp": "ごちそうさま[でした]。",
+    "romaji": "gochisousama[deshita]。",
+    "vn": "Xin cám ơn anh/chị đã đãi tôi bữa ăn ngon. (nói sau khi ăn xong)"
+  },
+  {
+    "lesson": 7,
+    "jp": "スペイン",
+    "romaji": "supein",
+    "vn": "Tây Ban Nha"
+  }
+]

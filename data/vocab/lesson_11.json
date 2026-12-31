@@ -1,0 +1,368 @@
+[
+  {
+    "lesson": 11,
+    "jp": "います",
+    "romaji": "imasu",
+    "vn": "có [con] (こどもが～ / 子どもが～)"
+  },
+  {
+    "lesson": 11,
+    "jp": "います",
+    "romaji": "imasu",
+    "vn": "ở [Nhật] (にほんに～ / 日本に～)"
+  },
+  {
+    "lesson": 11,
+    "jp": "かかります",
+    "romaji": "kakarimasu",
+    "vn": "mất, tốn (thời gian, tiền bạc)"
+  },
+  {
+    "lesson": 11,
+    "jp": "やすみます",
+    "romaji": "yasumimasu",
+    "vn": "nghỉ [làm việc] (かいしゃを～ / 会社を～)"
+  },
+  {
+    "lesson": 11,
+    "jp": "ひとつ",
+    "romaji": "hitotsu",
+    "vn": "một cái (dùng để đếm đồ vật)"
+  },
+  {
+    "lesson": 11,
+    "jp": "ふたつ",
+    "romaji": "futatsu",
+    "vn": "hai cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "みっつ",
+    "romaji": "mittsu",
+    "vn": "ba cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "よっつ",
+    "romaji": "yottsu",
+    "vn": "bốn cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "いつつ",
+    "romaji": "itsutsu",
+    "vn": "năm cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "むっつ",
+    "romaji": "muttsu",
+    "vn": "sáu cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "ななつ",
+    "romaji": "nanatsu",
+    "vn": "bảy cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "やっつ",
+    "romaji": "yattsu",
+    "vn": "tám cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "ここのつ",
+    "romaji": "kokonotsu",
+    "vn": "chín cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "とお",
+    "romaji": "too",
+    "vn": "mười cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "いくつ",
+    "romaji": "ikutsu",
+    "vn": "mấy cái, bao nhiêu cái"
+  },
+  {
+    "lesson": 11,
+    "jp": "ひとり",
+    "romaji": "hitori",
+    "vn": "một người"
+  },
+  {
+    "lesson": 11,
+    "jp": "ふたり",
+    "romaji": "futari",
+    "vn": "hai người"
+  },
+  {
+    "lesson": 11,
+    "jp": "にん",
+    "romaji": "nin",
+    "vn": "~ người"
+  },
+  {
+    "lesson": 11,
+    "jp": "だい",
+    "romaji": "dai",
+    "vn": "~ cái, chiếc (dùng để đếm máy móc, xe cộ, v.v.)"
+  },
+  {
+    "lesson": 11,
+    "jp": "まい",
+    "romaji": "mai",
+    "vn": "~ tờ, tấm (dùng để đếm những vật mỏng như tờ giấy, con tem, v.v.)"
+  },
+  {
+    "lesson": 11,
+    "jp": "かい",
+    "romaji": "kai",
+    "vn": "~ lần"
+  },
+  {
+    "lesson": 11,
+    "jp": "りんご",
+    "romaji": "ringo",
+    "vn": "táo"
+  },
+  {
+    "lesson": 11,
+    "jp": "みかん",
+    "romaji": "mikan",
+    "vn": "quýt"
+  },
+  {
+    "lesson": 11,
+    "jp": "サンドイッチ",
+    "romaji": "sandoicchi",
+    "vn": "bánh san-uých"
+  },
+  {
+    "lesson": 11,
+    "jp": "カレーライス",
+    "romaji": "kareeraisu",
+    "vn": "món [cơm] cà-ri"
+  },
+  {
+    "lesson": 11,
+    "jp": "アイスクリーム",
+    "romaji": "aisukuriimu",
+    "vn": "kem"
+  },
+  {
+    "lesson": 11,
+    "jp": "きって",
+    "romaji": "kitte",
+    "vn": "tem"
+  },
+  {
+    "lesson": 11,
+    "jp": "はがき",
+    "romaji": "hagaki",
+    "vn": "bưu thiếp"
+  },
+  {
+    "lesson": 11,
+    "jp": "ふうとう",
+    "romaji": "fuutou",
+    "vn": "phong bì"
+  },
+  {
+    "lesson": 11,
+    "jp": "りょうしん",
+    "romaji": "ryoushin",
+    "vn": "bố mẹ"
+  },
+  {
+    "lesson": 11,
+    "jp": "きょうだい",
+    "romaji": "kyoudai",
+    "vn": "anh chị em"
+  },
+  {
+    "lesson": 11,
+    "jp": "あに",
+    "romaji": "ani",
+    "vn": "anh trai (mình)"
+  },
+  {
+    "lesson": 11,
+    "jp": "おにいさん",
+    "romaji": "oniisan",
+    "vn": "anh trai (của người khác)"
+  },
+  {
+    "lesson": 11,
+    "jp": "あね",
+    "romaji": "ane",
+    "vn": "chị gái (mình)"
+  },
+  {
+    "lesson": 11,
+    "jp": "おねえさん",
+    "romaji": "oneesan",
+    "vn": "chị gái (của người khác)"
+  },
+  {
+    "lesson": 11,
+    "jp": "おとうと",
+    "romaji": "otouto",
+    "vn": "em trai (mình)"
+  },
+  {
+    "lesson": 11,
+    "jp": "おとうとさん",
+    "romaji": "otoutosan",
+    "vn": "em trai (của người khác)"
+  },
+  {
+    "lesson": 11,
+    "jp": "いもうと",
+    "romaji": "imouto",
+    "vn": "em gái (mình)"
+  },
+  {
+    "lesson": 11,
+    "jp": "いもうとさん",
+    "romaji": "imoutosan",
+    "vn": "em gái (của người khác)"
+  },
+  {
+    "lesson": 11,
+    "jp": "がいこく",
+    "romaji": "gaikoku",
+    "vn": "nước ngoài"
+  },
+  {
+    "lesson": 11,
+    "jp": "りゅうがくせい",
+    "romaji": "ryuugakusei",
+    "vn": "lưu học sinh, sinh viên người nước ngoài"
+  },
+  {
+    "lesson": 11,
+    "jp": "クラス",
+    "romaji": "kurasu",
+    "vn": "lớp học"
+  },
+  {
+    "lesson": 11,
+    "jp": "じかん",
+    "romaji": "jikan",
+    "vn": "~ tiếng"
+  },
+  {
+    "lesson": 11,
+    "jp": "しゅうかん",
+    "romaji": "shuukan",
+    "vn": "~ tuần"
+  },
+  {
+    "lesson": 11,
+    "jp": "かげつ",
+    "romaji": "kagetsu",
+    "vn": "~ tháng"
+  },
+  {
+    "lesson": 11,
+    "jp": "ねん",
+    "romaji": "nen",
+    "vn": "~ năm"
+  },
+  {
+    "lesson": 11,
+    "jp": "ぐらい",
+    "romaji": "gurai",
+    "vn": "khoảng ~"
+  },
+  {
+    "lesson": 11,
+    "jp": "どのくらい",
+    "romaji": "donokurai",
+    "vn": "bao lâu"
+  },
+  {
+    "lesson": 11,
+    "jp": "ぜんぶで",
+    "romaji": "zenbude",
+    "vn": "tổng cộng"
+  },
+  {
+    "lesson": 11,
+    "jp": "みんな",
+    "romaji": "minna",
+    "vn": "tất cả"
+  },
+  {
+    "lesson": 11,
+    "jp": "だけ",
+    "romaji": "dake",
+    "vn": "chỉ ~"
+  },
+  {
+    "lesson": 11,
+    "jp": "かしこまりました。",
+    "romaji": "kashikomarimashita。",
+    "vn": "Tôi đã rõ rồi ạ (thưa ông/bà)."
+  },
+  {
+    "lesson": 11,
+    "jp": "いいおてんきですね。",
+    "romaji": "iiotenkidesune。",
+    "vn": "Trời đẹp nhỉ."
+  },
+  {
+    "lesson": 11,
+    "jp": "おでかけですか。",
+    "romaji": "odekakedesuka。",
+    "vn": "Anh/Chị đi ra ngoài đấy à?"
+  },
+  {
+    "lesson": 11,
+    "jp": "ちょっと～まで。",
+    "romaji": "chotto～made。",
+    "vn": "Tôi đi ~ một chút."
+  },
+  {
+    "lesson": 11,
+    "jp": "いってらっしゃい。",
+    "romaji": "itterasshai。",
+    "vn": "Anh/Chị đi nhé. (nguyên nghĩa: Anh/Chị đi rồi lại về nhé.)"
+  },
+  {
+    "lesson": 11,
+    "jp": "いってきます。",
+    "romaji": "ittekimasu。",
+    "vn": "Tôi đi đây. (nguyên nghĩa: Tôi đi rồi sẽ về.)"
+  },
+  {
+    "lesson": 11,
+    "jp": "ふなびん",
+    "romaji": "funabin",
+    "vn": "(gửi) bằng đường biển"
+  },
+  {
+    "lesson": 11,
+    "jp": "こうくうびん",
+    "romaji": "koukuubin",
+    "vn": "(gửi) bằng đường hàng không (エアメール)"
+  },
+  {
+    "lesson": 11,
+    "jp": "おねがいします。",
+    "romaji": "onegaishimasu。",
+    "vn": "Nhờ anh/chị."
+  },
+  {
+    "lesson": 11,
+    "jp": "オーストラリア",
+    "romaji": "oosutoraria",
+    "vn": "Úc"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "lesson": 16,
+    "jp": "のります",
+    "romaji": "norimasu",
+    "vn": "(nhóm I) đi, lên [tàu] (でんしゃに～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "おります",
+    "romaji": "orimasu",
+    "vn": "(nhóm II) xuống [tàu] (でんしゃを～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "のりかえます",
+    "romaji": "norikaemasu",
+    "vn": "(nhóm II) chuyển, đổi (tàu)"
+  },
+  {
+    "lesson": 16,
+    "jp": "あびます",
+    "romaji": "abimasu",
+    "vn": "(nhóm II) tắm [vòi hoa sen] (シャワーを～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "いれます",
+    "romaji": "iremasu",
+    "vn": "(nhóm II) cho vào, bỏ vào"
+  },
+  {
+    "lesson": 16,
+    "jp": "だします",
+    "romaji": "dashimasu",
+    "vn": "(nhóm I) lấy ra, đưa ra, gửi"
+  },
+  {
+    "lesson": 16,
+    "jp": "おろします",
+    "romaji": "oroshimasu",
+    "vn": "(nhóm I) rút [tiền] (おかねを～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "はいります",
+    "romaji": "hairimasu",
+    "vn": "(nhóm I) vào [đại học] (だいがくに～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "でます",
+    "romaji": "demasu",
+    "vn": "(nhóm II) ra, tốt nghiệp [đại học] (だいがくを～)"
+  },
+  {
+    "lesson": 16,
+    "jp": "おします",
+    "romaji": "oshimasu",
+    "vn": "(nhóm I) bấm, ấn"
+  },
+  {
+    "lesson": 16,
+    "jp": "のみます",
+    "romaji": "nomimasu",
+    "vn": "(nhóm I) uống (bia, rượu)"
+  },
+  {
+    "lesson": 16,
+    "jp": "はじめます",
+    "romaji": "hajimemasu",
+    "vn": "(nhóm II) bắt đầu"
+  },
+  {
+    "lesson": 16,
+    "jp": "けんがくします",
+    "romaji": "kengakushimasu",
+    "vn": "(nhóm III) tham quan kiến tập"
+  },
+  {
+    "lesson": 16,
+    "jp": "でんわします",
+    "romaji": "denwashimasu",
+    "vn": "(nhóm III) gọi điện thoại"
+  },
+  {
+    "lesson": 16,
+    "jp": "わかい",
+    "romaji": "wakai",
+    "vn": "trẻ"
+  },
+  {
+    "lesson": 16,
+    "jp": "ながい",
+    "romaji": "nagai",
+    "vn": "dài"
+  },
+  {
+    "lesson": 16,
+    "jp": "みじかい",
+    "romaji": "mijikai",
+    "vn": "ngắn"
+  },
+  {
+    "lesson": 16,
+    "jp": "あかるい",
+    "romaji": "akarui",
+    "vn": "sáng"
+  },
+  {
+    "lesson": 16,
+    "jp": "くらい",
+    "romaji": "kurai",
+    "vn": "tối"
+  },
+  {
+    "lesson": 16,
+    "jp": "からだ",
+    "romaji": "karada",
+    "vn": "người, cơ thể"
+  },
+  {
+    "lesson": 16,
+    "jp": "あたま",
+    "romaji": "atama",
+    "vn": "đầu"
+  },
+  {
+    "lesson": 16,
+    "jp": "かみ",
+    "romaji": "kami",
+    "vn": "tóc"
+  },
+  {
+    "lesson": 16,
+    "jp": "かお",
+    "romaji": "kao",
+    "vn": "mặt"
+  },
+  {
+    "lesson": 16,
+    "jp": "め",
+    "romaji": "me",
+    "vn": "mắt"
+  },
+  {
+    "lesson": 16,
+    "jp": "みみ",
+    "romaji": "mimi",
+    "vn": "tai"
+  },
+  {
+    "lesson": 16,
+    "jp": "はな",
+    "romaji": "hana",
+    "vn": "mũi"
+  },
+  {
+    "lesson": 16,
+    "jp": "くち",
+    "romaji": "kuchi",
+    "vn": "miệng"
+  },
+  {
+    "lesson": 16,
+    "jp": "は",
+    "romaji": "ha",
+    "vn": "răng"
+  },
+  {
+    "lesson": 16,
+    "jp": "おなか",
+    "romaji": "onaka",
+    "vn": "bụng"
+  },
+  {
+    "lesson": 16,
+    "jp": "あし",
+    "romaji": "ashi",
+    "vn": "chân"
+  },
+  {
+    "lesson": 16,
+    "jp": "せ",
+    "romaji": "se",
+    "vn": "chiều cao (cơ thể)"
+  },
+  {
+    "lesson": 16,
+    "jp": "サービス",
+    "romaji": "saabisu",
+    "vn": "dịch vụ"
+  },
+  {
+    "lesson": 16,
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "vn": "việc chạy bộ (～をします: chạy bộ)"
+  },
+  {
+    "lesson": 16,
+    "jp": "シャワー",
+    "romaji": "shawaa",
+    "vn": "vòi hoa sen"
+  },
+  {
+    "lesson": 16,
+    "jp": "みどり",
+    "romaji": "midori",
+    "vn": "màu xanh lá cây, cây xanh"
+  },
+  {
+    "lesson": 16,
+    "jp": "おてら",
+    "romaji": "otera",
+    "vn": "chùa"
+  },
+  {
+    "lesson": 16,
+    "jp": "じんじゃ",
+    "romaji": "jinja",
+    "vn": "đền thờ đạo Thần"
+  },
+  {
+    "lesson": 16,
+    "jp": "～ばん",
+    "romaji": "～ban",
+    "vn": "số ~"
+  },
+  {
+    "lesson": 16,
+    "jp": "どうやって",
+    "romaji": "douyatte",
+    "vn": "làm thế nào ~"
+  },
+  {
+    "lesson": 16,
+    "jp": "どの～",
+    "romaji": "dono～",
+    "vn": "~ nào (dùng đối với trường hợp từ ba thứ trở lên)"
+  },
+  {
+    "lesson": 16,
+    "jp": "どれ",
+    "romaji": "dore",
+    "vn": "cái nào (dùng trong trường hợp ba cái hoặc nhiều hơn)"
+  },
+  {
+    "lesson": 16,
+    "jp": "すごいですね。",
+    "romaji": "sugoidesune。",
+    "vn": "Thật là tuyệt vời!/Kinh quá nhỉ!"
+  },
+  {
+    "lesson": 16,
+    "jp": "まだまだです。",
+    "romaji": "madamadadesu。",
+    "vn": "(Không), tôi còn phải cố gắng nhiều lắm. (cách nói khiêm nhường khi được ai đó khen)"
+  },
+  {
+    "lesson": 16,
+    "jp": "おひきだしですか。",
+    "romaji": "ohikidashidesuka。",
+    "vn": "Anh/Chị rút tiền ạ?"
+  },
+  {
+    "lesson": 16,
+    "jp": "まず",
+    "romaji": "mazu",
+    "vn": "trước hết, đầu tiên"
+  },
+  {
+    "lesson": 16,
+    "jp": "つぎに",
+    "romaji": "tsugini",
+    "vn": "tiếp theo, sau đó"
+  },
+  {
+    "lesson": 16,
+    "jp": "キャッシュカード",
+    "romaji": "kyasshukaado",
+    "vn": "thẻ rút tiền mặt, thẻ ATM"
+  },
+  {
+    "lesson": 16,
+    "jp": "あんしょうばんごう",
+    "romaji": "anshoubangou",
+    "vn": "mã số bí mật (mật khẩu)"
+  },
+  {
+    "lesson": 16,
+    "jp": "きんがく",
+    "romaji": "kingaku",
+    "vn": "số tiền, khoản tiền"
+  },
+  {
+    "lesson": 16,
+    "jp": "かくにん",
+    "romaji": "kakunin",
+    "vn": "sự xác nhận, sự kiểm tra lại (～します: xác nhận)"
+  },
+  {
+    "lesson": 16,
+    "jp": "ボタン",
+    "romaji": "botan",
+    "vn": "nút"
+  },
+  {
+    "lesson": 16,
+    "jp": "JR",
+    "romaji": "JR",
+    "vn": "Công ty Đường sắt Nhật Bản"
+  },
+  {
+    "lesson": 16,
+    "jp": "ゆきまつり",
+    "romaji": "yukimatsuri",
+    "vn": "Lễ hội tuyết"
+  },
+  {
+    "lesson": 16,
+    "jp": "バンドン",
+    "romaji": "bandon",
+    "vn": "Bandung (ở In-đô-nê-xi-a)"
+  },
+  {
+    "lesson": 16,
+    "jp": "フランケン",
+    "romaji": "furanken",
+    "vn": "Franken (ở Đức)"
+  },
+  {
+    "lesson": 16,
+    "jp": "ベラクルス",
+    "romaji": "berakurusu",
+    "vn": "Veracruz (ở Mexico)"
+  },
+  {
+    "lesson": 16,
+    "jp": "うめだ",
+    "romaji": "umeda",
+    "vn": "tên một quận ở Osaka"
+  }
+]

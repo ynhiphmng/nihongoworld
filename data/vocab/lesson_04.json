@@ -1,0 +1,344 @@
+[
+  {
+    "lesson": 4,
+    "jp": "おきます",
+    "romaji": "okimasu",
+    "vn": "dậy, thức dậy"
+  },
+  {
+    "lesson": 4,
+    "jp": "ねます",
+    "romaji": "nemasu",
+    "vn": "ngủ, đi ngủ"
+  },
+  {
+    "lesson": 4,
+    "jp": "はたらきます",
+    "romaji": "hatarakimasu",
+    "vn": "làm việc"
+  },
+  {
+    "lesson": 4,
+    "jp": "やすみます",
+    "romaji": "yasumimasu",
+    "vn": "nghỉ, nghỉ ngơi"
+  },
+  {
+    "lesson": 4,
+    "jp": "べんきょうします",
+    "romaji": "benkyoushimasu",
+    "vn": "học"
+  },
+  {
+    "lesson": 4,
+    "jp": "おわります",
+    "romaji": "owarimasu",
+    "vn": "hết, kết thúc, xong"
+  },
+  {
+    "lesson": 4,
+    "jp": "デパート",
+    "romaji": "depaato",
+    "vn": "bách hóa"
+  },
+  {
+    "lesson": 4,
+    "jp": "ぎんこう",
+    "romaji": "ginkou",
+    "vn": "ngân hàng"
+  },
+  {
+    "lesson": 4,
+    "jp": "ゆうびんきょく",
+    "romaji": "yuubinkyoku",
+    "vn": "bưu điện"
+  },
+  {
+    "lesson": 4,
+    "jp": "としょかん",
+    "romaji": "toshokan",
+    "vn": "thư viện"
+  },
+  {
+    "lesson": 4,
+    "jp": "びじゅつかん",
+    "romaji": "bijutsukan",
+    "vn": "bảo tàng mỹ thuật"
+  },
+  {
+    "lesson": 4,
+    "jp": "いま",
+    "romaji": "ima",
+    "vn": "bây giờ"
+  },
+  {
+    "lesson": 4,
+    "jp": "じ",
+    "romaji": "ji",
+    "vn": "～ giờ"
+  },
+  {
+    "lesson": 4,
+    "jp": "ふん",
+    "romaji": "fun",
+    "vn": "～ phút"
+  },
+  {
+    "lesson": 4,
+    "jp": "はん",
+    "romaji": "han",
+    "vn": "rưỡi, nửa"
+  },
+  {
+    "lesson": 4,
+    "jp": "なんじ",
+    "romaji": "nanji",
+    "vn": "mấy giờ"
+  },
+  {
+    "lesson": 4,
+    "jp": "なんぷん",
+    "romaji": "nanpun",
+    "vn": "mấy phút"
+  },
+  {
+    "lesson": 4,
+    "jp": "ごぜん",
+    "romaji": "gozen",
+    "vn": "sáng, trước mười hai giờ trưa"
+  },
+  {
+    "lesson": 4,
+    "jp": "ごご",
+    "romaji": "gogo",
+    "vn": "chiều, sau mười hai giờ trưa"
+  },
+  {
+    "lesson": 4,
+    "jp": "あさ",
+    "romaji": "asa",
+    "vn": "buổi sáng, sáng"
+  },
+  {
+    "lesson": 4,
+    "jp": "ひる",
+    "romaji": "hiru",
+    "vn": "buổi trưa, trưa"
+  },
+  {
+    "lesson": 4,
+    "jp": "ばん",
+    "romaji": "ban",
+    "vn": "buổi tối, tối"
+  },
+  {
+    "lesson": 4,
+    "jp": "よる",
+    "romaji": "yoru",
+    "vn": "buổi tối, tối"
+  },
+  {
+    "lesson": 4,
+    "jp": "おととい",
+    "romaji": "ototoi",
+    "vn": "hôm kia"
+  },
+  {
+    "lesson": 4,
+    "jp": "きのう",
+    "romaji": "kinou",
+    "vn": "hôm qua"
+  },
+  {
+    "lesson": 4,
+    "jp": "きょう",
+    "romaji": "kyou",
+    "vn": "hôm nay"
+  },
+  {
+    "lesson": 4,
+    "jp": "あした",
+    "romaji": "ashita",
+    "vn": "ngày mai"
+  },
+  {
+    "lesson": 4,
+    "jp": "あさって",
+    "romaji": "asatte",
+    "vn": "ngày kia"
+  },
+  {
+    "lesson": 4,
+    "jp": "けさ",
+    "romaji": "kesa",
+    "vn": "sáng nay"
+  },
+  {
+    "lesson": 4,
+    "jp": "こんばん",
+    "romaji": "konban",
+    "vn": "tối nay"
+  },
+  {
+    "lesson": 4,
+    "jp": "やすみ",
+    "romaji": "yasumi",
+    "vn": "nghỉ, nghỉ phép, ngày nghỉ"
+  },
+  {
+    "lesson": 4,
+    "jp": "ひるやすみ",
+    "romaji": "hiruyasumi",
+    "vn": "nghỉ trưa"
+  },
+  {
+    "lesson": 4,
+    "jp": "しけん",
+    "romaji": "shiken",
+    "vn": "thi, kỳ thi, kiểm tra"
+  },
+  {
+    "lesson": 4,
+    "jp": "かいぎ",
+    "romaji": "kaigi",
+    "vn": "cuộc họp, hội nghị"
+  },
+  {
+    "lesson": 4,
+    "jp": "えいが",
+    "romaji": "eiga",
+    "vn": "phim, điện ảnh"
+  },
+  {
+    "lesson": 4,
+    "jp": "まいあさ",
+    "romaji": "maiasa",
+    "vn": "hàng sáng, mỗi sáng"
+  },
+  {
+    "lesson": 4,
+    "jp": "まいばん",
+    "romaji": "maiban",
+    "vn": "hàng tối, mỗi tối"
+  },
+  {
+    "lesson": 4,
+    "jp": "まいにち",
+    "romaji": "mainichi",
+    "vn": "hàng ngày, mỗi ngày"
+  },
+  {
+    "lesson": 4,
+    "jp": "げつようび",
+    "romaji": "getsuyoubi",
+    "vn": "thứ hai"
+  },
+  {
+    "lesson": 4,
+    "jp": "かようび",
+    "romaji": "kayoubi",
+    "vn": "thứ ba"
+  },
+  {
+    "lesson": 4,
+    "jp": "すいようび",
+    "romaji": "suiyoubi",
+    "vn": "thứ tư"
+  },
+  {
+    "lesson": 4,
+    "jp": "もくようび",
+    "romaji": "mokuyoubi",
+    "vn": "thứ năm"
+  },
+  {
+    "lesson": 4,
+    "jp": "きんようび",
+    "romaji": "kinyoubi",
+    "vn": "thứ sáu"
+  },
+  {
+    "lesson": 4,
+    "jp": "どようび",
+    "romaji": "doyoubi",
+    "vn": "thứ bảy"
+  },
+  {
+    "lesson": 4,
+    "jp": "にちようび",
+    "romaji": "nichiyoubi",
+    "vn": "chủ nhật"
+  },
+  {
+    "lesson": 4,
+    "jp": "なんようび",
+    "romaji": "nanyoubi",
+    "vn": "thứ mấy"
+  },
+  {
+    "lesson": 4,
+    "jp": "から",
+    "romaji": "kara",
+    "vn": "～ từ"
+  },
+  {
+    "lesson": 4,
+    "jp": "まで",
+    "romaji": "made",
+    "vn": "～ đến"
+  },
+  {
+    "lesson": 4,
+    "jp": "と",
+    "romaji": "to",
+    "vn": "～ và ～ (nối danh từ)"
+  },
+  {
+    "lesson": 4,
+    "jp": "たいへんですね",
+    "romaji": "taihendesune",
+    "vn": "Anh/Chị vất vả quá (bày tỏ thông cảm)"
+  },
+  {
+    "lesson": 4,
+    "jp": "ばんごう",
+    "romaji": "bangou",
+    "vn": "số"
+  },
+  {
+    "lesson": 4,
+    "jp": "なんばん",
+    "romaji": "nanban",
+    "vn": "số bao nhiêu, số mấy"
+  },
+  {
+    "lesson": 4,
+    "jp": "そちら",
+    "romaji": "sochira",
+    "vn": "ông/bà, phía ông/bà"
+  },
+  {
+    "lesson": 4,
+    "jp": "ニューヨーク",
+    "romaji": "nyuuyooku",
+    "vn": "New York"
+  },
+  {
+    "lesson": 4,
+    "jp": "ペキン",
+    "romaji": "pekin",
+    "vn": "Bắc Kinh"
+  },
+  {
+    "lesson": 4,
+    "jp": "ロサンゼルス",
+    "romaji": "rosanzerusu",
+    "vn": "Los Angeles"
+  },
+  {
+    "lesson": 4,
+    "jp": "ロンドン",
+    "romaji": "rondon",
+    "vn": "Luân Đôn"
+  }
+]

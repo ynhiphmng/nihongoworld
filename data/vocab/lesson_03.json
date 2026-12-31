@@ -1,0 +1,296 @@
+[
+  {
+    "lesson": 3,
+    "jp": "ここ",
+    "romaji": "koko",
+    "vn": "chỗ này, đằng này, đây (gần người nói)"
+  },
+  {
+    "lesson": 3,
+    "jp": "そこ",
+    "romaji": "soko",
+    "vn": "chỗ đó, đó (gần người nghe)"
+  },
+  {
+    "lesson": 3,
+    "jp": "あそこ",
+    "romaji": "asoko",
+    "vn": "chỗ kia, đằng kia, kia (xa cả hai)"
+  },
+  {
+    "lesson": 3,
+    "jp": "どこ",
+    "romaji": "doko",
+    "vn": "chỗ nào, đâu"
+  },
+  {
+    "lesson": 3,
+    "jp": "こちら",
+    "romaji": "kochira",
+    "vn": "phía này, đây (cách nói lịch sự của ここ)"
+  },
+  {
+    "lesson": 3,
+    "jp": "そちら",
+    "romaji": "sochira",
+    "vn": "phía đó, đó (cách nói lịch sự của そこ)"
+  },
+  {
+    "lesson": 3,
+    "jp": "あちら",
+    "romaji": "achira",
+    "vn": "phía kia, kia (cách nói lịch sự của あそこ)"
+  },
+  {
+    "lesson": 3,
+    "jp": "どちら",
+    "romaji": "dochira",
+    "vn": "phía nào, đâu (cách nói lịch sự của どこ)"
+  },
+  {
+    "lesson": 3,
+    "jp": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "vn": "lớp học, phòng học"
+  },
+  {
+    "lesson": 3,
+    "jp": "しょくどう",
+    "romaji": "shokudou",
+    "vn": "nhà ăn"
+  },
+  {
+    "lesson": 3,
+    "jp": "じむしょ",
+    "romaji": "jimusho",
+    "vn": "văn phòng"
+  },
+  {
+    "lesson": 3,
+    "jp": "かいぎしつ",
+    "romaji": "kaigishitsu",
+    "vn": "phòng họp"
+  },
+  {
+    "lesson": 3,
+    "jp": "うけつけ",
+    "romaji": "uketsuke",
+    "vn": "quầy lễ tân, phòng thường trực"
+  },
+  {
+    "lesson": 3,
+    "jp": "ロビー",
+    "romaji": "robii",
+    "vn": "hành lang, đại sảnh"
+  },
+  {
+    "lesson": 3,
+    "jp": "へや",
+    "romaji": "heya",
+    "vn": "căn phòng"
+  },
+  {
+    "lesson": 3,
+    "jp": "トイレ",
+    "romaji": "toire",
+    "vn": "toa-lét, nhà vệ sinh"
+  },
+  {
+    "lesson": 3,
+    "jp": "おてあらい",
+    "romaji": "otearai",
+    "vn": "phòng vệ sinh"
+  },
+  {
+    "lesson": 3,
+    "jp": "かいだん",
+    "romaji": "kaidan",
+    "vn": "cầu thang"
+  },
+  {
+    "lesson": 3,
+    "jp": "エレベーター",
+    "romaji": "erebeetaa",
+    "vn": "thang máy"
+  },
+  {
+    "lesson": 3,
+    "jp": "エスカレーター",
+    "romaji": "esukareetaa",
+    "vn": "thang cuốn"
+  },
+  {
+    "lesson": 3,
+    "jp": "じどうはんばいき",
+    "romaji": "jidouhanbaiki",
+    "vn": "máy bán hàng tự động"
+  },
+  {
+    "lesson": 3,
+    "jp": "でんわ",
+    "romaji": "denwa",
+    "vn": "điện thoại"
+  },
+  {
+    "lesson": 3,
+    "jp": "おくに",
+    "romaji": "okuni",
+    "vn": "nước (của bạn/anh/chị)"
+  },
+  {
+    "lesson": 3,
+    "jp": "かいしゃ",
+    "romaji": "kaisha",
+    "vn": "công ty"
+  },
+  {
+    "lesson": 3,
+    "jp": "うち",
+    "romaji": "uchi",
+    "vn": "nhà"
+  },
+  {
+    "lesson": 3,
+    "jp": "くつ",
+    "romaji": "kutsu",
+    "vn": "giày"
+  },
+  {
+    "lesson": 3,
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "vn": "cà vạt"
+  },
+  {
+    "lesson": 3,
+    "jp": "ワイン",
+    "romaji": "wain",
+    "vn": "rượu vang"
+  },
+  {
+    "lesson": 3,
+    "jp": "うりば",
+    "romaji": "uriba",
+    "vn": "quầy bán (trong bách hóa...)"
+  },
+  {
+    "lesson": 3,
+    "jp": "ちか",
+    "romaji": "chika",
+    "vn": "tầng hầm, dưới mặt đất"
+  },
+  {
+    "lesson": 3,
+    "jp": "かい",
+    "romaji": "kai",
+    "vn": "tầng thứ ～"
+  },
+  {
+    "lesson": 3,
+    "jp": "なんがい",
+    "romaji": "nangai",
+    "vn": "tầng mấy"
+  },
+  {
+    "lesson": 3,
+    "jp": "えん",
+    "romaji": "en",
+    "vn": "～ yên"
+  },
+  {
+    "lesson": 3,
+    "jp": "いくら",
+    "romaji": "ikura",
+    "vn": "bao nhiêu tiền"
+  },
+  {
+    "lesson": 3,
+    "jp": "ひゃく",
+    "romaji": "hyaku",
+    "vn": "trăm"
+  },
+  {
+    "lesson": 3,
+    "jp": "せん",
+    "romaji": "sen",
+    "vn": "nghìn"
+  },
+  {
+    "lesson": 3,
+    "jp": "まん",
+    "romaji": "man",
+    "vn": "mười nghìn, vạn"
+  },
+  {
+    "lesson": 3,
+    "jp": "すみません",
+    "romaji": "sumimasen",
+    "vn": "Xin lỗi"
+  },
+  {
+    "lesson": 3,
+    "jp": "どうも",
+    "romaji": "doumo",
+    "vn": "Cám ơn"
+  },
+  {
+    "lesson": 3,
+    "jp": "いらっしゃいませ",
+    "romaji": "irasshaimase",
+    "vn": "Xin chào quý khách, mời quý khách vào"
+  },
+  {
+    "lesson": 3,
+    "jp": "みせてください",
+    "romaji": "misetekudasai",
+    "vn": "Cho tôi xem [～]"
+  },
+  {
+    "lesson": 3,
+    "jp": "じゃ",
+    "romaji": "ja",
+    "vn": "Thế thì / Vậy thì"
+  },
+  {
+    "lesson": 3,
+    "jp": "ください",
+    "romaji": "kudasai",
+    "vn": "Cho tôi [～]"
+  },
+  {
+    "lesson": 3,
+    "jp": "イタリア",
+    "romaji": "itaria",
+    "vn": "Ý"
+  },
+  {
+    "lesson": 3,
+    "jp": "スイス",
+    "romaji": "suisu",
+    "vn": "Thụy Sĩ"
+  },
+  {
+    "lesson": 3,
+    "jp": "フランス",
+    "romaji": "furansu",
+    "vn": "Pháp"
+  },
+  {
+    "lesson": 3,
+    "jp": "ジャカルタ",
+    "romaji": "jakaruta",
+    "vn": "Gia-các-ta"
+  },
+  {
+    "lesson": 3,
+    "jp": "バンコク",
+    "romaji": "bankoku",
+    "vn": "Băng-cốc"
+  },
+  {
+    "lesson": 3,
+    "jp": "ベルリン",
+    "romaji": "berurin",
+    "vn": "Béc-lin"
+  }
+]

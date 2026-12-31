@@ -1,0 +1,272 @@
+[
+  {
+    "lesson": 14,
+    "jp": "つけます",
+    "romaji": "tsukemasu",
+    "vn": "(nhóm II) bật"
+  },
+  {
+    "lesson": 14,
+    "jp": "けします",
+    "romaji": "keshimasu",
+    "vn": "(nhóm I) tắt"
+  },
+  {
+    "lesson": 14,
+    "jp": "あけます",
+    "romaji": "akemasu",
+    "vn": "(nhóm II) mở"
+  },
+  {
+    "lesson": 14,
+    "jp": "しめます",
+    "romaji": "shimemasu",
+    "vn": "(nhóm II) đóng (cửa, cửa sổ)"
+  },
+  {
+    "lesson": 14,
+    "jp": "いそぎます",
+    "romaji": "isogimasu",
+    "vn": "(nhóm I) vội, gấp"
+  },
+  {
+    "lesson": 14,
+    "jp": "まちます",
+    "romaji": "machimasu",
+    "vn": "(nhóm I) đợi, chờ"
+  },
+  {
+    "lesson": 14,
+    "jp": "もちます",
+    "romaji": "mochimasu",
+    "vn": "(nhóm I) mang, cầm"
+  },
+  {
+    "lesson": 14,
+    "jp": "とります",
+    "romaji": "torimasu",
+    "vn": "(nhóm I) lấy, chuyển"
+  },
+  {
+    "lesson": 14,
+    "jp": "てつだいます",
+    "romaji": "tetsudaimasu",
+    "vn": "(nhóm I) giúp (làm việc gì)"
+  },
+  {
+    "lesson": 14,
+    "jp": "よびます",
+    "romaji": "yobimasu",
+    "vn": "(nhóm I) gọi"
+  },
+  {
+    "lesson": 14,
+    "jp": "はなします",
+    "romaji": "hanashimasu",
+    "vn": "(nhóm I) nói, nói chuyện"
+  },
+  {
+    "lesson": 14,
+    "jp": "つかいます",
+    "romaji": "tsukaimasu",
+    "vn": "(nhóm I) dùng, sử dụng"
+  },
+  {
+    "lesson": 14,
+    "jp": "とめます",
+    "romaji": "tomemasu",
+    "vn": "(nhóm II) dừng, đỗ"
+  },
+  {
+    "lesson": 14,
+    "jp": "みせます",
+    "romaji": "misemasu",
+    "vn": "(nhóm II) cho xem, trình"
+  },
+  {
+    "lesson": 14,
+    "jp": "おしえます",
+    "romaji": "oshiemasu",
+    "vn": "(nhóm II) nói, cho biết [địa chỉ] (じゅうしょを～)"
+  },
+  {
+    "lesson": 14,
+    "jp": "すわります",
+    "romaji": "suwarimasu",
+    "vn": "(nhóm I) ngồi"
+  },
+  {
+    "lesson": 14,
+    "jp": "たちます",
+    "romaji": "tachimasu",
+    "vn": "(nhóm I) đứng"
+  },
+  {
+    "lesson": 14,
+    "jp": "はいります",
+    "romaji": "hairimasu",
+    "vn": "(nhóm I) vào [quán giải khát] (きっさてんに～)"
+  },
+  {
+    "lesson": 14,
+    "jp": "でます",
+    "romaji": "demasu",
+    "vn": "(nhóm II) ra, ra khỏi [quán giải khát] (きっさてんを～)"
+  },
+  {
+    "lesson": 14,
+    "jp": "ふります",
+    "romaji": "furimasu",
+    "vn": "(nhóm I) mưa [あめが～]"
+  },
+  {
+    "lesson": 14,
+    "jp": "コピーします",
+    "romaji": "kopiishimasu",
+    "vn": "(nhóm III) copy, phô-tô"
+  },
+  {
+    "lesson": 14,
+    "jp": "でんき",
+    "romaji": "denki",
+    "vn": "điện, đèn điện"
+  },
+  {
+    "lesson": 14,
+    "jp": "エアコン",
+    "romaji": "eakon",
+    "vn": "máy điều hòa (nhiệt độ)"
+  },
+  {
+    "lesson": 14,
+    "jp": "パスポート",
+    "romaji": "pasupooto",
+    "vn": "hộ chiếu"
+  },
+  {
+    "lesson": 14,
+    "jp": "なまえ",
+    "romaji": "namae",
+    "vn": "tên"
+  },
+  {
+    "lesson": 14,
+    "jp": "じゅうしょ",
+    "romaji": "juusho",
+    "vn": "địa chỉ"
+  },
+  {
+    "lesson": 14,
+    "jp": "ちず",
+    "romaji": "chizu",
+    "vn": "bản đồ"
+  },
+  {
+    "lesson": 14,
+    "jp": "しお",
+    "romaji": "shio",
+    "vn": "muối"
+  },
+  {
+    "lesson": 14,
+    "jp": "さとう",
+    "romaji": "satou",
+    "vn": "đường"
+  },
+  {
+    "lesson": 14,
+    "jp": "もんだい",
+    "romaji": "mondai",
+    "vn": "câu hỏi, vấn đề"
+  },
+  {
+    "lesson": 14,
+    "jp": "こたえ",
+    "romaji": "kotae",
+    "vn": "câu trả lời"
+  },
+  {
+    "lesson": 14,
+    "jp": "よみかた",
+    "romaji": "yomikata",
+    "vn": "cách đọc"
+  },
+  {
+    "lesson": 14,
+    "jp": "～かた",
+    "romaji": "～kata",
+    "vn": "cách ~"
+  },
+  {
+    "lesson": 14,
+    "jp": "まっすぐ",
+    "romaji": "massugu",
+    "vn": "thẳng"
+  },
+  {
+    "lesson": 14,
+    "jp": "ゆっくり",
+    "romaji": "yukkuri",
+    "vn": "chậm, thong thả, thoải mái"
+  },
+  {
+    "lesson": 14,
+    "jp": "すぐ",
+    "romaji": "sugu",
+    "vn": "ngay, lập tức"
+  },
+  {
+    "lesson": 14,
+    "jp": "また",
+    "romaji": "mata",
+    "vn": "lại"
+  },
+  {
+    "lesson": 14,
+    "jp": "あとで",
+    "romaji": "atode",
+    "vn": "sau"
+  },
+  {
+    "lesson": 14,
+    "jp": "もうすこし",
+    "romaji": "mousukoshi",
+    "vn": "thêm một chút nữa"
+  },
+  {
+    "lesson": 14,
+    "jp": "もう～",
+    "romaji": "mou～",
+    "vn": "thêm ~"
+  },
+  {
+    "lesson": 14,
+    "jp": "さあ",
+    "romaji": "saa",
+    "vn": "thôi/nào (dùng để thúc giục hoặc khuyến khích ai đó làm gì)"
+  },
+  {
+    "lesson": 14,
+    "jp": "あれ？",
+    "romaji": "are？",
+    "vn": "Ồ! (câu cảm thán khi phát hiện hoặc thấy cái gì đó lạ, hoặc bất ngờ)"
+  },
+  {
+    "lesson": 14,
+    "jp": "しんごうをみぎへまがってください。",
+    "romaji": "shingouomigihemagattekudasai。",
+    "vn": "Anh/Chị hãy rẽ phải ở chỗ đèn tín hiệu."
+  },
+  {
+    "lesson": 14,
+    "jp": "これでおねがいします。",
+    "romaji": "koredeonegaishimasu。",
+    "vn": "Gửi anh tiền này."
+  },
+  {
+    "lesson": 14,
+    "jp": "おつり",
+    "romaji": "otsuri",
+    "vn": "tiền thừa, tiền thối lại"
+  }
+]

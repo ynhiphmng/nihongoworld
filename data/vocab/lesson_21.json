@@ -1,0 +1,302 @@
+[
+  {
+    "lesson": 21,
+    "jp": "おもいます",
+    "romaji": "omoimasu",
+    "vn": "(nhóm I) nghĩ"
+  },
+  {
+    "lesson": 21,
+    "jp": "いいます",
+    "romaji": "iimasu",
+    "vn": "(nhóm I) nói"
+  },
+  {
+    "lesson": 21,
+    "jp": "かちます",
+    "romaji": "kachimasu",
+    "vn": "(nhóm I) thắng"
+  },
+  {
+    "lesson": 21,
+    "jp": "まけます",
+    "romaji": "makemasu",
+    "vn": "(nhóm II) thua"
+  },
+  {
+    "lesson": 21,
+    "jp": "あります",
+    "romaji": "arimasu",
+    "vn": "(nhóm I) [lễ hội] được tổ chức, diễn ra (おまつりが～)"
+  },
+  {
+    "lesson": 21,
+    "jp": "やくにたちます",
+    "romaji": "yakunitachimasu",
+    "vn": "(nhóm I) hữu ích, giúp ích"
+  },
+  {
+    "lesson": 21,
+    "jp": "うごきます",
+    "romaji": "ugokimasu",
+    "vn": "(nhóm I) chuyển động, chạy"
+  },
+  {
+    "lesson": 21,
+    "jp": "やめます",
+    "romaji": "yamemasu",
+    "vn": "(nhóm II) bỏ, thôi [việc công ty] (かいしゃを～)"
+  },
+  {
+    "lesson": 21,
+    "jp": "きをつけます",
+    "romaji": "kiotsukemasu",
+    "vn": "(nhóm II) chú ý, bảo trọng"
+  },
+  {
+    "lesson": 21,
+    "jp": "りゅうがくします",
+    "romaji": "ryuugakushimasu",
+    "vn": "(nhóm III) du học"
+  },
+  {
+    "lesson": 21,
+    "jp": "むだ",
+    "romaji": "muda",
+    "vn": "(tính từ -na) lãng phí, vô ích"
+  },
+  {
+    "lesson": 21,
+    "jp": "ふべん",
+    "romaji": "fuben",
+    "vn": "(tính từ -na) bất tiện"
+  },
+  {
+    "lesson": 21,
+    "jp": "すごい",
+    "romaji": "sugoi",
+    "vn": "ghê quá, giỏi quá (dùng để bày tỏ sự ngạc nhiên hoặc thán phục)"
+  },
+  {
+    "lesson": 21,
+    "jp": "ほんとう",
+    "romaji": "hontou",
+    "vn": "sự thật"
+  },
+  {
+    "lesson": 21,
+    "jp": "うそ",
+    "romaji": "uso",
+    "vn": "sự giả dối, giả dối"
+  },
+  {
+    "lesson": 21,
+    "jp": "じどうしゃ",
+    "romaji": "jidousha",
+    "vn": "ô tô, xe hơi"
+  },
+  {
+    "lesson": 21,
+    "jp": "こうつう",
+    "romaji": "koutsuu",
+    "vn": "giao thông, đi lại"
+  },
+  {
+    "lesson": 21,
+    "jp": "ぶっか",
+    "romaji": "bukka",
+    "vn": "giá cả, mức giá, vật giá"
+  },
+  {
+    "lesson": 21,
+    "jp": "ほうそう",
+    "romaji": "housou",
+    "vn": "phát, phát thanh"
+  },
+  {
+    "lesson": 21,
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "vn": "tin tức, bản tin"
+  },
+  {
+    "lesson": 21,
+    "jp": "アニメ",
+    "romaji": "anime",
+    "vn": "phim hoạt hình (Nhật Bản)"
+  },
+  {
+    "lesson": 21,
+    "jp": "マンガ",
+    "romaji": "manga",
+    "vn": "truyện tranh"
+  },
+  {
+    "lesson": 21,
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "vn": "thiết kế"
+  },
+  {
+    "lesson": 21,
+    "jp": "ゆめ",
+    "romaji": "yume",
+    "vn": "giấc mơ"
+  },
+  {
+    "lesson": 21,
+    "jp": "てんさい",
+    "romaji": "tensai",
+    "vn": "thiên tài"
+  },
+  {
+    "lesson": 21,
+    "jp": "しあい",
+    "romaji": "shiai",
+    "vn": "trận đấu (～をします: có trận đấu)"
+  },
+  {
+    "lesson": 21,
+    "jp": "いけん",
+    "romaji": "iken",
+    "vn": "ý kiến"
+  },
+  {
+    "lesson": 21,
+    "jp": "はなし",
+    "romaji": "hanashi",
+    "vn": "câu chuyện, bài nói chuyện (～をします: nói chuyện)"
+  },
+  {
+    "lesson": 21,
+    "jp": "ちきゅう",
+    "romaji": "chikyuu",
+    "vn": "trái đất"
+  },
+  {
+    "lesson": 21,
+    "jp": "つき",
+    "romaji": "tsuki",
+    "vn": "mặt trăng, trăng"
+  },
+  {
+    "lesson": 21,
+    "jp": "さいきん",
+    "romaji": "saikin",
+    "vn": "gần đây"
+  },
+  {
+    "lesson": 21,
+    "jp": "たぶん",
+    "romaji": "tabun",
+    "vn": "chắc, có thể"
+  },
+  {
+    "lesson": 21,
+    "jp": "きっと",
+    "romaji": "kitto",
+    "vn": "chắc chắn, nhất định"
+  },
+  {
+    "lesson": 21,
+    "jp": "ほんとうに",
+    "romaji": "hontouni",
+    "vn": "thật sự"
+  },
+  {
+    "lesson": 21,
+    "jp": "そんなに",
+    "romaji": "sonnani",
+    "vn": "(không) ~ lắm"
+  },
+  {
+    "lesson": 21,
+    "jp": "～について",
+    "romaji": "～nitsuite",
+    "vn": "về ~"
+  },
+  {
+    "lesson": 21,
+    "jp": "ひさしぶりですね。",
+    "romaji": "hisashiburidesune。",
+    "vn": "Đã lâu không gặp anh/chị."
+  },
+  {
+    "lesson": 21,
+    "jp": "～でものみませんか。",
+    "romaji": "～demonomimasenka。",
+    "vn": "Anh/Chị uống ~ nhé?"
+  },
+  {
+    "lesson": 21,
+    "jp": "もちろん",
+    "romaji": "mochiron",
+    "vn": "tất nhiên, dĩ nhiên"
+  },
+  {
+    "lesson": 21,
+    "jp": "もうかえらないと……。",
+    "romaji": "moukaeranaito……。",
+    "vn": "Tôi phải về bây giờ không thì...."
+  },
+  {
+    "lesson": 21,
+    "jp": "アインシュタイン",
+    "romaji": "ainshutain",
+    "vn": "Albert Einstein (1879-1955)"
+  },
+  {
+    "lesson": 21,
+    "jp": "ガガーリン",
+    "romaji": "gagaarin",
+    "vn": "Yuri Alekseyevich Gagarin (1934-1968)"
+  },
+  {
+    "lesson": 21,
+    "jp": "ガリレオ",
+    "romaji": "garireo",
+    "vn": "Galileo Galilei (1564-1642)"
+  },
+  {
+    "lesson": 21,
+    "jp": "キングぼくし",
+    "romaji": "kingubokushi",
+    "vn": "mục sư Martin Luther King, Jr. (1929-1968)"
+  },
+  {
+    "lesson": 21,
+    "jp": "フランクリン",
+    "romaji": "furankurin",
+    "vn": "Benjamin Franklin (1706-1790)"
+  },
+  {
+    "lesson": 21,
+    "jp": "かぐやひめ",
+    "romaji": "kaguyahime",
+    "vn": "công chúa Kaguya (nữ anh hùng trong truyện cổ tích dân gian \"Taketori Monogatari\" của Nhật Bản)"
+  },
+  {
+    "lesson": 21,
+    "jp": "てんじんまつり",
+    "romaji": "tenjinmatsuri",
+    "vn": "Lễ hội Tenjin (một lễ hội ở Osaka)"
+  },
+  {
+    "lesson": 21,
+    "jp": "よしのやま",
+    "romaji": "yoshinoyama",
+    "vn": "núi Yoshino (một ngọn núi ở tỉnh Nara)"
+  },
+  {
+    "lesson": 21,
+    "jp": "カンガルー",
+    "romaji": "kangaruu",
+    "vn": "con căng-gu-ru"
+  },
+  {
+    "lesson": 21,
+    "jp": "キャプテン・クック",
+    "romaji": "kyaputen・kukku",
+    "vn": "Thuyền trưởng Cook (James Cook 1728-1779)"
+  }
+]

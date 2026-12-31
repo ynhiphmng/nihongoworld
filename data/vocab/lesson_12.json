@@ -1,0 +1,290 @@
+[
+  {
+    "lesson": 12,
+    "jp": "かんたん",
+    "romaji": "kantan",
+    "vn": "(tính từ -na) đơn giản, dễ"
+  },
+  {
+    "lesson": 12,
+    "jp": "ちかい",
+    "romaji": "chikai",
+    "vn": "gần"
+  },
+  {
+    "lesson": 12,
+    "jp": "とおい",
+    "romaji": "tooi",
+    "vn": "xa"
+  },
+  {
+    "lesson": 12,
+    "jp": "はやい",
+    "romaji": "hayai",
+    "vn": "nhanh, sớm"
+  },
+  {
+    "lesson": 12,
+    "jp": "おそい",
+    "romaji": "osoi",
+    "vn": "chậm, muộn"
+  },
+  {
+    "lesson": 12,
+    "jp": "おおい",
+    "romaji": "ooi",
+    "vn": "nhiều [người]"
+  },
+  {
+    "lesson": 12,
+    "jp": "すくない",
+    "romaji": "sukunai",
+    "vn": "ít [người]"
+  },
+  {
+    "lesson": 12,
+    "jp": "あたたかい",
+    "romaji": "atatakai",
+    "vn": "ấm"
+  },
+  {
+    "lesson": 12,
+    "jp": "すずしい",
+    "romaji": "suzushii",
+    "vn": "mát"
+  },
+  {
+    "lesson": 12,
+    "jp": "あまい",
+    "romaji": "amai",
+    "vn": "ngọt"
+  },
+  {
+    "lesson": 12,
+    "jp": "からい",
+    "romaji": "karai",
+    "vn": "cay"
+  },
+  {
+    "lesson": 12,
+    "jp": "おもい",
+    "romaji": "omoi",
+    "vn": "nặng"
+  },
+  {
+    "lesson": 12,
+    "jp": "かるい",
+    "romaji": "karui",
+    "vn": "nhẹ"
+  },
+  {
+    "lesson": 12,
+    "jp": "いい",
+    "romaji": "ii",
+    "vn": "thích, chọn, dùng [cà phê] (コーヒーが～)"
+  },
+  {
+    "lesson": 12,
+    "jp": "きせつ",
+    "romaji": "kisetsu",
+    "vn": "mùa"
+  },
+  {
+    "lesson": 12,
+    "jp": "はる",
+    "romaji": "haru",
+    "vn": "mùa xuân"
+  },
+  {
+    "lesson": 12,
+    "jp": "なつ",
+    "romaji": "natsu",
+    "vn": "mùa hè"
+  },
+  {
+    "lesson": 12,
+    "jp": "あき",
+    "romaji": "aki",
+    "vn": "mùa thu"
+  },
+  {
+    "lesson": 12,
+    "jp": "ふゆ",
+    "romaji": "fuyu",
+    "vn": "mùa đông"
+  },
+  {
+    "lesson": 12,
+    "jp": "てんき",
+    "romaji": "tenki",
+    "vn": "thời tiết"
+  },
+  {
+    "lesson": 12,
+    "jp": "あめ",
+    "romaji": "ame",
+    "vn": "mưa"
+  },
+  {
+    "lesson": 12,
+    "jp": "ゆき",
+    "romaji": "yuki",
+    "vn": "tuyết"
+  },
+  {
+    "lesson": 12,
+    "jp": "くもり",
+    "romaji": "kumori",
+    "vn": "có mây"
+  },
+  {
+    "lesson": 12,
+    "jp": "ホテル",
+    "romaji": "hoteru",
+    "vn": "khách sạn"
+  },
+  {
+    "lesson": 12,
+    "jp": "くうこう",
+    "romaji": "kuukou",
+    "vn": "sân bay"
+  },
+  {
+    "lesson": 12,
+    "jp": "うみ",
+    "romaji": "umi",
+    "vn": "biển, đại dương"
+  },
+  {
+    "lesson": 12,
+    "jp": "せかい",
+    "romaji": "sekai",
+    "vn": "thế giới"
+  },
+  {
+    "lesson": 12,
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "vn": "tiệc (～をします: tổ chức tiệc, mở tiệc)"
+  },
+  {
+    "lesson": 12,
+    "jp": "おまつり",
+    "romaji": "omatsuri",
+    "vn": "lễ hội"
+  },
+  {
+    "lesson": 12,
+    "jp": "すきやき",
+    "romaji": "sukiyaki",
+    "vn": "Sukiyaki (món lẩu thịt bò, rau)"
+  },
+  {
+    "lesson": 12,
+    "jp": "さしみ",
+    "romaji": "sashimi",
+    "vn": "Sashimi (món gỏi cá sống)"
+  },
+  {
+    "lesson": 12,
+    "jp": "おすし",
+    "romaji": "osushi",
+    "vn": "Sushi (món cơm trộn giấm có cá tươi ở trên)"
+  },
+  {
+    "lesson": 12,
+    "jp": "てんぷら",
+    "romaji": "tenpura",
+    "vn": "Tempura (món hải sản và rau chiên tẩm bột)"
+  },
+  {
+    "lesson": 12,
+    "jp": "ぶたにく",
+    "romaji": "butaniku",
+    "vn": "thịt heo, thịt lợn"
+  },
+  {
+    "lesson": 12,
+    "jp": "とりにく",
+    "romaji": "toriniku",
+    "vn": "thịt gà"
+  },
+  {
+    "lesson": 12,
+    "jp": "ぎゅうにく",
+    "romaji": "gyuuniku",
+    "vn": "thịt bò"
+  },
+  {
+    "lesson": 12,
+    "jp": "レモン",
+    "romaji": "remon",
+    "vn": "chanh"
+  },
+  {
+    "lesson": 12,
+    "jp": "いけばな",
+    "romaji": "ikebana",
+    "vn": "nghệ thuật cắm hoa (～をします: cắm hoa)"
+  },
+  {
+    "lesson": 12,
+    "jp": "もみじ",
+    "romaji": "momiji",
+    "vn": "cây lá đỏ, lá đỏ"
+  },
+  {
+    "lesson": 12,
+    "jp": "どちら",
+    "romaji": "dochira",
+    "vn": "cái nào (trong hai cái)"
+  },
+  {
+    "lesson": 12,
+    "jp": "どちらも",
+    "romaji": "dochiramo",
+    "vn": "cả hai"
+  },
+  {
+    "lesson": 12,
+    "jp": "いちばん",
+    "romaji": "ichiban",
+    "vn": "nhất"
+  },
+  {
+    "lesson": 12,
+    "jp": "ずっと",
+    "romaji": "zutto",
+    "vn": "(hơn) hẳn, suốt"
+  },
+  {
+    "lesson": 12,
+    "jp": "はじめて",
+    "romaji": "hajimete",
+    "vn": "lần đầu tiên"
+  },
+  {
+    "lesson": 12,
+    "jp": "ただいま。",
+    "romaji": "tadaima。",
+    "vn": "Tôi đã về đây. (dùng để nói khi về đến nhà)"
+  },
+  {
+    "lesson": 12,
+    "jp": "おかえりなさい。",
+    "romaji": "okaerinasai。",
+    "vn": "Anh/Chị đã về đấy à. (dùng để nói với ai đó mới về)"
+  },
+  {
+    "lesson": 12,
+    "jp": "わあ、すごいひとですね。",
+    "romaji": "waa、sugoihitodesune。",
+    "vn": "Ôi, (người) đông quá nhỉ!"
+  },
+  {
+    "lesson": 12,
+    "jp": "つかれました。",
+    "romaji": "tsukaremashita。",
+    "vn": "Tôi mệt rồi."
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "lesson": 8,
+    "jp": "ハンサム",
+    "romaji": "hansamu",
+    "vn": "(tính từ -na) đẹp trai"
+  },
+  {
+    "lesson": 8,
+    "jp": "きれい",
+    "romaji": "kirei",
+    "vn": "(tính từ -na) đẹp, sạch"
+  },
+  {
+    "lesson": 8,
+    "jp": "しずか",
+    "romaji": "shizuka",
+    "vn": "(tính từ -na) yên tĩnh"
+  },
+  {
+    "lesson": 8,
+    "jp": "にぎやか",
+    "romaji": "nigiyaka",
+    "vn": "(tính từ -na) náo nhiệt"
+  },
+  {
+    "lesson": 8,
+    "jp": "ゆうめい",
+    "romaji": "yuumei",
+    "vn": "(tính từ -na) nổi tiếng"
+  },
+  {
+    "lesson": 8,
+    "jp": "しんせつ",
+    "romaji": "shinsetsu",
+    "vn": "(tính từ -na) tốt bụng, thân thiện (không dùng khi nói về người trong gia đình mình)"
+  },
+  {
+    "lesson": 8,
+    "jp": "げんき",
+    "romaji": "genki",
+    "vn": "(tính từ -na) khỏe, khỏe khoắn"
+  },
+  {
+    "lesson": 8,
+    "jp": "ひま",
+    "romaji": "hima",
+    "vn": "(tính từ -na) rảnh rỗi"
+  },
+  {
+    "lesson": 8,
+    "jp": "べんり",
+    "romaji": "benri",
+    "vn": "(tính từ -na) tiện lợi"
+  },
+  {
+    "lesson": 8,
+    "jp": "すてき",
+    "romaji": "suteki",
+    "vn": "(tính từ -na) đẹp, hay"
+  },
+  {
+    "lesson": 8,
+    "jp": "おおきい",
+    "romaji": "ookii",
+    "vn": "to, lớn"
+  },
+  {
+    "lesson": 8,
+    "jp": "ちいさい",
+    "romaji": "chiisai",
+    "vn": "nhỏ, bé"
+  },
+  {
+    "lesson": 8,
+    "jp": "あたらしい",
+    "romaji": "atarashii",
+    "vn": "mới"
+  },
+  {
+    "lesson": 8,
+    "jp": "ふるい",
+    "romaji": "furui",
+    "vn": "cũ (không dùng khi nói về tuổi tác của một người)"
+  },
+  {
+    "lesson": 8,
+    "jp": "いい",
+    "romaji": "ii",
+    "vn": "tốt (よい)"
+  },
+  {
+    "lesson": 8,
+    "jp": "わるい",
+    "romaji": "warui",
+    "vn": "xấu"
+  },
+  {
+    "lesson": 8,
+    "jp": "あつい",
+    "romaji": "atsui",
+    "vn": "nóng"
+  },
+  {
+    "lesson": 8,
+    "jp": "さむい",
+    "romaji": "samui",
+    "vn": "lạnh, rét (dùng cho thời tiết)"
+  },
+  {
+    "lesson": 8,
+    "jp": "つめたい",
+    "romaji": "tsumetai",
+    "vn": "lạnh, buốt (dùng cho cảm giác)"
+  },
+  {
+    "lesson": 8,
+    "jp": "むずかしい",
+    "romaji": "muzukashii",
+    "vn": "khó"
+  },
+  {
+    "lesson": 8,
+    "jp": "やさしい",
+    "romaji": "yasashii",
+    "vn": "dễ"
+  },
+  {
+    "lesson": 8,
+    "jp": "たかい",
+    "romaji": "takai",
+    "vn": "đắt, cao"
+  },
+  {
+    "lesson": 8,
+    "jp": "やすい",
+    "romaji": "yasui",
+    "vn": "rẻ"
+  },
+  {
+    "lesson": 8,
+    "jp": "ひくい",
+    "romaji": "hikui",
+    "vn": "thấp"
+  },
+  {
+    "lesson": 8,
+    "jp": "おもしろい",
+    "romaji": "omoshiroi",
+    "vn": "thú vị, hay"
+  },
+  {
+    "lesson": 8,
+    "jp": "おいしい",
+    "romaji": "oishii",
+    "vn": "ngon"
+  },
+  {
+    "lesson": 8,
+    "jp": "いそがしい",
+    "romaji": "isogashii",
+    "vn": "bận"
+  },
+  {
+    "lesson": 8,
+    "jp": "たのしい",
+    "romaji": "tanoshii",
+    "vn": "vui"
+  },
+  {
+    "lesson": 8,
+    "jp": "しろい",
+    "romaji": "shiroi",
+    "vn": "trắng"
+  },
+  {
+    "lesson": 8,
+    "jp": "くろい",
+    "romaji": "kuroi",
+    "vn": "đen"
+  },
+  {
+    "lesson": 8,
+    "jp": "あかい",
+    "romaji": "akai",
+    "vn": "đỏ"
+  },
+  {
+    "lesson": 8,
+    "jp": "あおい",
+    "romaji": "aoi",
+    "vn": "xanh da trời"
+  },
+  {
+    "lesson": 8,
+    "jp": "さくら",
+    "romaji": "sakura",
+    "vn": "anh đào (hoa, cây)"
+  },
+  {
+    "lesson": 8,
+    "jp": "やま",
+    "romaji": "yama",
+    "vn": "núi"
+  },
+  {
+    "lesson": 8,
+    "jp": "まち",
+    "romaji": "machi",
+    "vn": "thị trấn, thị xã, thành phố"
+  },
+  {
+    "lesson": 8,
+    "jp": "たべもの",
+    "romaji": "tabemono",
+    "vn": "đồ ăn"
+  },
+  {
+    "lesson": 8,
+    "jp": "ところ",
+    "romaji": "tokoro",
+    "vn": "nơi, chỗ"
+  },
+  {
+    "lesson": 8,
+    "jp": "りょう",
+    "romaji": "ryou",
+    "vn": "kí túc xá"
+  },
+  {
+    "lesson": 8,
+    "jp": "レストラン",
+    "romaji": "resutoran",
+    "vn": "nhà hàng"
+  },
+  {
+    "lesson": 8,
+    "jp": "せいかつ",
+    "romaji": "seikatsu",
+    "vn": "cuộc sống, sinh hoạt"
+  },
+  {
+    "lesson": 8,
+    "jp": "おしごと",
+    "romaji": "oshigoto",
+    "vn": "việc, công việc (～をします: làm việc)"
+  },
+  {
+    "lesson": 8,
+    "jp": "どう",
+    "romaji": "dou",
+    "vn": "thế nào"
+  },
+  {
+    "lesson": 8,
+    "jp": "どんな",
+    "romaji": "donna",
+    "vn": "～ như thế nào"
+  },
+  {
+    "lesson": 8,
+    "jp": "とても",
+    "romaji": "totemo",
+    "vn": "rất, lắm"
+  },
+  {
+    "lesson": 8,
+    "jp": "あまり",
+    "romaji": "amari",
+    "vn": "không ~ lắm (dùng với thể phủ định)"
+  },
+  {
+    "lesson": 8,
+    "jp": "そして",
+    "romaji": "soshite",
+    "vn": "và, thêm nữa (dùng để nối hai câu)"
+  },
+  {
+    "lesson": 8,
+    "jp": "が、",
+    "romaji": "ga、",
+    "vn": "~, nhưng ~"
+  },
+  {
+    "lesson": 8,
+    "jp": "おげんきですか。",
+    "romaji": "ogenkidesuka。",
+    "vn": "Anh/Chị có khỏe không?"
+  },
+  {
+    "lesson": 8,
+    "jp": "そうですね。",
+    "romaji": "soudesune。",
+    "vn": "Thế à./Để tôi xem. (cách nói lúc suy nghĩ câu trả lời)"
+  },
+  {
+    "lesson": 8,
+    "jp": "もういっぱいいかがですか。",
+    "romaji": "mouippaiikagadesuka。",
+    "vn": "Anh/Chị dùng thêm một chén/ly [~] nữa nhé?"
+  },
+  {
+    "lesson": 8,
+    "jp": "けっこうです。",
+    "romaji": "kekkoudesu。",
+    "vn": "Không, đủ rồi ạ."
+  },
+  {
+    "lesson": 8,
+    "jp": "もう～です。",
+    "romaji": "mou～desu。",
+    "vn": "Đã ~ rồi nhỉ./Đã ~ rồi, đúng không?"
+  },
+  {
+    "lesson": 8,
+    "jp": "そろそろしつれいします。",
+    "romaji": "sorosoroshitsureishimasu。",
+    "vn": "Sắp đến lúc tôi phải xin phép rồi./Đã đến lúc tôi phải về."
+  },
+  {
+    "lesson": 8,
+    "jp": "いいえ。",
+    "romaji": "iie。",
+    "vn": "Không có gì./Không sao cả."
+  },
+  {
+    "lesson": 8,
+    "jp": "またいらっしゃってください。",
+    "romaji": "matairasshattekudasai。",
+    "vn": "Lần sau anh/chị lại đến chơi nhé."
+  },
+  {
+    "lesson": 8,
+    "jp": "シャンハイ",
+    "romaji": "shanhai",
+    "vn": "Thượng Hải (上海)"
+  }
+]

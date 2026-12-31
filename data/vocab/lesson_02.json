@@ -1,0 +1,278 @@
+[
+  {
+    "lesson": 2,
+    "jp": "これ",
+    "romaji": "kore",
+    "vn": "cái này, đây (vật gần người nói)"
+  },
+  {
+    "lesson": 2,
+    "jp": "それ",
+    "romaji": "sore",
+    "vn": "cái đó, đó (vật gần người nghe)"
+  },
+  {
+    "lesson": 2,
+    "jp": "あれ",
+    "romaji": "are",
+    "vn": "cái kia, kia (vật xa cả người nói và người nghe)"
+  },
+  {
+    "lesson": 2,
+    "jp": "この",
+    "romaji": "kono",
+    "vn": "～ này (gần người nói)"
+  },
+  {
+    "lesson": 2,
+    "jp": "その",
+    "romaji": "sono",
+    "vn": "～ đó (gần người nghe)"
+  },
+  {
+    "lesson": 2,
+    "jp": "あの",
+    "romaji": "ano",
+    "vn": "～ kia (xa cả người nói và người nghe)"
+  },
+  {
+    "lesson": 2,
+    "jp": "ほん",
+    "romaji": "hon",
+    "vn": "sách"
+  },
+  {
+    "lesson": 2,
+    "jp": "じしょ",
+    "romaji": "jisho",
+    "vn": "từ điển"
+  },
+  {
+    "lesson": 2,
+    "jp": "ざっし",
+    "romaji": "zasshi",
+    "vn": "tạp chí"
+  },
+  {
+    "lesson": 2,
+    "jp": "しんぶん",
+    "romaji": "shinbun",
+    "vn": "báo"
+  },
+  {
+    "lesson": 2,
+    "jp": "ノート",
+    "romaji": "nooto",
+    "vn": "vở"
+  },
+  {
+    "lesson": 2,
+    "jp": "てちょう",
+    "romaji": "techou",
+    "vn": "sổ tay"
+  },
+  {
+    "lesson": 2,
+    "jp": "めいし",
+    "romaji": "meishi",
+    "vn": "danh thiếp"
+  },
+  {
+    "lesson": 2,
+    "jp": "カード",
+    "romaji": "kaado",
+    "vn": "thẻ (tín dụng), các, cạc"
+  },
+  {
+    "lesson": 2,
+    "jp": "えんぴつ",
+    "romaji": "enpitsu",
+    "vn": "bút chì"
+  },
+  {
+    "lesson": 2,
+    "jp": "ボールペン",
+    "romaji": "boorupen",
+    "vn": "bút bi"
+  },
+  {
+    "lesson": 2,
+    "jp": "シャープペンシル",
+    "romaji": "shaapupenshiru",
+    "vn": "bút chì kim, bút chì bấm"
+  },
+  {
+    "lesson": 2,
+    "jp": "かぎ",
+    "romaji": "kagi",
+    "vn": "chìa khóa"
+  },
+  {
+    "lesson": 2,
+    "jp": "とけい",
+    "romaji": "tokei",
+    "vn": "đồng hồ"
+  },
+  {
+    "lesson": 2,
+    "jp": "かさ",
+    "romaji": "kasa",
+    "vn": "ô, dù"
+  },
+  {
+    "lesson": 2,
+    "jp": "かばん",
+    "romaji": "kaban",
+    "vn": "cặp sách, túi sách"
+  },
+  {
+    "lesson": 2,
+    "jp": "CD",
+    "romaji": "CD",
+    "vn": "đĩa CD"
+  },
+  {
+    "lesson": 2,
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "vn": "tivi"
+  },
+  {
+    "lesson": 2,
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "vn": "radio"
+  },
+  {
+    "lesson": 2,
+    "jp": "カメラ",
+    "romaji": "kamera",
+    "vn": "máy ảnh"
+  },
+  {
+    "lesson": 2,
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "vn": "máy vi tính"
+  },
+  {
+    "lesson": 2,
+    "jp": "くるま",
+    "romaji": "kuruma",
+    "vn": "ô tô, xe hơi"
+  },
+  {
+    "lesson": 2,
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "vn": "bàn"
+  },
+  {
+    "lesson": 2,
+    "jp": "いす",
+    "romaji": "isu",
+    "vn": "ghế"
+  },
+  {
+    "lesson": 2,
+    "jp": "チョコレート",
+    "romaji": "chokoreeto",
+    "vn": "sôcôla"
+  },
+  {
+    "lesson": 2,
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "vn": "cà phê"
+  },
+  {
+    "lesson": 2,
+    "jp": "おみやげ",
+    "romaji": "omiyage",
+    "vn": "quà (mua khi đi xa về hoặc thăm nhà ai đó)"
+  },
+  {
+    "lesson": 2,
+    "jp": "えいご",
+    "romaji": "eigo",
+    "vn": "tiếng Anh"
+  },
+  {
+    "lesson": 2,
+    "jp": "にほんご",
+    "romaji": "nihongo",
+    "vn": "tiếng Nhật"
+  },
+  {
+    "lesson": 2,
+    "jp": "ご",
+    "romaji": "go",
+    "vn": "tiếng ～"
+  },
+  {
+    "lesson": 2,
+    "jp": "なん",
+    "romaji": "nan",
+    "vn": "gì, cái gì"
+  },
+  {
+    "lesson": 2,
+    "jp": "そう",
+    "romaji": "sou",
+    "vn": "vậy"
+  },
+  {
+    "lesson": 2,
+    "jp": "あのう",
+    "romaji": "anou",
+    "vn": "à, ờ (biểu thị sự ngại ngùng, do dự)"
+  },
+  {
+    "lesson": 2,
+    "jp": "えっ",
+    "romaji": "eっ",
+    "vn": "Hả? (nghe điều không mong muốn)"
+  },
+  {
+    "lesson": 2,
+    "jp": "どうぞ",
+    "romaji": "douzo",
+    "vn": "Xin mời (mời ai đó cái gì)"
+  },
+  {
+    "lesson": 2,
+    "jp": "どうもありがとうございます",
+    "romaji": "doumoarigatougozaimasu",
+    "vn": "Xin chân thành cám ơn, cám ơn rất nhiều"
+  },
+  {
+    "lesson": 2,
+    "jp": "そうですか",
+    "romaji": "soudesuka",
+    "vn": "Thế à"
+  },
+  {
+    "lesson": 2,
+    "jp": "ちがいます",
+    "romaji": "chigaimasu",
+    "vn": "Không phải, không đúng, sai rồi"
+  },
+  {
+    "lesson": 2,
+    "jp": "あ",
+    "romaji": "a",
+    "vn": "Ôi! (nhận ra điều gì)"
+  },
+  {
+    "lesson": 2,
+    "jp": "これからおせわになります",
+    "romaji": "korekaraosewaninarimasu",
+    "vn": "Từ nay tôi rất mong được sự giúp đỡ của anh/chị"
+  },
+  {
+    "lesson": 2,
+    "jp": "こちらこそどうぞよろしくおねがいします",
+    "romaji": "kochirakosodouzoyoroshikuonegaishimasu",
+    "vn": "Chính tôi mới là người mong được giúp đỡ của anh/chị"
+  }
+]

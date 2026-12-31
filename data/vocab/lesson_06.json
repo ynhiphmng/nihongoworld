@@ -1,0 +1,314 @@
+[
+  {
+    "lesson": 6,
+    "jp": "たべます",
+    "romaji": "tabemasu",
+    "vn": "ăn"
+  },
+  {
+    "lesson": 6,
+    "jp": "のみます",
+    "romaji": "nomimasu",
+    "vn": "uống"
+  },
+  {
+    "lesson": 6,
+    "jp": "すいます",
+    "romaji": "suimasu",
+    "vn": "hút [thuốc lá] (たばこを～)"
+  },
+  {
+    "lesson": 6,
+    "jp": "みます",
+    "romaji": "mimasu",
+    "vn": "nhìn, xem"
+  },
+  {
+    "lesson": 6,
+    "jp": "ききます",
+    "romaji": "kikimasu",
+    "vn": "nghe"
+  },
+  {
+    "lesson": 6,
+    "jp": "よみます",
+    "romaji": "yomimasu",
+    "vn": "đọc"
+  },
+  {
+    "lesson": 6,
+    "jp": "かきます",
+    "romaji": "kakimasu",
+    "vn": "viết (かきます còn có nghĩa là \"vẽ\", viết bằng Hiragana với nghĩa đó)"
+  },
+  {
+    "lesson": 6,
+    "jp": "かいます",
+    "romaji": "kaimasu",
+    "vn": "mua"
+  },
+  {
+    "lesson": 6,
+    "jp": "とります",
+    "romaji": "torimasu",
+    "vn": "chụp [ảnh] (しゃしんを～)"
+  },
+  {
+    "lesson": 6,
+    "jp": "します",
+    "romaji": "shimasu",
+    "vn": "làm, chơi"
+  },
+  {
+    "lesson": 6,
+    "jp": "あいます",
+    "romaji": "aimasu",
+    "vn": "gặp [bạn] (ともだちに～)"
+  },
+  {
+    "lesson": 6,
+    "jp": "ごはん",
+    "romaji": "gohan",
+    "vn": "bữa ăn, cơm"
+  },
+  {
+    "lesson": 6,
+    "jp": "あさごはん",
+    "romaji": "asagohan",
+    "vn": "cơm sáng, bữa sáng"
+  },
+  {
+    "lesson": 6,
+    "jp": "ひるごはん",
+    "romaji": "hirugohan",
+    "vn": "cơm trưa, bữa trưa"
+  },
+  {
+    "lesson": 6,
+    "jp": "ばんごはん",
+    "romaji": "bangohan",
+    "vn": "cơm tối, bữa tối"
+  },
+  {
+    "lesson": 6,
+    "jp": "パン",
+    "romaji": "pan",
+    "vn": "bánh mì"
+  },
+  {
+    "lesson": 6,
+    "jp": "たまご",
+    "romaji": "tamago",
+    "vn": "trứng"
+  },
+  {
+    "lesson": 6,
+    "jp": "にく",
+    "romaji": "niku",
+    "vn": "thịt"
+  },
+  {
+    "lesson": 6,
+    "jp": "さかな",
+    "romaji": "sakana",
+    "vn": "cá"
+  },
+  {
+    "lesson": 6,
+    "jp": "やさい",
+    "romaji": "yasai",
+    "vn": "rau"
+  },
+  {
+    "lesson": 6,
+    "jp": "くだもの",
+    "romaji": "kudamono",
+    "vn": "hoa quả, trái cây"
+  },
+  {
+    "lesson": 6,
+    "jp": "みず",
+    "romaji": "mizu",
+    "vn": "nước"
+  },
+  {
+    "lesson": 6,
+    "jp": "おちゃ",
+    "romaji": "ocha",
+    "vn": "trà, trà xanh"
+  },
+  {
+    "lesson": 6,
+    "jp": "こうちゃ",
+    "romaji": "koucha",
+    "vn": "trà đen"
+  },
+  {
+    "lesson": 6,
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "vn": "sữa bò (sữa)"
+  },
+  {
+    "lesson": 6,
+    "jp": "ミルク",
+    "romaji": "miruku",
+    "vn": "sữa (cách gọi khác của ぎゅうにゅう)"
+  },
+  {
+    "lesson": 6,
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "vn": "nước hoa quả"
+  },
+  {
+    "lesson": 6,
+    "jp": "ビール",
+    "romaji": "biiru",
+    "vn": "bia"
+  },
+  {
+    "lesson": 6,
+    "jp": "おさけ",
+    "romaji": "osake",
+    "vn": "rượu, rượu gạo Nhật Bản"
+  },
+  {
+    "lesson": 6,
+    "jp": "たばこ",
+    "romaji": "tabako",
+    "vn": "thuốc lá"
+  },
+  {
+    "lesson": 6,
+    "jp": "てがみ",
+    "romaji": "tegami",
+    "vn": "thư"
+  },
+  {
+    "lesson": 6,
+    "jp": "レポート",
+    "romaji": "repooto",
+    "vn": "báo cáo"
+  },
+  {
+    "lesson": 6,
+    "jp": "しゃしん",
+    "romaji": "shashin",
+    "vn": "ảnh"
+  },
+  {
+    "lesson": 6,
+    "jp": "ビデオ",
+    "romaji": "bideo",
+    "vn": "băng video, đầu video"
+  },
+  {
+    "lesson": 6,
+    "jp": "みせ",
+    "romaji": "mise",
+    "vn": "cửa hàng, tiệm"
+  },
+  {
+    "lesson": 6,
+    "jp": "にわ",
+    "romaji": "niwa",
+    "vn": "vườn"
+  },
+  {
+    "lesson": 6,
+    "jp": "しゅくだい",
+    "romaji": "shukudai",
+    "vn": "bài tập về nhà (～をします: làm bài tập về nhà)"
+  },
+  {
+    "lesson": 6,
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "vn": "quần vợt (～をします: đánh quần vợt)"
+  },
+  {
+    "lesson": 6,
+    "jp": "サッカー",
+    "romaji": "sakkaa",
+    "vn": "bóng đá (～をします: chơi bóng đá)"
+  },
+  {
+    "lesson": 6,
+    "jp": "おはなみ",
+    "romaji": "ohanami",
+    "vn": "(việc) ngắm hoa anh đào (～をします: ngắm hoa anh đào)"
+  },
+  {
+    "lesson": 6,
+    "jp": "なに",
+    "romaji": "nani",
+    "vn": "cái gì, gì"
+  },
+  {
+    "lesson": 6,
+    "jp": "いっしょに",
+    "romaji": "isshoni",
+    "vn": "cùng, cùng nhau"
+  },
+  {
+    "lesson": 6,
+    "jp": "ちょっと",
+    "romaji": "chotto",
+    "vn": "một chút"
+  },
+  {
+    "lesson": 6,
+    "jp": "いつも",
+    "romaji": "itsumo",
+    "vn": "luôn luôn, lúc nào cũng"
+  },
+  {
+    "lesson": 6,
+    "jp": "ときどき",
+    "romaji": "tokidoki",
+    "vn": "thỉnh thoảng"
+  },
+  {
+    "lesson": 6,
+    "jp": "それから",
+    "romaji": "sorekara",
+    "vn": "sau đó, tiếp theo"
+  },
+  {
+    "lesson": 6,
+    "jp": "ええ",
+    "romaji": "ee",
+    "vn": "vâng/được"
+  },
+  {
+    "lesson": 6,
+    "jp": "いいですね",
+    "romaji": "iidesune",
+    "vn": "Được đấy nhỉ./Hay quá."
+  },
+  {
+    "lesson": 6,
+    "jp": "わかりました",
+    "romaji": "wakarimashita",
+    "vn": "Tôi hiểu rồi./Vâng ạ."
+  },
+  {
+    "lesson": 6,
+    "jp": "なんですか",
+    "romaji": "nandesuka",
+    "vn": "Có gì đấy ạ?/Cái gì vậy?/Vâng có tôi."
+  },
+  {
+    "lesson": 6,
+    "jp": "じゃ、また[あした]",
+    "romaji": "ja、mata[ashita]",
+    "vn": "Hẹn gặp lại [ngày mai]."
+  },
+  {
+    "lesson": 6,
+    "jp": "メキシコ",
+    "romaji": "mekishiko",
+    "vn": "Mexico"
+  }
+]

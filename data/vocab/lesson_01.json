@@ -1,0 +1,224 @@
+[
+  {
+    "lesson": 1,
+    "jp": "わたし",
+    "romaji": "watashi",
+    "vn": "tôi"
+  },
+  {
+    "lesson": 1,
+    "jp": "あなた",
+    "romaji": "anata",
+    "vn": "anh/chị, ông/bà, bạn (ngôi thứ II số ít)"
+  },
+  {
+    "lesson": 1,
+    "jp": "あのひと",
+    "romaji": "anohito",
+    "vn": "người kia, người đó, anh kia, chị kia"
+  },
+  {
+    "lesson": 1,
+    "jp": "あのかた",
+    "romaji": "anokata",
+    "vn": "vị kia (cách nói lịch sự của あのひと)"
+  },
+  {
+    "lesson": 1,
+    "jp": "さん",
+    "romaji": "san",
+    "vn": "anh, chị, ông, bà (hậu tố thêm sau tên người khác, lịch sự)"
+  },
+  {
+    "lesson": 1,
+    "jp": "ちゃん",
+    "romaji": "chan",
+    "vn": "hậu tố thêm sau tên trẻ em, thay cho ～さん"
+  },
+  {
+    "lesson": 1,
+    "jp": "じん",
+    "romaji": "jin",
+    "vn": "người (nước) ～; vd アメリカじん: người Mỹ"
+  },
+  {
+    "lesson": 1,
+    "jp": "せんせい",
+    "romaji": "sensei",
+    "vn": "thầy/cô (không dùng khi giới thiệu nghề của chính mình)"
+  },
+  {
+    "lesson": 1,
+    "jp": "きょうし",
+    "romaji": "kyoushi",
+    "vn": "giáo viên"
+  },
+  {
+    "lesson": 1,
+    "jp": "がくせい",
+    "romaji": "gakusei",
+    "vn": "học sinh, sinh viên"
+  },
+  {
+    "lesson": 1,
+    "jp": "かいしゃいん",
+    "romaji": "kaishain",
+    "vn": "nhân viên công ty"
+  },
+  {
+    "lesson": 1,
+    "jp": "しゃいん",
+    "romaji": "shain",
+    "vn": "nhân viên công ty ～ (kèm tên công ty)"
+  },
+  {
+    "lesson": 1,
+    "jp": "ぎんこういん",
+    "romaji": "ginkouin",
+    "vn": "nhân viên ngân hàng"
+  },
+  {
+    "lesson": 1,
+    "jp": "いしゃ",
+    "romaji": "isha",
+    "vn": "bác sĩ"
+  },
+  {
+    "lesson": 1,
+    "jp": "けんきゅうしゃ",
+    "romaji": "kenkyuusha",
+    "vn": "nhà nghiên cứu"
+  },
+  {
+    "lesson": 1,
+    "jp": "だいがく",
+    "romaji": "daigaku",
+    "vn": "đại học, trường đại học"
+  },
+  {
+    "lesson": 1,
+    "jp": "びょういん",
+    "romaji": "byouin",
+    "vn": "bệnh viện"
+  },
+  {
+    "lesson": 1,
+    "jp": "だれ",
+    "romaji": "dare",
+    "vn": "ai"
+  },
+  {
+    "lesson": 1,
+    "jp": "どなた",
+    "romaji": "donata",
+    "vn": "vị nào (cách nói lịch sự của だれ)"
+  },
+  {
+    "lesson": 1,
+    "jp": "さい",
+    "romaji": "sai",
+    "vn": "～ tuổi"
+  },
+  {
+    "lesson": 1,
+    "jp": "なんさい",
+    "romaji": "nansai",
+    "vn": "mấy tuổi, bao nhiêu tuổi"
+  },
+  {
+    "lesson": 1,
+    "jp": "おいくつ",
+    "romaji": "oikutsu",
+    "vn": "cách nói lịch sự của なんさい"
+  },
+  {
+    "lesson": 1,
+    "jp": "はい",
+    "romaji": "hai",
+    "vn": "vâng, dạ"
+  },
+  {
+    "lesson": 1,
+    "jp": "いいえ",
+    "romaji": "iie",
+    "vn": "không"
+  },
+  {
+    "lesson": 1,
+    "jp": "はじめまして",
+    "romaji": "hajimemashite",
+    "vn": "Rất hân hạnh được gặp anh/chị (lời chào lần đầu gặp)"
+  },
+  {
+    "lesson": 1,
+    "jp": "からきました",
+    "romaji": "karakimashita",
+    "vn": "Tôi đến từ ～"
+  },
+  {
+    "lesson": 1,
+    "jp": "どうぞよろしくおねがいします",
+    "romaji": "douzoyoroshikuonegaishimasu",
+    "vn": "Rất vui được làm quen với anh/chị"
+  },
+  {
+    "lesson": 1,
+    "jp": "しつれいですが",
+    "romaji": "shitsureidesuga",
+    "vn": "Xin lỗi... (hỏi thông tin cá nhân)"
+  },
+  {
+    "lesson": 1,
+    "jp": "おなまえは",
+    "romaji": "onamaeha",
+    "vn": "Tên anh/chị là gì?"
+  },
+  {
+    "lesson": 1,
+    "jp": "こちらは～さんです",
+    "romaji": "kochiraha～sandesu",
+    "vn": "Đây là anh/chị/ông/bà ～"
+  },
+  {
+    "lesson": 1,
+    "jp": "アメリカ",
+    "romaji": "amerika",
+    "vn": "Mỹ"
+  },
+  {
+    "lesson": 1,
+    "jp": "イギリス",
+    "romaji": "igirisu",
+    "vn": "Anh"
+  },
+  {
+    "lesson": 1,
+    "jp": "インド",
+    "romaji": "indo",
+    "vn": "Ấn Độ"
+  },
+  {
+    "lesson": 1,
+    "jp": "インドネシア",
+    "romaji": "indoneshia",
+    "vn": "In-đô-nê-xi-a"
+  },
+  {
+    "lesson": 1,
+    "jp": "かんこく",
+    "romaji": "kankoku",
+    "vn": "Hàn Quốc"
+  },
+  {
+    "lesson": 1,
+    "jp": "タイ",
+    "romaji": "tai",
+    "vn": "Thái Lan"
+  },
+  {
+    "lesson": 1,
+    "jp": "ちゅうごく",
+    "romaji": "chuugoku",
+    "vn": "Trung Quốc"
+  }
+]
