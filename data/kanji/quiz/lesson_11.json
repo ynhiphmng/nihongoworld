@@ -1,0 +1,303 @@
+[
+ {
+  "lesson": 11,
+  "kanji": "休みます",
+  "reading": "やすみます",
+  "hv": "HƯU",
+  "vn": "nghỉ [làm việc] (かいしゃを～ / 会社を～)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "1つ",
+  "reading": "ひとつ",
+  "hv": "",
+  "vn": "một cái (dùng để đếm đồ vật)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "2つ",
+  "reading": "ふたつ",
+  "hv": "",
+  "vn": "hai cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "3つ",
+  "reading": "みっつ",
+  "hv": "",
+  "vn": "ba cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "4つ",
+  "reading": "よっつ",
+  "hv": "",
+  "vn": "bốn cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "5つ",
+  "reading": "いつつ",
+  "hv": "",
+  "vn": "năm cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "6つ",
+  "reading": "むっつ",
+  "hv": "",
+  "vn": "sáu cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "7つ",
+  "reading": "ななつ",
+  "hv": "",
+  "vn": "bảy cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "8つ",
+  "reading": "やっつ",
+  "hv": "",
+  "vn": "tám cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "9つ",
+  "reading": "ここのつ",
+  "hv": "",
+  "vn": "chín cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "10",
+  "reading": "とお",
+  "hv": "",
+  "vn": "mười cái"
+ },
+ {
+  "lesson": 11,
+  "kanji": "1人",
+  "reading": "ひとり",
+  "hv": "",
+  "vn": "một người"
+ },
+ {
+  "lesson": 11,
+  "kanji": "2人",
+  "reading": "ふたり",
+  "hv": "",
+  "vn": "hai người"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～人",
+  "reading": "にん",
+  "hv": "NHÂN",
+  "vn": "~ người"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～台",
+  "reading": "だい",
+  "hv": "ĐÀI",
+  "vn": "~ cái, chiếc (dùng để đếm máy móc, xe cộ, v.v.)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～枚",
+  "reading": "まい",
+  "hv": "MAI",
+  "vn": "~ tờ, tấm (dùng để đếm những vật mỏng như tờ giấy, con tem, v.v.)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～回",
+  "reading": "かい",
+  "hv": "HỒI",
+  "vn": "~ lần"
+ },
+ {
+  "lesson": 11,
+  "kanji": "切手",
+  "reading": "きって",
+  "hv": "THIẾT THỦ",
+  "vn": "tem"
+ },
+ {
+  "lesson": 11,
+  "kanji": "封筒",
+  "reading": "ふうとう",
+  "hv": "PHONG ĐỒNG",
+  "vn": "phong bì"
+ },
+ {
+  "lesson": 11,
+  "kanji": "両親",
+  "reading": "りょうしん",
+  "hv": "LƯỠNG THÂN",
+  "vn": "bố mẹ"
+ },
+ {
+  "lesson": 11,
+  "kanji": "兄弟",
+  "reading": "きょうだい",
+  "hv": "HUYNH ĐỆ",
+  "vn": "anh chị em"
+ },
+ {
+  "lesson": 11,
+  "kanji": "兄",
+  "reading": "あに",
+  "hv": "HUYNH",
+  "vn": "anh trai (mình)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "お兄さん",
+  "reading": "おにいさん",
+  "hv": "HUYNH",
+  "vn": "anh trai (của người khác)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "姉",
+  "reading": "あね",
+  "hv": "TỶ",
+  "vn": "chị gái (mình)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "お姉さん",
+  "reading": "おねえさん",
+  "hv": "TỶ",
+  "vn": "chị gái (của người khác)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "弟",
+  "reading": "おとうと",
+  "hv": "ĐỆ",
+  "vn": "em trai (mình)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "弟さん",
+  "reading": "おとうとさん",
+  "hv": "ĐỆ",
+  "vn": "em trai (của người khác)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "妹",
+  "reading": "いもうと",
+  "hv": "MUỘI",
+  "vn": "em gái (mình)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "妹さん",
+  "reading": "いもうとさん",
+  "hv": "MUỘI",
+  "vn": "em gái (của người khác)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "外国",
+  "reading": "がいこく",
+  "hv": "NGOẠI QUỐC",
+  "vn": "nước ngoài"
+ },
+ {
+  "lesson": 11,
+  "kanji": "留学生",
+  "reading": "りゅうがくせい",
+  "hv": "LƯU HỌC SINH",
+  "vn": "lưu học sinh, sinh viên người nước ngoài"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～時間",
+  "reading": "じかん",
+  "hv": "THỜI GIAN",
+  "vn": "~ tiếng"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～週間",
+  "reading": "しゅうかん",
+  "hv": "CHU GIAN",
+  "vn": "~ tuần"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～か月",
+  "reading": "かげつ",
+  "hv": "NGUYỆT",
+  "vn": "~ tháng"
+ },
+ {
+  "lesson": 11,
+  "kanji": "～年",
+  "reading": "ねん",
+  "hv": "NIÊN",
+  "vn": "~ năm"
+ },
+ {
+  "lesson": 11,
+  "kanji": "全部で",
+  "reading": "ぜんぶで",
+  "hv": "TOÀN BỘ",
+  "vn": "tổng cộng"
+ },
+ {
+  "lesson": 11,
+  "kanji": "いい[お]天気ですね。",
+  "reading": "いいおてんきですね。",
+  "hv": "THIÊN KHÍ",
+  "vn": "Trời đẹp nhỉ."
+ },
+ {
+  "lesson": 11,
+  "kanji": "お出かけですか。",
+  "reading": "おでかけですか。",
+  "hv": "XUẤT",
+  "vn": "Anh/Chị đi ra ngoài đấy à?"
+ },
+ {
+  "lesson": 11,
+  "kanji": "行ってらっしゃい。",
+  "reading": "いってらっしゃい。",
+  "hv": "HÀNH",
+  "vn": "Anh/Chị đi nhé. (nguyên nghĩa: Anh/Chị đi rồi lại về nhé.)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "行って来ます。",
+  "reading": "いってきます。",
+  "hv": "HÀNH LAI",
+  "vn": "Tôi đi đây. (nguyên nghĩa: Tôi đi rồi sẽ về.)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "船便",
+  "reading": "ふなびん",
+  "hv": "THUYỀN TIỆN",
+  "vn": "(gửi) bằng đường biển"
+ },
+ {
+  "lesson": 11,
+  "kanji": "航空便",
+  "reading": "こうくうびん",
+  "hv": "HÀNG KHÔNG TIỆN",
+  "vn": "(gửi) bằng đường hàng không (エアメール)"
+ },
+ {
+  "lesson": 11,
+  "kanji": "お願いします。",
+  "reading": "おねがいします。",
+  "hv": "NGUYỆN",
+  "vn": "Nhờ anh/chị."
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "lesson": 1,
+  "kanji": "私",
+  "reading": "わたし",
+  "hv": "TƯ",
+  "vn": "tôi"
+ },
+ {
+  "lesson": 1,
+  "kanji": "あの人",
+  "reading": "あのひと",
+  "hv": "",
+  "vn": "người kia, người đó, anh kia, chị kia"
+ },
+ {
+  "lesson": 1,
+  "kanji": "あの方",
+  "reading": "あのかた",
+  "hv": "",
+  "vn": "vị kia (cách nói lịch sự của あのひと)"
+ },
+ {
+  "lesson": 1,
+  "kanji": "~人",
+  "reading": "じん",
+  "hv": "",
+  "vn": "người (nước) ～; vd アメリカじん: người Mỹ"
+ },
+ {
+  "lesson": 1,
+  "kanji": "先生",
+  "reading": "せんせい",
+  "hv": "TIÊN SINH",
+  "vn": "thầy/cô (không dùng khi giới thiệu nghề của chính mình)"
+ },
+ {
+  "lesson": 1,
+  "kanji": "教師",
+  "reading": "きょうし",
+  "hv": "GIÁO SƯ",
+  "vn": "giáo viên"
+ },
+ {
+  "lesson": 1,
+  "kanji": "学生",
+  "reading": "がくせい",
+  "hv": "HỌC SINH",
+  "vn": "học sinh, sinh viên"
+ },
+ {
+  "lesson": 1,
+  "kanji": "会社員",
+  "reading": "かいしゃいん",
+  "hv": "HỘI XÃ VIÊN",
+  "vn": "nhân viên công ty"
+ },
+ {
+  "lesson": 1,
+  "kanji": "社員",
+  "reading": "しゃいん",
+  "hv": "XÃ VIÊN",
+  "vn": "nhân viên công ty ～ (kèm tên công ty)"
+ },
+ {
+  "lesson": 1,
+  "kanji": "銀行員",
+  "reading": "ぎんこういん",
+  "hv": "NGÂN HÀNG VIÊN",
+  "vn": "nhân viên ngân hàng"
+ },
+ {
+  "lesson": 1,
+  "kanji": "医者",
+  "reading": "いしゃ",
+  "hv": "Y GIẢ",
+  "vn": "bác sĩ"
+ },
+ {
+  "lesson": 1,
+  "kanji": "研究者",
+  "reading": "けんきゅうしゃ",
+  "hv": "NGHIÊN CỨU GIẢ",
+  "vn": "nhà nghiên cứu"
+ },
+ {
+  "lesson": 1,
+  "kanji": "大学",
+  "reading": "だいがく",
+  "hv": "ĐẠI HỌC",
+  "vn": "đại học, trường đại học"
+ },
+ {
+  "lesson": 1,
+  "kanji": "病院",
+  "reading": "びょういん",
+  "hv": "BỆNH VIỆN",
+  "vn": "bệnh viện"
+ },
+ {
+  "lesson": 1,
+  "kanji": "歳",
+  "reading": "さい",
+  "hv": "",
+  "vn": "～ tuổi"
+ },
+ {
+  "lesson": 1,
+  "kanji": "何歳",
+  "reading": "なんさい",
+  "hv": "",
+  "vn": "mấy tuổi, bao nhiêu tuổi"
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "lesson": 10,
+  "kanji": "男の人",
+  "reading": "おとこのひと",
+  "hv": "NAM NHÂN",
+  "vn": "người đàn ông"
+ },
+ {
+  "lesson": 10,
+  "kanji": "女の人",
+  "reading": "おんなのひと",
+  "hv": "NỮ NHÂN",
+  "vn": "người đàn bà"
+ },
+ {
+  "lesson": 10,
+  "kanji": "男の子",
+  "reading": "おとこのこ",
+  "hv": "NAM TỬ",
+  "vn": "cậu con trai"
+ },
+ {
+  "lesson": 10,
+  "kanji": "女の子",
+  "reading": "おんなのこ",
+  "hv": "NỮ TỬ",
+  "vn": "cô con gái"
+ },
+ {
+  "lesson": 10,
+  "kanji": "犬",
+  "reading": "いぬ",
+  "hv": "KHUYỂN",
+  "vn": "chó"
+ },
+ {
+  "lesson": 10,
+  "kanji": "猫",
+  "reading": "ねこ",
+  "hv": "MIÊU",
+  "vn": "mèo"
+ },
+ {
+  "lesson": 10,
+  "kanji": "象",
+  "reading": "ぞう",
+  "hv": "TƯỢNG",
+  "vn": "voi"
+ },
+ {
+  "lesson": 10,
+  "kanji": "木",
+  "reading": "き",
+  "hv": "MỘC",
+  "vn": "cây, gỗ"
+ },
+ {
+  "lesson": 10,
+  "kanji": "物",
+  "reading": "もの",
+  "hv": "VẬT",
+  "vn": "vật, đồ vật"
+ },
+ {
+  "lesson": 10,
+  "kanji": "電池",
+  "reading": "でんち",
+  "hv": "ĐIỆN TRÌ",
+  "vn": "pin"
+ },
+ {
+  "lesson": 10,
+  "kanji": "箱",
+  "reading": "はこ",
+  "hv": "TƯƠNG",
+  "vn": "hộp"
+ },
+ {
+  "lesson": 10,
+  "kanji": "冷蔵庫",
+  "reading": "れいぞうこ",
+  "hv": "LÃNH TÀNG KHỐ",
+  "vn": "tủ lạnh"
+ },
+ {
+  "lesson": 10,
+  "kanji": "棚",
+  "reading": "たな",
+  "hv": "BẰNG",
+  "vn": "giá sách, kệ sách"
+ },
+ {
+  "lesson": 10,
+  "kanji": "窓",
+  "reading": "まど",
+  "hv": "SONG",
+  "vn": "cửa sổ"
+ },
+ {
+  "lesson": 10,
+  "kanji": "公園",
+  "reading": "こうえん",
+  "hv": "CÔNG VIÊN",
+  "vn": "công viên"
+ },
+ {
+  "lesson": 10,
+  "kanji": "喫茶店",
+  "reading": "きっさてん",
+  "hv": "KHIẾT TRÀ ĐIẾM",
+  "vn": "quán giải khát, quán cà-phê"
+ },
+ {
+  "lesson": 10,
+  "kanji": "～屋",
+  "reading": "～や",
+  "hv": "ỐC",
+  "vn": "hiệu ~, cửa hàng ~"
+ },
+ {
+  "lesson": 10,
+  "kanji": "乗り場",
+  "reading": "のりば",
+  "hv": "THỪA TRƯỜNG",
+  "vn": "điểm đón tắc-xi, tàu, v.v."
+ },
+ {
+  "lesson": 10,
+  "kanji": "県",
+  "reading": "けん",
+  "hv": "HUYỆN",
+  "vn": "tỉnh"
+ },
+ {
+  "lesson": 10,
+  "kanji": "上",
+  "reading": "うえ",
+  "hv": "THƯỢNG",
+  "vn": "trên"
+ },
+ {
+  "lesson": 10,
+  "kanji": "下",
+  "reading": "した",
+  "hv": "HẠ",
+  "vn": "dưới"
+ },
+ {
+  "lesson": 10,
+  "kanji": "前",
+  "reading": "まえ",
+  "hv": "TIỀN",
+  "vn": "trước"
+ },
+ {
+  "lesson": 10,
+  "kanji": "右",
+  "reading": "みぎ",
+  "hv": "HỮU",
+  "vn": "(bên) phải"
+ },
+ {
+  "lesson": 10,
+  "kanji": "左",
+  "reading": "ひだり",
+  "hv": "TẢ",
+  "vn": "(bên) trái"
+ },
+ {
+  "lesson": 10,
+  "kanji": "中",
+  "reading": "なか",
+  "hv": "TRUNG",
+  "vn": "trong, giữa"
+ },
+ {
+  "lesson": 10,
+  "kanji": "外",
+  "reading": "そと",
+  "hv": "NGOẠI",
+  "vn": "ngoài"
+ },
+ {
+  "lesson": 10,
+  "kanji": "隣",
+  "reading": "となり",
+  "hv": "LÂN",
+  "vn": "bên cạnh"
+ },
+ {
+  "lesson": 10,
+  "kanji": "近く",
+  "reading": "ちかく",
+  "hv": "CẬN",
+  "vn": "gần"
+ },
+ {
+  "lesson": 10,
+  "kanji": "間",
+  "reading": "あいだ",
+  "hv": "GIAN",
+  "vn": "giữa, ở giữa"
+ },
+ {
+  "lesson": 10,
+  "kanji": "いちばん下",
+  "reading": "いちばんした",
+  "hv": "HẠ",
+  "vn": "ở dưới cùng"
+ }
+]

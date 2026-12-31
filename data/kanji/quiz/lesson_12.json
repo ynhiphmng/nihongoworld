@@ -1,0 +1,261 @@
+[
+ {
+  "lesson": 12,
+  "kanji": "簡単",
+  "reading": "かんたん",
+  "hv": "GIẢN ĐƠN",
+  "vn": "(tính từ -na) đơn giản, dễ"
+ },
+ {
+  "lesson": 12,
+  "kanji": "近い",
+  "reading": "ちかい",
+  "hv": "CẬN",
+  "vn": "gần"
+ },
+ {
+  "lesson": 12,
+  "kanji": "遠い",
+  "reading": "とおい",
+  "hv": "VIỄN",
+  "vn": "xa"
+ },
+ {
+  "lesson": 12,
+  "kanji": "速い、早い",
+  "reading": "はやい",
+  "hv": "TỐC, TẢO",
+  "vn": "nhanh, sớm"
+ },
+ {
+  "lesson": 12,
+  "kanji": "遅い",
+  "reading": "おそい",
+  "hv": "TRÌ",
+  "vn": "chậm, muộn"
+ },
+ {
+  "lesson": 12,
+  "kanji": "多い",
+  "reading": "おおい",
+  "hv": "ĐA",
+  "vn": "nhiều [người]"
+ },
+ {
+  "lesson": 12,
+  "kanji": "少ない",
+  "reading": "すくない",
+  "hv": "THIỂU",
+  "vn": "ít [người]"
+ },
+ {
+  "lesson": 12,
+  "kanji": "暖かい、温かい",
+  "reading": "あたたかい",
+  "hv": "NOÃN, ÔN",
+  "vn": "ấm"
+ },
+ {
+  "lesson": 12,
+  "kanji": "涼しい",
+  "reading": "すずしい",
+  "hv": "LƯƠNG",
+  "vn": "mát"
+ },
+ {
+  "lesson": 12,
+  "kanji": "甘い",
+  "reading": "あまい",
+  "hv": "CAM",
+  "vn": "ngọt"
+ },
+ {
+  "lesson": 12,
+  "kanji": "辛い",
+  "reading": "からい",
+  "hv": "TÂN",
+  "vn": "cay"
+ },
+ {
+  "lesson": 12,
+  "kanji": "重い",
+  "reading": "おもい",
+  "hv": "TRỌNG",
+  "vn": "nặng"
+ },
+ {
+  "lesson": 12,
+  "kanji": "軽い",
+  "reading": "かるい",
+  "hv": "KHINH",
+  "vn": "nhẹ"
+ },
+ {
+  "lesson": 12,
+  "kanji": "季節",
+  "reading": "きせつ",
+  "hv": "QUÝ TIẾT",
+  "vn": "mùa"
+ },
+ {
+  "lesson": 12,
+  "kanji": "春",
+  "reading": "はる",
+  "hv": "XUÂN",
+  "vn": "mùa xuân"
+ },
+ {
+  "lesson": 12,
+  "kanji": "夏",
+  "reading": "なつ",
+  "hv": "HẠ",
+  "vn": "mùa hè"
+ },
+ {
+  "lesson": 12,
+  "kanji": "秋",
+  "reading": "あき",
+  "hv": "THU",
+  "vn": "mùa thu"
+ },
+ {
+  "lesson": 12,
+  "kanji": "冬",
+  "reading": "ふゆ",
+  "hv": "ĐÔNG",
+  "vn": "mùa đông"
+ },
+ {
+  "lesson": 12,
+  "kanji": "天気",
+  "reading": "てんき",
+  "hv": "THIÊN KHÍ",
+  "vn": "thời tiết"
+ },
+ {
+  "lesson": 12,
+  "kanji": "雨",
+  "reading": "あめ",
+  "hv": "VŨ",
+  "vn": "mưa"
+ },
+ {
+  "lesson": 12,
+  "kanji": "雪",
+  "reading": "ゆき",
+  "hv": "TUYẾT",
+  "vn": "tuyết"
+ },
+ {
+  "lesson": 12,
+  "kanji": "曇り",
+  "reading": "くもり",
+  "hv": "ĐÀM",
+  "vn": "có mây"
+ },
+ {
+  "lesson": 12,
+  "kanji": "空港",
+  "reading": "くうこう",
+  "hv": "KHÔNG CẢNG",
+  "vn": "sân bay"
+ },
+ {
+  "lesson": 12,
+  "kanji": "海",
+  "reading": "うみ",
+  "hv": "HẢI",
+  "vn": "biển, đại dương"
+ },
+ {
+  "lesson": 12,
+  "kanji": "世界",
+  "reading": "せかい",
+  "hv": "THẾ GIỚI",
+  "vn": "thế giới"
+ },
+ {
+  "lesson": 12,
+  "kanji": "[お]祭り",
+  "reading": "おまつり",
+  "hv": "TẾ",
+  "vn": "lễ hội"
+ },
+ {
+  "lesson": 12,
+  "kanji": "すき焼き",
+  "reading": "すきやき",
+  "hv": "THIÊU",
+  "vn": "Sukiyaki (món lẩu thịt bò, rau)"
+ },
+ {
+  "lesson": 12,
+  "kanji": "刺身",
+  "reading": "さしみ",
+  "hv": "THÍCH THÂN",
+  "vn": "Sashimi (món gỏi cá sống)"
+ },
+ {
+  "lesson": 12,
+  "kanji": "豚肉",
+  "reading": "ぶたにく",
+  "hv": "ĐỒN NHỤC",
+  "vn": "thịt heo, thịt lợn"
+ },
+ {
+  "lesson": 12,
+  "kanji": "とり肉",
+  "reading": "とりにく",
+  "hv": "NHỤC",
+  "vn": "thịt gà"
+ },
+ {
+  "lesson": 12,
+  "kanji": "牛肉",
+  "reading": "ぎゅうにく",
+  "hv": "NGƯU NHỤC",
+  "vn": "thịt bò"
+ },
+ {
+  "lesson": 12,
+  "kanji": "生け花",
+  "reading": "いけばな",
+  "hv": "SINH HOA",
+  "vn": "nghệ thuật cắm hoa (～をします: cắm hoa)"
+ },
+ {
+  "lesson": 12,
+  "kanji": "紅葉",
+  "reading": "もみじ",
+  "hv": "HỒNG DIỆP",
+  "vn": "cây lá đỏ, lá đỏ"
+ },
+ {
+  "lesson": 12,
+  "kanji": "初めて",
+  "reading": "はじめて",
+  "hv": "SƠ",
+  "vn": "lần đầu tiên"
+ },
+ {
+  "lesson": 12,
+  "kanji": "お帰りなさい。",
+  "reading": "おかえりなさい。",
+  "hv": "QUY",
+  "vn": "Anh/Chị đã về đấy à. (dùng để nói với ai đó mới về)"
+ },
+ {
+  "lesson": 12,
+  "kanji": "わあ、すごい人ですね。",
+  "reading": "わあ、すごいひとですね。",
+  "hv": "NHÂN",
+  "vn": "Ôi, (người) đông quá nhỉ!"
+ },
+ {
+  "lesson": 12,
+  "kanji": "疲れました。",
+  "reading": "つかれました。",
+  "hv": "BÌ",
+  "vn": "Tôi mệt rồi."
+ }
+]

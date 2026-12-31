@@ -1,0 +1,359 @@
+[
+ {
+  "lesson": 5,
+  "kanji": "行きます",
+  "reading": "いきます",
+  "hv": "HÀNH",
+  "vn": "đi"
+ },
+ {
+  "lesson": 5,
+  "kanji": "来ます",
+  "reading": "きます",
+  "hv": "LAI",
+  "vn": "đến"
+ },
+ {
+  "lesson": 5,
+  "kanji": "帰ります",
+  "reading": "かえります",
+  "hv": "QUY",
+  "vn": "về"
+ },
+ {
+  "lesson": 5,
+  "kanji": "学校",
+  "reading": "がっこう",
+  "hv": "HỌC HIỆU",
+  "vn": "trường học"
+ },
+ {
+  "lesson": 5,
+  "kanji": "駅",
+  "reading": "えき",
+  "hv": "DỊCH",
+  "vn": "ga, nhà ga"
+ },
+ {
+  "lesson": 5,
+  "kanji": "飛行機",
+  "reading": "ひこうき",
+  "hv": "PHI HÀNH CƠ",
+  "vn": "máy bay"
+ },
+ {
+  "lesson": 5,
+  "kanji": "船",
+  "reading": "ふね",
+  "hv": "THUYỀN",
+  "vn": "thuyền, tàu thủy"
+ },
+ {
+  "lesson": 5,
+  "kanji": "電車",
+  "reading": "でんしゃ",
+  "hv": "ĐIỆN XA",
+  "vn": "tàu điện"
+ },
+ {
+  "lesson": 5,
+  "kanji": "地下鉄",
+  "reading": "ちかてつ",
+  "hv": "ĐỊA HẠ THIẾT",
+  "vn": "tàu điện ngầm"
+ },
+ {
+  "lesson": 5,
+  "kanji": "新幹線",
+  "reading": "しんかんせん",
+  "hv": "TÂN CÀN TUYẾN",
+  "vn": "tàu Shinkansen (tàu điện cao tốc)"
+ },
+ {
+  "lesson": 5,
+  "kanji": "自転車",
+  "reading": "じてんしゃ",
+  "hv": "TỰ CHUYỂN XA",
+  "vn": "xe đạp"
+ },
+ {
+  "lesson": 5,
+  "kanji": "歩いて",
+  "reading": "あるいて",
+  "hv": "BỘ",
+  "vn": "đi bộ"
+ },
+ {
+  "lesson": 5,
+  "kanji": "人",
+  "reading": "ひと",
+  "hv": "NHÂN",
+  "vn": "người"
+ },
+ {
+  "lesson": 5,
+  "kanji": "友達",
+  "reading": "ともだち",
+  "hv": "HỮU ĐẠT",
+  "vn": "bạn, bạn bè"
+ },
+ {
+  "lesson": 5,
+  "kanji": "彼",
+  "reading": "かれ",
+  "hv": "BỈ",
+  "vn": "anh ấy, bạn trai"
+ },
+ {
+  "lesson": 5,
+  "kanji": "彼女",
+  "reading": "かのじょ",
+  "hv": "BỈ NỮ",
+  "vn": "chị ấy, bạn gái"
+ },
+ {
+  "lesson": 5,
+  "kanji": "家族",
+  "reading": "かぞく",
+  "hv": "GIA TỘC",
+  "vn": "gia đình"
+ },
+ {
+  "lesson": 5,
+  "kanji": "一人で",
+  "reading": "ひとりで",
+  "hv": "NHẤT NHÂN",
+  "vn": "một mình"
+ },
+ {
+  "lesson": 5,
+  "kanji": "先週",
+  "reading": "せんしゅう",
+  "hv": "TIÊN CHU",
+  "vn": "tuần trước"
+ },
+ {
+  "lesson": 5,
+  "kanji": "今週",
+  "reading": "こんしゅう",
+  "hv": "KIM CHU",
+  "vn": "tuần này"
+ },
+ {
+  "lesson": 5,
+  "kanji": "来週",
+  "reading": "らいしゅう",
+  "hv": "LAI CHU",
+  "vn": "tuần sau"
+ },
+ {
+  "lesson": 5,
+  "kanji": "先月",
+  "reading": "せんげつ",
+  "hv": "TIÊN NGUYỆT",
+  "vn": "tháng trước"
+ },
+ {
+  "lesson": 5,
+  "kanji": "今月",
+  "reading": "こんげつ",
+  "hv": "KIM NGUYỆT",
+  "vn": "tháng này"
+ },
+ {
+  "lesson": 5,
+  "kanji": "来月",
+  "reading": "らいげつ",
+  "hv": "LAI NGUYỆT",
+  "vn": "tháng sau"
+ },
+ {
+  "lesson": 5,
+  "kanji": "去年",
+  "reading": "きょねん",
+  "hv": "KHỨ NIÊN",
+  "vn": "năm ngoái"
+ },
+ {
+  "lesson": 5,
+  "kanji": "来年",
+  "reading": "らいねん",
+  "hv": "LAI NIÊN",
+  "vn": "sang năm"
+ },
+ {
+  "lesson": 5,
+  "kanji": "～年",
+  "reading": "ねん",
+  "hv": "NIÊN",
+  "vn": "năm ～"
+ },
+ {
+  "lesson": 5,
+  "kanji": "何年",
+  "reading": "なんねん",
+  "hv": "HÀ NIÊN",
+  "vn": "mấy năm"
+ },
+ {
+  "lesson": 5,
+  "kanji": "～月",
+  "reading": "がつ",
+  "hv": "NGUYỆT",
+  "vn": "tháng ～"
+ },
+ {
+  "lesson": 5,
+  "kanji": "何月",
+  "reading": "なんがつ",
+  "hv": "HÀ NGUYỆT",
+  "vn": "tháng mấy"
+ },
+ {
+  "lesson": 5,
+  "kanji": "1日",
+  "reading": "ついたち",
+  "hv": "",
+  "vn": "ngày mồng 1"
+ },
+ {
+  "lesson": 5,
+  "kanji": "2日",
+  "reading": "ふつか",
+  "hv": "",
+  "vn": "ngày mồng 2, 2 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "3日",
+  "reading": "みっか",
+  "hv": "",
+  "vn": "ngày mồng 3, 3 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "4日",
+  "reading": "よっか",
+  "hv": "",
+  "vn": "ngày mồng 4, 4 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "5日",
+  "reading": "いつか",
+  "hv": "",
+  "vn": "ngày mồng 5, 5 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "6日",
+  "reading": "むいか",
+  "hv": "",
+  "vn": "ngày mồng 6, 6 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "7日",
+  "reading": "なのか",
+  "hv": "",
+  "vn": "ngày mồng 7, 7 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "8日",
+  "reading": "ようか",
+  "hv": "",
+  "vn": "ngày mồng 8, 8 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "9日",
+  "reading": "ここのか",
+  "hv": "",
+  "vn": "ngày mồng 9, 9 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "10日",
+  "reading": "とおか",
+  "hv": "",
+  "vn": "ngày mồng 10, 10 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "14日",
+  "reading": "じゅうよっか",
+  "hv": "",
+  "vn": "ngày 14, 14 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "20日",
+  "reading": "はつか",
+  "hv": "",
+  "vn": "ngày 20, 20 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "24日",
+  "reading": "にじゅうよっか",
+  "hv": "",
+  "vn": "ngày 24, 24 ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "～日",
+  "reading": "にち",
+  "hv": "NHẬT",
+  "vn": "ngày ～, ～ ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "何日",
+  "reading": "なんにち",
+  "hv": "HÀ NHẬT",
+  "vn": "ngày mấy, ngày bao nhiêu, mấy ngày"
+ },
+ {
+  "lesson": 5,
+  "kanji": "誕生日",
+  "reading": "たんじょうび",
+  "hv": "ĐẢN SINH NHẬT",
+  "vn": "sinh nhật"
+ },
+ {
+  "lesson": 5,
+  "kanji": "～番線",
+  "reading": "ばんせん",
+  "hv": "PHIÊN TUYẾN",
+  "vn": "sân ga số ～"
+ },
+ {
+  "lesson": 5,
+  "kanji": "次の",
+  "reading": "つぎの",
+  "hv": "THỨ",
+  "vn": "tiếp theo"
+ },
+ {
+  "lesson": 5,
+  "kanji": "普通",
+  "reading": "ふつう",
+  "hv": "PHỔ THÔNG",
+  "vn": "tàu thường (dừng cả ở các ga lẻ)"
+ },
+ {
+  "lesson": 5,
+  "kanji": "急行",
+  "reading": "きゅうこう",
+  "hv": "CẤP HÀNH",
+  "vn": "tàu tốc hành"
+ },
+ {
+  "lesson": 5,
+  "kanji": "特急",
+  "reading": "とっきゅう",
+  "hv": "ĐẶC CẤP",
+  "vn": "tàu tốc hành đặc biệt"
+ }
+]

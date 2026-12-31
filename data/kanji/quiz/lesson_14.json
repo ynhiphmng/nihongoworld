@@ -1,0 +1,233 @@
+[
+ {
+  "lesson": 14,
+  "kanji": "消します",
+  "reading": "けします",
+  "hv": "TIÊU",
+  "vn": "(nhóm I) tắt"
+ },
+ {
+  "lesson": 14,
+  "kanji": "開けます",
+  "reading": "あけます",
+  "hv": "KHAI",
+  "vn": "(nhóm II) mở"
+ },
+ {
+  "lesson": 14,
+  "kanji": "閉めます",
+  "reading": "しめます",
+  "hv": "BẾ",
+  "vn": "(nhóm II) đóng (cửa, cửa sổ)"
+ },
+ {
+  "lesson": 14,
+  "kanji": "急ぎます",
+  "reading": "いそぎます",
+  "hv": "CẤP",
+  "vn": "(nhóm I) vội, gấp"
+ },
+ {
+  "lesson": 14,
+  "kanji": "待ちます",
+  "reading": "まちます",
+  "hv": "ĐÃI",
+  "vn": "(nhóm I) đợi, chờ"
+ },
+ {
+  "lesson": 14,
+  "kanji": "持ちます",
+  "reading": "もちます",
+  "hv": "TRÌ",
+  "vn": "(nhóm I) mang, cầm"
+ },
+ {
+  "lesson": 14,
+  "kanji": "取ります",
+  "reading": "とります",
+  "hv": "THỦ",
+  "vn": "(nhóm I) lấy, chuyển"
+ },
+ {
+  "lesson": 14,
+  "kanji": "手伝います",
+  "reading": "てつだいます",
+  "hv": "THỦ TRUYỀN",
+  "vn": "(nhóm I) giúp (làm việc gì)"
+ },
+ {
+  "lesson": 14,
+  "kanji": "呼びます",
+  "reading": "よびます",
+  "hv": "HÔ",
+  "vn": "(nhóm I) gọi"
+ },
+ {
+  "lesson": 14,
+  "kanji": "話します",
+  "reading": "はなします",
+  "hv": "THOẠI",
+  "vn": "(nhóm I) nói, nói chuyện"
+ },
+ {
+  "lesson": 14,
+  "kanji": "使います",
+  "reading": "つかいます",
+  "hv": "SỬ",
+  "vn": "(nhóm I) dùng, sử dụng"
+ },
+ {
+  "lesson": 14,
+  "kanji": "止めます",
+  "reading": "とめます",
+  "hv": "CHỈ",
+  "vn": "(nhóm II) dừng, đỗ"
+ },
+ {
+  "lesson": 14,
+  "kanji": "見せます",
+  "reading": "みせます",
+  "hv": "KIẾN",
+  "vn": "(nhóm II) cho xem, trình"
+ },
+ {
+  "lesson": 14,
+  "kanji": "教えます",
+  "reading": "おしえます",
+  "hv": "GIÁO",
+  "vn": "(nhóm II) nói, cho biết [địa chỉ] (じゅうしょを～)"
+ },
+ {
+  "lesson": 14,
+  "kanji": "座ります",
+  "reading": "すわります",
+  "hv": "TỌA",
+  "vn": "(nhóm I) ngồi"
+ },
+ {
+  "lesson": 14,
+  "kanji": "立ちます",
+  "reading": "たちます",
+  "hv": "LẬP",
+  "vn": "(nhóm I) đứng"
+ },
+ {
+  "lesson": 14,
+  "kanji": "入ります",
+  "reading": "はいります",
+  "hv": "NHẬP",
+  "vn": "(nhóm I) vào [quán giải khát] (きっさてんに～)"
+ },
+ {
+  "lesson": 14,
+  "kanji": "出ます",
+  "reading": "でます",
+  "hv": "XUẤT",
+  "vn": "(nhóm II) ra, ra khỏi [quán giải khát] (きっさてんを～)"
+ },
+ {
+  "lesson": 14,
+  "kanji": "降ります",
+  "reading": "ふります",
+  "hv": "GIÁNG",
+  "vn": "(nhóm I) mưa [あめが～]"
+ },
+ {
+  "lesson": 14,
+  "kanji": "電気",
+  "reading": "でんき",
+  "hv": "ĐIỆN",
+  "vn": "điện, đèn điện"
+ },
+ {
+  "lesson": 14,
+  "kanji": "名前",
+  "reading": "なまえ",
+  "hv": "DANH",
+  "vn": "tên"
+ },
+ {
+  "lesson": 14,
+  "kanji": "住所",
+  "reading": "じゅうしょ",
+  "hv": "TRÚ SỞ",
+  "vn": "địa chỉ"
+ },
+ {
+  "lesson": 14,
+  "kanji": "地図",
+  "reading": "ちず",
+  "hv": "ĐỊA ĐỒ",
+  "vn": "bản đồ"
+ },
+ {
+  "lesson": 14,
+  "kanji": "塩",
+  "reading": "しお",
+  "hv": "DIÊM",
+  "vn": "muối"
+ },
+ {
+  "lesson": 14,
+  "kanji": "砂糖",
+  "reading": "さとう",
+  "hv": "SA ĐƯỜNG",
+  "vn": "đường"
+ },
+ {
+  "lesson": 14,
+  "kanji": "問題",
+  "reading": "もんだい",
+  "hv": "VẤN ĐỀ",
+  "vn": "câu hỏi, vấn đề"
+ },
+ {
+  "lesson": 14,
+  "kanji": "答え",
+  "reading": "こたえ",
+  "hv": "ĐÁP",
+  "vn": "câu trả lời"
+ },
+ {
+  "lesson": 14,
+  "kanji": "読み方",
+  "reading": "よみかた",
+  "hv": "ĐỘC PHƯƠNG",
+  "vn": "cách đọc"
+ },
+ {
+  "lesson": 14,
+  "kanji": "～方",
+  "reading": "～かた",
+  "hv": "PHƯƠNG",
+  "vn": "cách ~"
+ },
+ {
+  "lesson": 14,
+  "kanji": "もう少し",
+  "reading": "もうすこし",
+  "hv": "THIỂU",
+  "vn": "thêm một chút nữa"
+ },
+ {
+  "lesson": 14,
+  "kanji": "信号を右へ曲がってください。",
+  "reading": "しんごうをみぎへまがってください。",
+  "hv": "TÍN HIỆU HỮU KHÚC",
+  "vn": "Anh/Chị hãy rẽ phải ở chỗ đèn tín hiệu."
+ },
+ {
+  "lesson": 14,
+  "kanji": "これでお願いします。",
+  "reading": "これでおねがいします。",
+  "hv": "NGUYỆN",
+  "vn": "Gửi anh tiền này."
+ },
+ {
+  "lesson": 14,
+  "kanji": "お釣り",
+  "reading": "おつり",
+  "hv": "ĐIẾU",
+  "vn": "tiền thừa, tiền thối lại"
+ }
+]

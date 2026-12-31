@@ -1,0 +1,303 @@
+[
+ {
+  "lesson": 4,
+  "kanji": "起きます",
+  "reading": "おきます",
+  "hv": "KHỞI",
+  "vn": "dậy, thức dậy"
+ },
+ {
+  "lesson": 4,
+  "kanji": "寝ます",
+  "reading": "ねます",
+  "hv": "TẨM",
+  "vn": "ngủ, đi ngủ"
+ },
+ {
+  "lesson": 4,
+  "kanji": "働きます",
+  "reading": "はたらきます",
+  "hv": "ĐỘNG",
+  "vn": "làm việc"
+ },
+ {
+  "lesson": 4,
+  "kanji": "休みます",
+  "reading": "やすみます",
+  "hv": "HƯU",
+  "vn": "nghỉ, nghỉ ngơi"
+ },
+ {
+  "lesson": 4,
+  "kanji": "勉強します",
+  "reading": "べんきょうします",
+  "hv": "MIỄN CƯỠNG",
+  "vn": "học"
+ },
+ {
+  "lesson": 4,
+  "kanji": "終わります",
+  "reading": "おわります",
+  "hv": "CHUNG",
+  "vn": "hết, kết thúc, xong"
+ },
+ {
+  "lesson": 4,
+  "kanji": "銀行",
+  "reading": "ぎんこう",
+  "hv": "NGÂN HÀNH",
+  "vn": "ngân hàng"
+ },
+ {
+  "lesson": 4,
+  "kanji": "郵便局",
+  "reading": "ゆうびんきょく",
+  "hv": "BƯU TIỆN CỤC",
+  "vn": "bưu điện"
+ },
+ {
+  "lesson": 4,
+  "kanji": "図書館",
+  "reading": "としょかん",
+  "hv": "ĐỒ THƯ QUÁN",
+  "vn": "thư viện"
+ },
+ {
+  "lesson": 4,
+  "kanji": "美術館",
+  "reading": "びじゅつかん",
+  "hv": "MỸ THUẬT QUÁN",
+  "vn": "bảo tàng mỹ thuật"
+ },
+ {
+  "lesson": 4,
+  "kanji": "今",
+  "reading": "いま",
+  "hv": "KIM",
+  "vn": "bây giờ"
+ },
+ {
+  "lesson": 4,
+  "kanji": "～時",
+  "reading": "じ",
+  "hv": "THỜI",
+  "vn": "～ giờ"
+ },
+ {
+  "lesson": 4,
+  "kanji": "～分",
+  "reading": "ふん",
+  "hv": "PHÂN",
+  "vn": "～ phút"
+ },
+ {
+  "lesson": 4,
+  "kanji": "半",
+  "reading": "はん",
+  "hv": "BÁN",
+  "vn": "rưỡi, nửa"
+ },
+ {
+  "lesson": 4,
+  "kanji": "何時",
+  "reading": "なんじ",
+  "hv": "HÀ THỜI",
+  "vn": "mấy giờ"
+ },
+ {
+  "lesson": 4,
+  "kanji": "何分",
+  "reading": "なんぷん",
+  "hv": "HÀ PHÂN",
+  "vn": "mấy phút"
+ },
+ {
+  "lesson": 4,
+  "kanji": "午前",
+  "reading": "ごぜん",
+  "hv": "NGỌ TIỀN",
+  "vn": "sáng, trước mười hai giờ trưa"
+ },
+ {
+  "lesson": 4,
+  "kanji": "午後",
+  "reading": "ごご",
+  "hv": "NGỌ HẬU",
+  "vn": "chiều, sau mười hai giờ trưa"
+ },
+ {
+  "lesson": 4,
+  "kanji": "朝",
+  "reading": "あさ",
+  "hv": "TRIỀU",
+  "vn": "buổi sáng, sáng"
+ },
+ {
+  "lesson": 4,
+  "kanji": "昼",
+  "reading": "ひる",
+  "hv": "TRÚ",
+  "vn": "buổi trưa, trưa"
+ },
+ {
+  "lesson": 4,
+  "kanji": "晩",
+  "reading": "ばん",
+  "hv": "VÃN",
+  "vn": "buổi tối, tối"
+ },
+ {
+  "lesson": 4,
+  "kanji": "夜",
+  "reading": "よる",
+  "hv": "DẠ",
+  "vn": "buổi tối, tối"
+ },
+ {
+  "lesson": 4,
+  "kanji": "今晩",
+  "reading": "こんばん",
+  "hv": "KIM VÃN",
+  "vn": "tối nay"
+ },
+ {
+  "lesson": 4,
+  "kanji": "休み",
+  "reading": "やすみ",
+  "hv": "HƯU",
+  "vn": "nghỉ, nghỉ phép, ngày nghỉ"
+ },
+ {
+  "lesson": 4,
+  "kanji": "昼休み",
+  "reading": "ひるやすみ",
+  "hv": "TRÚ HƯU",
+  "vn": "nghỉ trưa"
+ },
+ {
+  "lesson": 4,
+  "kanji": "試験",
+  "reading": "しけん",
+  "hv": "THÍ NGHIỆM",
+  "vn": "thi, kỳ thi, kiểm tra"
+ },
+ {
+  "lesson": 4,
+  "kanji": "会議",
+  "reading": "かいぎ",
+  "hv": "HỘI NGHỊ",
+  "vn": "cuộc họp, hội nghị"
+ },
+ {
+  "lesson": 4,
+  "kanji": "映画",
+  "reading": "えいが",
+  "hv": "ÁNH HỌA",
+  "vn": "phim, điện ảnh"
+ },
+ {
+  "lesson": 4,
+  "kanji": "毎朝",
+  "reading": "まいあさ",
+  "hv": "MỖI TRIỀU",
+  "vn": "hàng sáng, mỗi sáng"
+ },
+ {
+  "lesson": 4,
+  "kanji": "毎晩",
+  "reading": "まいばん",
+  "hv": "MỖI VÃN",
+  "vn": "hàng tối, mỗi tối"
+ },
+ {
+  "lesson": 4,
+  "kanji": "毎日",
+  "reading": "まいにち",
+  "hv": "MỖI NHẬT",
+  "vn": "hàng ngày, mỗi ngày"
+ },
+ {
+  "lesson": 4,
+  "kanji": "月曜日",
+  "reading": "げつようび",
+  "hv": "NGUYỆT DIỆU NHẬT",
+  "vn": "thứ hai"
+ },
+ {
+  "lesson": 4,
+  "kanji": "火曜日",
+  "reading": "かようび",
+  "hv": "HỎA DIỆU NHẬT",
+  "vn": "thứ ba"
+ },
+ {
+  "lesson": 4,
+  "kanji": "水曜日",
+  "reading": "すいようび",
+  "hv": "THỦY DIỆU NHẬT",
+  "vn": "thứ tư"
+ },
+ {
+  "lesson": 4,
+  "kanji": "木曜日",
+  "reading": "もくようび",
+  "hv": "MỘC DIỆU NHẬT",
+  "vn": "thứ năm"
+ },
+ {
+  "lesson": 4,
+  "kanji": "金曜日",
+  "reading": "きんようび",
+  "hv": "KIM DIỆU NHẬT",
+  "vn": "thứ sáu"
+ },
+ {
+  "lesson": 4,
+  "kanji": "土曜日",
+  "reading": "どようび",
+  "hv": "THỔ DIỆU NHẬT",
+  "vn": "thứ bảy"
+ },
+ {
+  "lesson": 4,
+  "kanji": "日曜日",
+  "reading": "にちようび",
+  "hv": "NHẬT DIỆU NHẬT",
+  "vn": "chủ nhật"
+ },
+ {
+  "lesson": 4,
+  "kanji": "何曜日",
+  "reading": "なんようび",
+  "hv": "HÀ DIỆU NHẬT",
+  "vn": "thứ mấy"
+ },
+ {
+  "lesson": 4,
+  "kanji": "大変ですね。",
+  "reading": "たいへんですね",
+  "hv": "ĐẠI BIẾN",
+  "vn": "Anh/Chị vất vả quá (bày tỏ thông cảm)"
+ },
+ {
+  "lesson": 4,
+  "kanji": "番号",
+  "reading": "ばんごう",
+  "hv": "PHIÊN HIỆU",
+  "vn": "số"
+ },
+ {
+  "lesson": 4,
+  "kanji": "何番",
+  "reading": "なんばん",
+  "hv": "HÀ PHIÊN",
+  "vn": "số bao nhiêu, số mấy"
+ },
+ {
+  "lesson": 4,
+  "kanji": "北京",
+  "reading": "ペキン",
+  "hv": "BẮC KINH",
+  "vn": "Bắc Kinh"
+ }
+]

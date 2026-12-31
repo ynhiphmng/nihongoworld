@@ -1,0 +1,198 @@
+[
+ {
+  "lesson": 21,
+  "kanji": "思います",
+  "reading": "おもいます",
+  "hv": "TƯ",
+  "vn": "(nhóm I) nghĩ"
+ },
+ {
+  "lesson": 21,
+  "kanji": "言います",
+  "reading": "いいます",
+  "hv": "NGÔN",
+  "vn": "(nhóm I) nói"
+ },
+ {
+  "lesson": 21,
+  "kanji": "勝ちます",
+  "reading": "かちます",
+  "hv": "THẮNG",
+  "vn": "(nhóm I) thắng"
+ },
+ {
+  "lesson": 21,
+  "kanji": "負けます",
+  "reading": "まけます",
+  "hv": "PHỤ",
+  "vn": "(nhóm II) thua"
+ },
+ {
+  "lesson": 21,
+  "kanji": "役に立ちます",
+  "reading": "やくにたちます",
+  "hv": "DỊCH LẬP",
+  "vn": "(nhóm I) hữu ích, giúp ích"
+ },
+ {
+  "lesson": 21,
+  "kanji": "動きます",
+  "reading": "うごきます",
+  "hv": "ĐỘNG",
+  "vn": "(nhóm I) chuyển động, chạy"
+ },
+ {
+  "lesson": 21,
+  "kanji": "気をつけます",
+  "reading": "きをつけます",
+  "hv": "KHÍ",
+  "vn": "(nhóm II) chú ý, bảo trọng"
+ },
+ {
+  "lesson": 21,
+  "kanji": "留学します",
+  "reading": "りゅうがくします",
+  "hv": "LƯU HỌC",
+  "vn": "(nhóm III) du học"
+ },
+ {
+  "lesson": 21,
+  "kanji": "不便",
+  "reading": "ふべん",
+  "hv": "BẤT TIỆN",
+  "vn": "(tính từ -na) bất tiện"
+ },
+ {
+  "lesson": 21,
+  "kanji": "自動車",
+  "reading": "じどうしゃ",
+  "hv": "TỰ ĐỘNG XA",
+  "vn": "ô tô, xe hơi"
+ },
+ {
+  "lesson": 21,
+  "kanji": "交通",
+  "reading": "こうつう",
+  "hv": "GIAO THÔNG",
+  "vn": "giao thông, đi lại"
+ },
+ {
+  "lesson": 21,
+  "kanji": "物価",
+  "reading": "ぶっか",
+  "hv": "VẬT GIÁ",
+  "vn": "giá cả, mức giá, vật giá"
+ },
+ {
+  "lesson": 21,
+  "kanji": "放送",
+  "reading": "ほうそう",
+  "hv": "PHÓNG TỐNG",
+  "vn": "phát, phát thanh"
+ },
+ {
+  "lesson": 21,
+  "kanji": "夢",
+  "reading": "ゆめ",
+  "hv": "MỘNG",
+  "vn": "giấc mơ"
+ },
+ {
+  "lesson": 21,
+  "kanji": "天才",
+  "reading": "てんさい",
+  "hv": "THIÊN TÀI",
+  "vn": "thiên tài"
+ },
+ {
+  "lesson": 21,
+  "kanji": "試合",
+  "reading": "しあい",
+  "hv": "THÍ HỢP",
+  "vn": "trận đấu (～をします: có trận đấu)"
+ },
+ {
+  "lesson": 21,
+  "kanji": "意見",
+  "reading": "いけん",
+  "hv": "Ý KIẾN",
+  "vn": "ý kiến"
+ },
+ {
+  "lesson": 21,
+  "kanji": "話",
+  "reading": "はなし",
+  "hv": "THOẠI",
+  "vn": "câu chuyện, bài nói chuyện (～をします: nói chuyện)"
+ },
+ {
+  "lesson": 21,
+  "kanji": "地球",
+  "reading": "ちきゅう",
+  "hv": "ĐỊA CẦU",
+  "vn": "trái đất"
+ },
+ {
+  "lesson": 21,
+  "kanji": "月",
+  "reading": "つき",
+  "hv": "NGUYỆT",
+  "vn": "mặt trăng, trăng"
+ },
+ {
+  "lesson": 21,
+  "kanji": "最近",
+  "reading": "さいきん",
+  "hv": "TỐI CẬN",
+  "vn": "gần đây"
+ },
+ {
+  "lesson": 21,
+  "kanji": "久しぶりですね。",
+  "reading": "ひさしぶりですね。",
+  "hv": "CỬU",
+  "vn": "Đã lâu không gặp anh/chị."
+ },
+ {
+  "lesson": 21,
+  "kanji": "～でも飲みませんか。",
+  "reading": "～でものみませんか。",
+  "hv": "ẨM",
+  "vn": "Anh/Chị uống ~ nhé?"
+ },
+ {
+  "lesson": 21,
+  "kanji": "もう帰らないと……。",
+  "reading": "もうかえらないと……。",
+  "hv": "QUY",
+  "vn": "Tôi phải về bây giờ không thì...."
+ },
+ {
+  "lesson": 21,
+  "kanji": "キング牧師",
+  "reading": "キングぼくし",
+  "hv": "MỤC SƯ",
+  "vn": "mục sư Martin Luther King, Jr. (1929-1968)"
+ },
+ {
+  "lesson": 21,
+  "kanji": "かぐや姫",
+  "reading": "かぐやひめ",
+  "hv": "CƠ",
+  "vn": "công chúa Kaguya (nữ anh hùng trong truyện cổ tích dân gian \"Taketori Monogatari\" của Nhật Bản)"
+ },
+ {
+  "lesson": 21,
+  "kanji": "天神祭",
+  "reading": "てんじんまつり",
+  "hv": "THIÊN THẦN TẾ",
+  "vn": "Lễ hội Tenjin (một lễ hội ở Osaka)"
+ },
+ {
+  "lesson": 21,
+  "kanji": "吉野山",
+  "reading": "よしのやま",
+  "hv": "CÁT DÃ SƠN",
+  "vn": "núi Yoshino (một ngọn núi ở tỉnh Nara)"
+ }
+]

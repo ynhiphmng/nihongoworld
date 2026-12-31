@@ -1,0 +1,65 @@
+[
+ {
+  "lesson": 20,
+  "kanji": "要ります",
+  "reading": "いります",
+  "hv": "YẾU",
+  "vn": "(nhóm I) cần [thị thực/visa] (ビザが～)"
+ },
+ {
+  "lesson": 20,
+  "kanji": "調べます",
+  "reading": "しらべます",
+  "hv": "ĐIỀU",
+  "vn": "(nhóm II) tìm hiểu, kiểm tra, điều tra"
+ },
+ {
+  "lesson": 20,
+  "kanji": "修理します",
+  "reading": "しゅうりします",
+  "hv": "TU LÝ",
+  "vn": "(nhóm III) sửa chữa, tu sửa"
+ },
+ {
+  "lesson": 20,
+  "kanji": "僕",
+  "reading": "ぼく",
+  "hv": "BỘC",
+  "vn": "tôi, tớ (cách xưng thân mật của わたし, dùng bởi nam giới)"
+ },
+ {
+  "lesson": 20,
+  "kanji": "君",
+  "reading": "きみ",
+  "hv": "QUÂN",
+  "vn": "cậu, bạn (cách nói thân mật của あなた)"
+ },
+ {
+  "lesson": 20,
+  "kanji": "～君",
+  "reading": "～くん",
+  "hv": "QUÂN",
+  "vn": "anh ~, cậu ~ (cách nói thân mật của ～さん, thường dùng sau tên bé trai)"
+ },
+ {
+  "lesson": 20,
+  "kanji": "着物",
+  "reading": "きもの",
+  "hv": "TRƯỚC VẬT",
+  "vn": "kimono (trang phục truyền thống của Nhật Bản)"
+ },
+ {
+  "lesson": 20,
+  "kanji": "初め",
+  "reading": "はじめ",
+  "hv": "SƠ",
+  "vn": "ban đầu, đầu tiên"
+ },
+ {
+  "lesson": 20,
+  "kanji": "終わり",
+  "reading": "おわり",
+  "hv": "CHUNG",
+  "vn": "kết thúc, hết phim"
+ }
+]

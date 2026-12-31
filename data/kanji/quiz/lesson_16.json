@@ -1,0 +1,289 @@
+[
+ {
+  "lesson": 16,
+  "kanji": "乗ります",
+  "reading": "のります",
+  "hv": "THỪA",
+  "vn": "(nhóm I) đi, lên [tàu] (でんしゃに～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "降ります",
+  "reading": "おります",
+  "hv": "GIÁNG",
+  "vn": "(nhóm II) xuống [tàu] (でんしゃを～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "乗り換えます",
+  "reading": "のりかえます",
+  "hv": "THỪA HOÁN",
+  "vn": "(nhóm II) chuyển, đổi (tàu)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "浴びます",
+  "reading": "あびます",
+  "hv": "DỤC",
+  "vn": "(nhóm II) tắm [vòi hoa sen] (シャワーを～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "入れます",
+  "reading": "いれます",
+  "hv": "NHẬP",
+  "vn": "(nhóm II) cho vào, bỏ vào"
+ },
+ {
+  "lesson": 16,
+  "kanji": "出します",
+  "reading": "だします",
+  "hv": "XUẤT",
+  "vn": "(nhóm I) lấy ra, đưa ra, gửi"
+ },
+ {
+  "lesson": 16,
+  "kanji": "下ろします",
+  "reading": "おろします",
+  "hv": "HẠ",
+  "vn": "(nhóm I) rút [tiền] (おかねを～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "入ります",
+  "reading": "はいります",
+  "hv": "NHẬP",
+  "vn": "(nhóm I) vào [đại học] (だいがくに～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "出ます",
+  "reading": "でます",
+  "hv": "XUẤT",
+  "vn": "(nhóm II) ra, tốt nghiệp [đại học] (だいがくを～)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "押します",
+  "reading": "おします",
+  "hv": "ÁP",
+  "vn": "(nhóm I) bấm, ấn"
+ },
+ {
+  "lesson": 16,
+  "kanji": "飲みます",
+  "reading": "のみます",
+  "hv": "ẨM",
+  "vn": "(nhóm I) uống (bia, rượu)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "始めます",
+  "reading": "はじめます",
+  "hv": "THỦY",
+  "vn": "(nhóm II) bắt đầu"
+ },
+ {
+  "lesson": 16,
+  "kanji": "見学します",
+  "reading": "けんがくします",
+  "hv": "KIẾN HỌC",
+  "vn": "(nhóm III) tham quan kiến tập"
+ },
+ {
+  "lesson": 16,
+  "kanji": "電話します",
+  "reading": "でんわします",
+  "hv": "ĐIỆN THOẠI",
+  "vn": "(nhóm III) gọi điện thoại"
+ },
+ {
+  "lesson": 16,
+  "kanji": "若い",
+  "reading": "わかい",
+  "hv": "NHƯỢC",
+  "vn": "trẻ"
+ },
+ {
+  "lesson": 16,
+  "kanji": "長い",
+  "reading": "ながい",
+  "hv": "TRƯỜNG",
+  "vn": "dài"
+ },
+ {
+  "lesson": 16,
+  "kanji": "短い",
+  "reading": "みじかい",
+  "hv": "ĐOẢN",
+  "vn": "ngắn"
+ },
+ {
+  "lesson": 16,
+  "kanji": "明るい",
+  "reading": "あかるい",
+  "hv": "MINH",
+  "vn": "sáng"
+ },
+ {
+  "lesson": 16,
+  "kanji": "暗い",
+  "reading": "くらい",
+  "hv": "ÁM",
+  "vn": "tối"
+ },
+ {
+  "lesson": 16,
+  "kanji": "体",
+  "reading": "からだ",
+  "hv": "THỂ",
+  "vn": "người, cơ thể"
+ },
+ {
+  "lesson": 16,
+  "kanji": "頭",
+  "reading": "あたま",
+  "hv": "ĐẦU",
+  "vn": "đầu"
+ },
+ {
+  "lesson": 16,
+  "kanji": "髪",
+  "reading": "かみ",
+  "hv": "PHÁT",
+  "vn": "tóc"
+ },
+ {
+  "lesson": 16,
+  "kanji": "顔",
+  "reading": "かお",
+  "hv": "NHAN",
+  "vn": "mặt"
+ },
+ {
+  "lesson": 16,
+  "kanji": "目",
+  "reading": "め",
+  "hv": "MỤC",
+  "vn": "mắt"
+ },
+ {
+  "lesson": 16,
+  "kanji": "耳",
+  "reading": "みみ",
+  "hv": "NHĨ",
+  "vn": "tai"
+ },
+ {
+  "lesson": 16,
+  "kanji": "鼻",
+  "reading": "はな",
+  "hv": "TỴ",
+  "vn": "mũi"
+ },
+ {
+  "lesson": 16,
+  "kanji": "口",
+  "reading": "くち",
+  "hv": "KHẨU",
+  "vn": "miệng"
+ },
+ {
+  "lesson": 16,
+  "kanji": "歯",
+  "reading": "は",
+  "hv": "XỈ",
+  "vn": "răng"
+ },
+ {
+  "lesson": 16,
+  "kanji": "足",
+  "reading": "あし",
+  "hv": "TÚC",
+  "vn": "chân"
+ },
+ {
+  "lesson": 16,
+  "kanji": "背",
+  "reading": "せ",
+  "hv": "BỐI",
+  "vn": "chiều cao (cơ thể)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "緑",
+  "reading": "みどり",
+  "hv": "LỤC",
+  "vn": "màu xanh lá cây, cây xanh"
+ },
+ {
+  "lesson": 16,
+  "kanji": "[お]寺",
+  "reading": "おてら",
+  "hv": "TỰ",
+  "vn": "chùa"
+ },
+ {
+  "lesson": 16,
+  "kanji": "神社",
+  "reading": "じんじゃ",
+  "hv": "THẦN XÃ",
+  "vn": "đền thờ đạo Thần"
+ },
+ {
+  "lesson": 16,
+  "kanji": "～番",
+  "reading": "～ばん",
+  "hv": "PHIÊN",
+  "vn": "số ~"
+ },
+ {
+  "lesson": 16,
+  "kanji": "お引き出しですか。",
+  "reading": "おひきだしですか。",
+  "hv": "DẪN XUẤT",
+  "vn": "Anh/Chị rút tiền ạ?"
+ },
+ {
+  "lesson": 16,
+  "kanji": "次に",
+  "reading": "つぎに",
+  "hv": "THỨ",
+  "vn": "tiếp theo, sau đó"
+ },
+ {
+  "lesson": 16,
+  "kanji": "暗証番号",
+  "reading": "あんしょうばんごう",
+  "hv": "ÁM CHỨNG PHIÊN HIỆU",
+  "vn": "mã số bí mật (mật khẩu)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "金額",
+  "reading": "きんがく",
+  "hv": "KIM NGẠCH",
+  "vn": "số tiền, khoản tiền"
+ },
+ {
+  "lesson": 16,
+  "kanji": "確認",
+  "reading": "かくにん",
+  "hv": "XÁC NHẬN",
+  "vn": "sự xác nhận, sự kiểm tra lại (～します: xác nhận)"
+ },
+ {
+  "lesson": 16,
+  "kanji": "雪祭り",
+  "reading": "ゆきまつり",
+  "hv": "TUYẾT TẾ",
+  "vn": "Lễ hội tuyết"
+ },
+ {
+  "lesson": 16,
+  "kanji": "梅田",
+  "reading": "うめだ",
+  "hv": "MAI ĐIỀN",
+  "vn": "tên một quận ở Osaka"
+ }
+]

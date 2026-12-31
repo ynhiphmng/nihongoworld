@@ -1,0 +1,226 @@
+[
+ {
+  "lesson": 6,
+  "kanji": "食べます",
+  "reading": "たべます",
+  "hv": "",
+  "vn": "ăn"
+ },
+ {
+  "lesson": 6,
+  "kanji": "飲みます",
+  "reading": "のみます",
+  "hv": "",
+  "vn": "uống"
+ },
+ {
+  "lesson": 6,
+  "kanji": "吸います",
+  "reading": "すいます",
+  "hv": "",
+  "vn": "hút [thuốc lá] (たばこを～)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "見ます",
+  "reading": "みます",
+  "hv": "",
+  "vn": "nhìn, xem"
+ },
+ {
+  "lesson": 6,
+  "kanji": "聞きます",
+  "reading": "ききます",
+  "hv": "",
+  "vn": "nghe"
+ },
+ {
+  "lesson": 6,
+  "kanji": "読みます",
+  "reading": "よみます",
+  "hv": "",
+  "vn": "đọc"
+ },
+ {
+  "lesson": 6,
+  "kanji": "書きます",
+  "reading": "かきます",
+  "hv": "",
+  "vn": "viết (かきます còn có nghĩa là \"vẽ\", viết bằng Hiragana với nghĩa đó)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "買います",
+  "reading": "かいます",
+  "hv": "",
+  "vn": "mua"
+ },
+ {
+  "lesson": 6,
+  "kanji": "撮ります",
+  "reading": "とります",
+  "hv": "",
+  "vn": "chụp [ảnh] (しゃしんを～)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "会います",
+  "reading": "あいます",
+  "hv": "",
+  "vn": "gặp [bạn] (ともだちに～)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "朝ごはん",
+  "reading": "あさごはん",
+  "hv": "TRIỀU",
+  "vn": "cơm sáng, bữa sáng"
+ },
+ {
+  "lesson": 6,
+  "kanji": "昼ごはん",
+  "reading": "ひるごはん",
+  "hv": "TRÚ",
+  "vn": "cơm trưa, bữa trưa"
+ },
+ {
+  "lesson": 6,
+  "kanji": "晩ごはん",
+  "reading": "ばんごはん",
+  "hv": "VÃN",
+  "vn": "cơm tối, bữa tối"
+ },
+ {
+  "lesson": 6,
+  "kanji": "卵",
+  "reading": "たまご",
+  "hv": "",
+  "vn": "trứng"
+ },
+ {
+  "lesson": 6,
+  "kanji": "肉",
+  "reading": "にく",
+  "hv": "NHỤC",
+  "vn": "thịt"
+ },
+ {
+  "lesson": 6,
+  "kanji": "魚",
+  "reading": "さかな",
+  "hv": "NGƯ",
+  "vn": "cá"
+ },
+ {
+  "lesson": 6,
+  "kanji": "野菜",
+  "reading": "やさい",
+  "hv": "DÃ THÁI",
+  "vn": "rau"
+ },
+ {
+  "lesson": 6,
+  "kanji": "果物",
+  "reading": "くだもの",
+  "hv": "QUẢ VẬT",
+  "vn": "hoa quả, trái cây"
+ },
+ {
+  "lesson": 6,
+  "kanji": "水",
+  "reading": "みず",
+  "hv": "THỦY",
+  "vn": "nước"
+ },
+ {
+  "lesson": 6,
+  "kanji": "お茶",
+  "reading": "おちゃ",
+  "hv": "TRÀ",
+  "vn": "trà, trà xanh"
+ },
+ {
+  "lesson": 6,
+  "kanji": "紅茶",
+  "reading": "こうちゃ",
+  "hv": "HỒNG TRÀ",
+  "vn": "trà đen"
+ },
+ {
+  "lesson": 6,
+  "kanji": "牛乳",
+  "reading": "ぎゅうにゅう",
+  "hv": "NGƯU NHŨ",
+  "vn": "sữa bò (sữa)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "お酒",
+  "reading": "おさけ",
+  "hv": "TỬU",
+  "vn": "rượu, rượu gạo Nhật Bản"
+ },
+ {
+  "lesson": 6,
+  "kanji": "手紙",
+  "reading": "てがみ",
+  "hv": "THỦ CHỈ",
+  "vn": "thư"
+ },
+ {
+  "lesson": 6,
+  "kanji": "写真",
+  "reading": "しゃしん",
+  "hv": "TẢ CHÂN",
+  "vn": "ảnh"
+ },
+ {
+  "lesson": 6,
+  "kanji": "店",
+  "reading": "みせ",
+  "hv": "ĐIẾM",
+  "vn": "cửa hàng, tiệm"
+ },
+ {
+  "lesson": 6,
+  "kanji": "庭",
+  "reading": "にわ",
+  "hv": "ĐÌNH",
+  "vn": "vườn"
+ },
+ {
+  "lesson": 6,
+  "kanji": "宿題",
+  "reading": "しゅくだい",
+  "hv": "TÚC ĐỀ",
+  "vn": "bài tập về nhà (～をします: làm bài tập về nhà)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "お花見",
+  "reading": "おはなみ",
+  "hv": "HOA KIẾN",
+  "vn": "(việc) ngắm hoa anh đào (～をします: ngắm hoa anh đào)"
+ },
+ {
+  "lesson": 6,
+  "kanji": "何",
+  "reading": "なに",
+  "hv": "HÀ",
+  "vn": "cái gì, gì"
+ },
+ {
+  "lesson": 6,
+  "kanji": "時々",
+  "reading": "ときどき",
+  "hv": "THỜI THỜI",
+  "vn": "thỉnh thoảng"
+ },
+ {
+  "lesson": 6,
+  "kanji": "何ですか。",
+  "reading": "なんですか",
+  "hv": "HÀ",
+  "vn": "Có gì đấy ạ?/Cái gì vậy?/Vâng có tôi."
+ }
+]

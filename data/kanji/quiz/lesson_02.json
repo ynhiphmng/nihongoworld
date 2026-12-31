@@ -1,0 +1,121 @@
+[
+ {
+  "lesson": 2,
+  "kanji": "本",
+  "reading": "ほん",
+  "hv": "BẢN",
+  "vn": "sách"
+ },
+ {
+  "lesson": 2,
+  "kanji": "辞書",
+  "reading": "じしょ",
+  "hv": "TỪ THƯ",
+  "vn": "từ điển"
+ },
+ {
+  "lesson": 2,
+  "kanji": "雑誌",
+  "reading": "ざっし",
+  "hv": "TẠP CHÍ",
+  "vn": "tạp chí"
+ },
+ {
+  "lesson": 2,
+  "kanji": "新聞",
+  "reading": "しんぶん",
+  "hv": "TÂN VĂN",
+  "vn": "báo"
+ },
+ {
+  "lesson": 2,
+  "kanji": "手帳",
+  "reading": "てちょう",
+  "hv": "THỦ TRƯỚNG",
+  "vn": "sổ tay"
+ },
+ {
+  "lesson": 2,
+  "kanji": "名刺",
+  "reading": "めいし",
+  "hv": "DANH THÍCH",
+  "vn": "danh thiếp"
+ },
+ {
+  "lesson": 2,
+  "kanji": "鉛筆",
+  "reading": "えんぴつ",
+  "hv": "DIÊN BÚT",
+  "vn": "bút chì"
+ },
+ {
+  "lesson": 2,
+  "kanji": "時計",
+  "reading": "とけい",
+  "hv": "THỜI KẾ",
+  "vn": "đồng hồ"
+ },
+ {
+  "lesson": 2,
+  "kanji": "傘",
+  "reading": "かさ",
+  "hv": "TẢN",
+  "vn": "ô, dù"
+ },
+ {
+  "lesson": 2,
+  "kanji": "車",
+  "reading": "くるま",
+  "hv": "XA",
+  "vn": "ô tô, xe hơi"
+ },
+ {
+  "lesson": 2,
+  "kanji": "机",
+  "reading": "つくえ",
+  "hv": "KỶ",
+  "vn": "bàn"
+ },
+ {
+  "lesson": 2,
+  "kanji": "お土産",
+  "reading": "おみやげ",
+  "hv": "THỔ SẢN",
+  "vn": "quà (mua khi đi xa về hoặc thăm nhà ai đó)"
+ },
+ {
+  "lesson": 2,
+  "kanji": "英語",
+  "reading": "えいご",
+  "hv": "ANH NGỮ",
+  "vn": "tiếng Anh"
+ },
+ {
+  "lesson": 2,
+  "kanji": "日本語",
+  "reading": "にほんご",
+  "hv": "NHẬT BẢN NGỮ",
+  "vn": "tiếng Nhật"
+ },
+ {
+  "lesson": 2,
+  "kanji": "～語",
+  "reading": "ご",
+  "hv": "NGỮ",
+  "vn": "tiếng ～"
+ },
+ {
+  "lesson": 2,
+  "kanji": "何",
+  "reading": "なん",
+  "hv": "HÀ",
+  "vn": "gì, cái gì"
+ },
+ {
+  "lesson": 2,
+  "kanji": "違います。",
+  "reading": "ちがいます",
+  "hv": "VI",
+  "vn": "Không phải, không đúng, sai rồi"
+ }
+]

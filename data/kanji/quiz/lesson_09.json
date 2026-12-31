@@ -1,0 +1,226 @@
+[
+ {
+  "lesson": 9,
+  "kanji": "好き",
+  "reading": "すき",
+  "hv": "HẢO",
+  "vn": "(tính từ -na) thích"
+ },
+ {
+  "lesson": 9,
+  "kanji": "嫌い",
+  "reading": "きらい",
+  "hv": "HIỀM",
+  "vn": "(tính từ -na) ghét, không thích"
+ },
+ {
+  "lesson": 9,
+  "kanji": "上手",
+  "reading": "じょうず",
+  "hv": "THƯỢNG THỦ",
+  "vn": "(tính từ -na) giỏi, khéo"
+ },
+ {
+  "lesson": 9,
+  "kanji": "下手",
+  "reading": "へた",
+  "hv": "HẠ THỦ",
+  "vn": "(tính từ -na) kém"
+ },
+ {
+  "lesson": 9,
+  "kanji": "飲み物",
+  "reading": "のみもの",
+  "hv": "ẨM VẬT",
+  "vn": "đồ uống"
+ },
+ {
+  "lesson": 9,
+  "kanji": "料理",
+  "reading": "りょうり",
+  "hv": "LIỆU LÝ",
+  "vn": "món ăn, việc nấu ăn (～をします: nấu ăn)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "野球",
+  "reading": "やきゅう",
+  "hv": "DÃ CẦU",
+  "vn": "bóng chày (～をします: chơi bóng chày)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "旅行",
+  "reading": "りょこう",
+  "hv": "LỮ HÀNH",
+  "vn": "du lịch, chuyến du lịch (～[を]します: đi du lịch)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "音楽",
+  "reading": "おんがく",
+  "hv": "ÂM NHẠC",
+  "vn": "âm nhạc"
+ },
+ {
+  "lesson": 9,
+  "kanji": "歌",
+  "reading": "うた",
+  "hv": "CA",
+  "vn": "bài hát"
+ },
+ {
+  "lesson": 9,
+  "kanji": "歌舞伎",
+  "reading": "かぶき",
+  "hv": "CA VŨ KỸ",
+  "vn": "Kabuki (một thể loại ca kịch truyền thống của Nhật Bản)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "絵",
+  "reading": "え",
+  "hv": "HỘI",
+  "vn": "tranh, hội họa"
+ },
+ {
+  "lesson": 9,
+  "kanji": "字",
+  "reading": "じ",
+  "hv": "TỰ",
+  "vn": "chữ"
+ },
+ {
+  "lesson": 9,
+  "kanji": "漢字",
+  "reading": "かんじ",
+  "hv": "HÁN TỰ",
+  "vn": "chữ Hán"
+ },
+ {
+  "lesson": 9,
+  "kanji": "ローマ字",
+  "reading": "ローマじ",
+  "hv": "TỰ",
+  "vn": "chữ La Mã"
+ },
+ {
+  "lesson": 9,
+  "kanji": "細かいお金",
+  "reading": "こまかいおかね",
+  "hv": "TẾ KIM",
+  "vn": "tiền lẻ"
+ },
+ {
+  "lesson": 9,
+  "kanji": "時間",
+  "reading": "じかん",
+  "hv": "THỜI GIAN",
+  "vn": "thời gian"
+ },
+ {
+  "lesson": 9,
+  "kanji": "用事",
+  "reading": "ようじ",
+  "hv": "DỤNG SỰ",
+  "vn": "việc bận, công chuyện"
+ },
+ {
+  "lesson": 9,
+  "kanji": "約束",
+  "reading": "やくそく",
+  "hv": "ƯỚC THÚC",
+  "vn": "cuộc hẹn, lời hứa (～[を]します: hứa, hẹn)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "ご主人",
+  "reading": "ごしゅじん",
+  "hv": "CHỦ NHÂN",
+  "vn": "chồng (dùng khi nói về chồng người khác)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "夫",
+  "reading": "おっと",
+  "hv": "PHU",
+  "vn": "chồng (dùng khi nói về chồng mình)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "主人",
+  "reading": "しゅじん",
+  "hv": "CHỦ NHÂN",
+  "vn": "chồng (dùng khi nói về chồng mình)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "奥さん",
+  "reading": "おくさん",
+  "hv": "ÁO",
+  "vn": "vợ (dùng khi nói về vợ người khác)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "妻",
+  "reading": "つま",
+  "hv": "THÊ",
+  "vn": "vợ (dùng khi nói về vợ mình)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "家内",
+  "reading": "かない",
+  "hv": "GIA NỘI",
+  "vn": "vợ (dùng khi nói về vợ mình)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "子ども",
+  "reading": "こども",
+  "hv": "TỬ",
+  "vn": "con cái"
+ },
+ {
+  "lesson": 9,
+  "kanji": "少し",
+  "reading": "すこし",
+  "hv": "THIỂU",
+  "vn": "ít, một ít"
+ },
+ {
+  "lesson": 9,
+  "kanji": "全然",
+  "reading": "ぜんぜん",
+  "hv": "TOÀN NHIÊN",
+  "vn": "hoàn toàn ~ không (dùng với thể phủ định)"
+ },
+ {
+  "lesson": 9,
+  "kanji": "早く、速く",
+  "reading": "はやく",
+  "hv": "TẢO, TỐC",
+  "vn": "sớm, nhanh"
+ },
+ {
+  "lesson": 9,
+  "kanji": "貸してください。",
+  "reading": "かしてください",
+  "hv": "THẢI",
+  "vn": "Hãy cho tôi mượn (nó)."
+ },
+ {
+  "lesson": 9,
+  "kanji": "残念です",
+  "reading": "ざんねんですが",
+  "hv": "TÀN NIỆM",
+  "vn": "Tôi xin lỗi, [nhưng...]/Đáng tiếc là..."
+ },
+ {
+  "lesson": 9,
+  "kanji": "また今度お願いします。",
+  "reading": "またこんどおねがいします",
+  "hv": "KIM ĐỘ NGUYỆN",
+  "vn": "Hẹn anh/chị lần sau vậy. (cách từ chối khéo một lời mời)"
+ }
+]

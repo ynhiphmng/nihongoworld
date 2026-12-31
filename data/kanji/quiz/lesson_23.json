@@ -1,0 +1,170 @@
+[
+ {
+  "lesson": 23,
+  "kanji": "聞きます",
+  "reading": "ききます",
+  "hv": "VĂN",
+  "vn": "(nhóm I) hỏi [giáo viên] (せんせいに～)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "回します",
+  "reading": "まわします",
+  "hv": "HỒI",
+  "vn": "(nhóm I) vặn"
+ },
+ {
+  "lesson": 23,
+  "kanji": "引きます",
+  "reading": "ひきます",
+  "hv": "DẪN",
+  "vn": "(nhóm I) kéo"
+ },
+ {
+  "lesson": 23,
+  "kanji": "変えます",
+  "reading": "かえます",
+  "hv": "BIẾN",
+  "vn": "(nhóm II) đổi"
+ },
+ {
+  "lesson": 23,
+  "kanji": "触ります",
+  "reading": "さわります",
+  "hv": "XÚC",
+  "vn": "(nhóm I) sờ, chạm vào [cửa] (ドアに～)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "出ます",
+  "reading": "でます",
+  "hv": "XUẤT",
+  "vn": "(nhóm II) [tiền thừa] ra, chạy ra (おつりが～)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "歩きます",
+  "reading": "あるきます",
+  "hv": "BỘ",
+  "vn": "(nhóm I) đi bộ"
+ },
+ {
+  "lesson": 23,
+  "kanji": "渡ります",
+  "reading": "わたります",
+  "hv": "ĐỘ",
+  "vn": "(nhóm I) qua, đi qua [cầu] (はしを～)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "曲がります",
+  "reading": "まがります",
+  "hv": "KHÚC",
+  "vn": "(nhóm I) rẽ, quẹo [phải] (みぎへ～)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "寂しい",
+  "reading": "さびしい",
+  "hv": "TỊCH",
+  "vn": "buồn, cô đơn"
+ },
+ {
+  "lesson": 23,
+  "kanji": "[お]湯",
+  "reading": "おゆ",
+  "hv": "THANG",
+  "vn": "nước nóng"
+ },
+ {
+  "lesson": 23,
+  "kanji": "音",
+  "reading": "おと",
+  "hv": "ÂM",
+  "vn": "âm thanh"
+ },
+ {
+  "lesson": 23,
+  "kanji": "故障",
+  "reading": "こしょう",
+  "hv": "CỐ CHƯỚNG",
+  "vn": "(sự) hỏng, hỏng hóc (～します: bị hỏng)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "道",
+  "reading": "みち",
+  "hv": "ĐẠO",
+  "vn": "đường, đường sá"
+ },
+ {
+  "lesson": 23,
+  "kanji": "交差点",
+  "reading": "こうさてん",
+  "hv": "GIAO SAI ĐIỂM",
+  "vn": "ngã tư"
+ },
+ {
+  "lesson": 23,
+  "kanji": "信号",
+  "reading": "しんごう",
+  "hv": "TÍN HIỆU",
+  "vn": "đèn tín hiệu"
+ },
+ {
+  "lesson": 23,
+  "kanji": "角",
+  "reading": "かど",
+  "hv": "GIÁC",
+  "vn": "góc"
+ },
+ {
+  "lesson": 23,
+  "kanji": "橋",
+  "reading": "はし",
+  "hv": "KIỀU",
+  "vn": "cầu"
+ },
+ {
+  "lesson": 23,
+  "kanji": "駐車場",
+  "reading": "ちゅうしゃじょう",
+  "hv": "TRÚ XA TRƯỜNG",
+  "vn": "bãi đỗ xe"
+ },
+ {
+  "lesson": 23,
+  "kanji": "建物",
+  "reading": "たてもの",
+  "hv": "KIẾN VẬT",
+  "vn": "toà nhà"
+ },
+ {
+  "lesson": 23,
+  "kanji": "何回も",
+  "reading": "なんかいも",
+  "hv": "HÀ HỒI",
+  "vn": "nhiều lần"
+ },
+ {
+  "lesson": 23,
+  "kanji": "～目",
+  "reading": "～め",
+  "hv": "MỤC",
+  "vn": "thứ ~, số ~ (biểu thị thứ tự)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "聖徳太子",
+  "reading": "しょうとくたいし",
+  "hv": "THÁNH ĐỨC THÁI TỬ",
+  "vn": "Thái tử Shotoku (574-622)"
+ },
+ {
+  "lesson": 23,
+  "kanji": "法隆寺",
+  "reading": "ほうりゅうじ",
+  "hv": "PHÁP LONG TỰ",
+  "vn": "Chùa Horyuji, một ngôi chùa ở Nara do Hoàng tử Shotoku xây vào đầu thế kỷ thứ 7"
+ }
+]
